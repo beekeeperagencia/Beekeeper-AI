@@ -13,8 +13,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from beekeeper import conhecimento, meta  # noqa: E402
-from beekeeper.numeros import fmt_brl, fmt_data, fmt_num  # noqa: E402
+from beekeeper import conhecimento, funil, google, heuristicas, meta, rastreamento, relatorio  # noqa: E402
+from beekeeper.numeros import fmt_brl, fmt_data, fmt_num, ler_texto  # noqa: E402
 
 COMANDOS = {}
 
@@ -67,6 +67,84 @@ def cmd_meta(args):
     print("Avisos:" if exp.avisos else "Avisos: nenhum")
     imprimir_avisos(exp.avisos)
     return 1 if exp.erros else 0
+
+
+def eh_sintetico(arquivos, forcar):
+    return forcar or any("sintetico" in Path(a).name.lower() for a in arquivos)
+
+
+def saida_relatorio(texto, destino):
+    if destino:
+        gravar(destino, texto)
+    else:
+        print(texto)
+
+
+@comando("auditar-meta", "auditoria Meta a partir de export(s): heurísticas + rascunho de relatório")
+def cmd_auditar_meta(args):
+    p = argparse.ArgumentParser(prog="bk.py auditar-meta")
+    p.add_argument("arquivos", nargs="+")
+    p.add_argument("--cliente", required=True, help="nome do cliente para o cabeçalho")
+    p.add_argument("--funil", help="JSON com conversas, respostas, qualificados, orcamentos, vendas, ...")
+    p.add_argument("--extracao", help="data de extração do export (DD/MM/AAAA)")
+    p.add_argument("--sintetico", action="store_true", help="força o selo DEMONSTRAÇÃO")
+    p.add_argument("--saida", help="arquivo .md (não sobrescreve)")
+    a = p.parse_args(args)
+    exps = [meta.ler(c) for c in a.arquivos]
+    exp = meta.combinar(exps) if len(exps) > 1 else exps[0]
+    dados_funil = funil.carregar(a.funil) if a.funil else None
+    if dados_funil is not None and dados_funil.get("investimento") is None and exp.linhas:
+        dados_funil["investimento"] = sum(r.get("valor_usado") or 0 for r in exp.linhas)
+    achados = heuristicas.auditar_meta(exp.linhas, dados_funil)
+    texto = relatorio.rascunho(a.cliente, "Meta Ads", exp, achados, relatorio.COLUNAS_META,
+                               relatorio.FORMULAS_META, meta.IDENTIDADE, eh_sintetico(a.arquivos, a.sintetico),
+                               dados_funil, a.extracao)
+    saida_relatorio(texto, a.saida)
+    return 1 if exp.erros else 0
+
+
+@comando("auditar-google", "auditoria Google Ads (termos/palavras-chave/campanhas) + rascunho de relatório")
+def cmd_auditar_google(args):
+    p = argparse.ArgumentParser(prog="bk.py auditar-google")
+    p.add_argument("arquivo")
+    p.add_argument("--cliente", required=True)
+    p.add_argument("--extracao")
+    p.add_argument("--sintetico", action="store_true")
+    p.add_argument("--saida")
+    a = p.parse_args(args)
+    exp = google.ler(a.arquivo)
+    achados = google.auditar_termos(exp.linhas)
+    texto = relatorio.rascunho(a.cliente, f"Google Ads ({exp.nivel})", exp, achados, relatorio.COLUNAS_GOOGLE,
+                               relatorio.FORMULAS_GOOGLE, google.IDENTIDADE, eh_sintetico([a.arquivo], a.sintetico),
+                               None, a.extracao)
+    dist = google.custo_por_correspondencia(exp.linhas)
+    if any(k != "não informado" for k in dist):
+        texto += "\n## Anexo: custo por tipo de correspondência\n" + "\n".join(
+            f"- {k}: {fmt_brl(v)} ({fmt_num(pct, 1) if pct is not None else '?'}%)" for k, (v, pct) in dist.items()) + "\n"
+    saida_relatorio(texto, a.saida)
+    return 1 if exp.erros else 0
+
+
+@comando("rastreamento", "varre HTML salvo de uma página: Pixel, GTM, GA4, Google Ads, WhatsApp")
+def cmd_rastreamento(args):
+    p = argparse.ArgumentParser(prog="bk.py rastreamento")
+    p.add_argument("html")
+    a = p.parse_args(args)
+    texto, _ = ler_texto(a.html)
+    print(rastreamento.relatorio(rastreamento.varrer(texto)))
+    return 0
+
+
+@comando("funil", "funil real a partir de JSON (conversa → venda → receita recorrente)")
+def cmd_funil(args):
+    p = argparse.ArgumentParser(prog="bk.py funil")
+    p.add_argument("json")
+    a = p.parse_args(args)
+    dados = funil.carregar(a.json)
+    print(funil.markdown(funil.calcular(dados)))
+    for achado in heuristicas.funil(dados):
+        print(achado.markdown())
+    return 0
 
 
 # ---------- conhecimento ----------

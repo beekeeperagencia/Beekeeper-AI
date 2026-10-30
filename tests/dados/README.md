@@ -10,3 +10,6 @@ Nunca usar estes números em relatório de cliente.
 | `meta_SINTETICO_en_campanha.csv` | cabeçalho EN, números US, AAAA-MM-DD |
 | `meta_SINTETICO_sobreposto.csv` | período que se sobrepõe ao do arquivo EN |
 | `meta_SINTETICO_conflito.csv` | mesma campanha e período com valores diferentes |
+| `meta_SINTETICO_dois_periodos.csv` | dois períodos do mesmo anúncio: fadiga x leilão (H1) |
+| `google_SINTETICO_termos.csv` | termos de pesquisa com 2 linhas de título, total, `--`, intenção errada, amostra pequena |
+| `site_SINTETICO.html` | Pixel duplicado, GTM sem noscript, GA4 direto, Google Ads sem conversão, 2 números de WhatsApp |

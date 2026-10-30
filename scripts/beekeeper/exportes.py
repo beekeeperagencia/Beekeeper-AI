@@ -37,6 +37,7 @@ class Export:
     decimal: str = ","
     codificacao: str = "utf-8"
     nivel: str = ""
+    preambulo: list = field(default_factory=list)
 
     def avisar(self, nivel, mensagem):
         self.avisos.append(Aviso(nivel, mensagem))
@@ -88,6 +89,7 @@ def ler(caminho, fonte, decimal=None, identidade=("campanha",)):
                            f"(scripts/mapeamentos/{fonte}.json)")
         return exp
     if pos > 0:
+        exp.preambulo = [" ".join(l) for l in linhas_csv[:pos]]
         exp.avisar("info", f"{pos} linha(s) de título antes do cabeçalho ignorada(s)")
     cabecalho = linhas_csv[pos]
     colunas = {}

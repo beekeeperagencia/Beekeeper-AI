@@ -1,0 +1,33 @@
+{
+  "_origem": "nomes usuais dos relatórios do Google Ads (interface em PT e EN), Sessão 3",
+  "_status": "a validar com export real do Google Ads. Editar aqui, não no código.",
+  "_nota": "O download 'CSV' da interface costuma vir com 2 linhas de título antes do cabeçalho e, às vezes, em UTF-16 com tabulação. O parser trata os dois casos.",
+  "colunas": {
+    "termo": ["Termo de pesquisa", "Search term"],
+    "palavra_chave": ["Palavra-chave", "Keyword", "Palavra-chave de pesquisa", "Search keyword"],
+    "correspondencia": ["Tipo de correspondência", "Match type", "Tipo de correspondência da palavra-chave", "Search keyword match type"],
+    "campanha": ["Campanha", "Campaign"],
+    "grupo": ["Grupo de anúncios", "Ad group"],
+    "status_termo": ["Adicionado/Excluído", "Added/Excluded"],
+    "inicio": ["Início", "Start date"],
+    "fim": ["Término", "End date"],
+    "cliques": ["Cliques", "Clicks"],
+    "impressoes": ["Impr.", "Impressões", "Impressions"],
+    "ctr": ["CTR"],
+    "cpc_medio": ["CPC méd.", "CPC médio", "Avg. CPC"],
+    "custo": ["Custo", "Cost"],
+    "conversoes": ["Conversões", "Conversions", "Conv."],
+    "custo_conversao": ["Custo/conv.", "Custo / conv.", "Cost / conv."],
+    "taxa_conversao": ["Taxa de conv.", "Taxa de conversão", "Conv. rate"]
+  },
+  "tipos": {
+    "texto": ["termo", "palavra_chave", "correspondencia", "campanha", "grupo", "status_termo"],
+    "data": ["inicio", "fim"],
+    "numero": ["cliques", "impressoes", "ctr", "cpc_medio", "custo", "conversoes", "custo_conversao", "taxa_conversao"]
+  },
+  "linha_total": ["total", "totais", "total geral"],
+  "termos_intencao_errada": {
+    "_status": "proposta do Claude, a validar por Jonas (OQ-19). Termos que costumam indicar busca sem intenção de compra.",
+    "lista": ["gratis", "curso", "emprego", "vaga", "vagas", "salario", "apostila", "pdf", "download", "reclame aqui", "como fazer", "faca voce mesmo"]
+  }
+}
