@@ -1,0 +1,30 @@
+# Entrada bruta para triagem (pode conter dados pessoais)
+inbox/*
+!inbox/README.md
+
+# Segredos e credenciais
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+credentials*.json
+client_secret*.json
+token*.json
+
+# Dados privados ficam em C:\Users\Jonas\Documents\Beekeeper-Privado (fora do workspace).
+# Se alguém criar private/ aqui por engano, não versionar.
+private/
+
+# Configuração pessoal do Claude Code (não versionar)
+.claude/settings.local.json
+
+# Temporários
+__pycache__/
+*.pyc
+*.tmp
+~$*
+Thumbs.db
+desktop.ini
+.vscode/

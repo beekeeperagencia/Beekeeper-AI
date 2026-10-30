@@ -1,0 +1,29 @@
+# Beekeeper: ferramentas e sistemas
+
+> Origem: SEED (29/10/2026) e diagnóstico da Sessão 1 · Status padrão: histórico · Última revisão: 29/10/2026
+> "Existe no ecossistema" não significa "disponível para o Claude Code". Disponibilidade real: `docs/INTEGRATIONS.md`.
+
+## Conectores e SaaS
+| Ferramenta | Uso | Disponível no Claude Code? |
+|---|---|---|
+| MCP Abency | Meta Ads, Google Ads, GA4, GSC, GBP, GTM, WordPress, Brevo, Canva, posts sociais, keywords | Sim, conector Claude.ai. Leitura liberada, escrita bloqueada [confirmado por teste 29/10/2026] |
+| MCP CarrosseiA (pago) | Carrosséis | Sim, conector Claude.ai. `criar_carrossel` bloqueado |
+| Kommo CRM | Alma Clinic, Altiv Capital | Não |
+| WhatsApp Business | Atendimento dos clientes | Não |
+| ExeChat | AGSMB | Não |
+| Autentique | Contratos (Letícia) | Não |
+
+## Infra própria
+- GitHub (organização beekeeperagencia, GitHub Pages), Netlify, Supabase, Railway.
+- Sites WordPress (Elementor + Yoast ou Rank Math).
+
+## Sistemas internos (HTML)
+- Dashboards em GitHub Pages: Finanças Pessoais, Kanban, Fluxo de Caixa, CRM de Prospecção, Relatório de Performance, Onboarding, calendário de conteúdo. Tema grafite escuro, persistência local.
+- **Kanban interno:** fonte de verdade para clientes ativos. Snapshot de 29/10/2026 refletido nos cadastros.
+- **Sistema multi-cliente de performance:** seletor de cliente, import de CSV do Meta Ads com detecção de duplicata, import de orçamentos por planilha colada e por PDF, pipeline com status, filtro por período com sobreposição, exportação em PDF. Lógica reaproveitável no parser da Fase 2 se Jonas fornecer o arquivo.
+- **Beekeeper Rank Pro** (réplica de georanking) e **Dashboard de GMN** (pendente de cota da API Google).
+- **Sistema de Contratos + Fluxo de Caixa** (HTML + Supabase, Netlify): vencimentos, renovações, reajustes; usado por Jonas e Letícia. Dívidas de segurança em `docs/SECURITY.md`.
+- Scraper de Google Maps (Playwright/Python) para oficinas, base da ideia de prospecção automatizada.
+
+## Notas técnicas
+- Imagens geradas com Python/Pillow: símbolos Unicode viram quadrados vazios; usar formas desenhadas.

@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "env": {
+    "PYTHONUTF8": "1"
+  },
+  "permissions": {
+    "deny": [
+      "mcp__claude_ai_Abency__create_post",
+      "mcp__claude_ai_Abency__update_post",
+      "mcp__claude_ai_Abency__delete_post",
+      "mcp__claude_ai_Abency__upload_media",
+      "mcp__claude_ai_Abency__get_media_upload_url",
+      "mcp__claude_ai_Abency__wp_create_draft",
+      "mcp__claude_ai_Abency__wp_update_post",
+      "mcp__claude_ai_Abency__wp_update_seo_meta",
+      "mcp__claude_ai_Abency__brevo_create_campaign",
+      "mcp__claude_ai_Abency__brevo_update_campaign",
+      "mcp__claude_ai_Abency__brevo_send_test",
+      "mcp__claude_ai_Abency__brevo_upload_image",
+      "mcp__claude_ai_Abency__keywords_tracked_add",
+      "mcp__claude_ai_Abency__keywords_refresh_snapshots",
+      "mcp__claude_ai_Abency__keywords_generate_clusters",
+      "mcp__claude_ai_CarrosseiA__criar_carrossel",
+      "mcp__claude_ai_Claude_Docs__create",
+      "mcp__claude_ai_Claude_Docs__update",
+      "mcp__claude_ai_Claude_Docs__delete",
+      "mcp__claude_ai_Claude_Docs__batch",
+      "Read(~/Documents/Beekeeper-Privado/**)",
+      "Edit(~/Documents/Beekeeper-Privado/**)",
+      "PowerShell(*Beekeeper-Privado*)",
+      "PowerShell(Get-Content *Beekeeper-Privado*)",
+      "PowerShell(gc *Beekeeper-Privado*)",
+      "PowerShell(type *Beekeeper-Privado*)",
+      "PowerShell(cat *Beekeeper-Privado*)",
+      "PowerShell(Copy-Item *Beekeeper-Privado*)",
+      "PowerShell(git push*)",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(ri *)",
+      "PowerShell(rm *)",
+      "PowerShell(del *)",
+      "PowerShell(erase *)",
+      "PowerShell(rmdir *)",
+      "PowerShell(rd *)",
+      "Bash(*Beekeeper-Privado*)",
+      "Bash(git push*)",
+      "Bash(rm *)",
+      "Bash(rmdir *)"
+    ],
+    "ask": [
+      "mcp__claude_ai_Abency__keywords_search",
+      "mcp__claude_ai_Abency__keywords_search_volume",
+      "mcp__claude_ai_Abency__keywords_suggestions",
+      "mcp__claude_ai_Abency__keywords_difficulty",
+      "mcp__claude_ai_Abency__keywords_analyze_competitor",
+      "mcp__claude_ai_Abency__keywords_for_site",
+      "mcp__claude_ai_Abency__keywords_gsc_opportunities",
+      "mcp__claude_ai_Abency__gbp_geogrid",
+      "mcp__claude_ai_Abency__canva_export_design"
+    ]
+  }
+}
