@@ -14,7 +14,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from beekeeper import (arte, conhecimento, conteudo, funil, google, heuristicas, leads,  # noqa: E402
-                       meta, periodo, rastreamento, relatorio, revisor, seo)
+                       meta, periodo, rastreamento, relatorio, revisor, seo, video)
 from beekeeper.numeros import carregar_mapa, fmt_brl, fmt_data, fmt_num, ler_texto  # noqa: E402
 
 COMANDOS = {}
@@ -309,6 +309,50 @@ def cmd_nome_arquivo(args):
     p.add_argument("--ext", required=True)
     a = p.parse_args(args)
     print(seo.nome_arquivo(a.descricao, a.cidade, a.ext))
+    return 0
+
+
+# ---------- vídeo ----------
+
+@comando("srt", "legenda SRT com tempo ESTIMADO a partir do roteiro (5 partes) ou texto corrido")
+def cmd_srt(args):
+    p = argparse.ArgumentParser(prog="bk.py srt")
+    p.add_argument("roteiro")
+    p.add_argument("--wps", type=float, help="palavras por segundo (padrão 2,5)")
+    p.add_argument("--saida", required=True, help="arquivo .srt")
+    a = p.parse_args(args)
+    legendas = video.srt_de_texto(video.fala_do_roteiro(ler_texto(a.roteiro)[0]), a.wps)
+    gravar(a.saida, video.para_srt(legendas))
+    print(f"{len(legendas)} legendas, duração estimada {legendas[-1].fim:.1f} s. Tempos ESTIMADOS: "
+          "ajustar com o vídeo real.")
+    return imprimir_verificacao(video.validar_srt(legendas))
+
+
+@comando("srt-verificar", "confere SRT: sequência, sobreposição, linhas, caracteres por segundo")
+def cmd_srt_verificar(args):
+    p = argparse.ArgumentParser(prog="bk.py srt-verificar")
+    p.add_argument("srt")
+    a = p.parse_args(args)
+    try:
+        legendas = video.ler_srt(ler_texto(a.srt)[0])
+    except ValueError as erro:
+        sys.exit(f"ERRO: {erro}")
+    return imprimir_verificacao(video.validar_srt(legendas))
+
+
+@comando("ffmpeg-plano", "gera (sem executar) comandos ffmpeg: reenquadrar, legendar, logo, loudnorm")
+def cmd_ffmpeg_plano(args):
+    p = argparse.ArgumentParser(prog="bk.py ffmpeg-plano")
+    p.add_argument("entrada")
+    p.add_argument("--saida-base", required=True, help="caminho sem extensão; o formato vira sufixo")
+    p.add_argument("--formatos", nargs="+", default=["9:16", "4:5"], choices=list(video.FORMATOS_VIDEO))
+    p.add_argument("--legenda")
+    p.add_argument("--logo")
+    p.add_argument("--sem-loudnorm", action="store_true")
+    a = p.parse_args(args)
+    print("# ffmpeg não instalado neste computador: comandos para revisão e execução manual (aprovação do Jonas).")
+    for formato in a.formatos:
+        print(video.plano_ffmpeg(a.entrada, a.saida_base, formato, a.legenda, a.logo, not a.sem_loudnorm))
     return 0
 
 
