@@ -8,10 +8,7 @@
 - **Próxima: Sessão 3 / Fase 2.**
 
 ## Próximo passo (Sessão 3), nesta ordem
-1. **Hooks (D-017):** confirmar na versão instalada o formato de hooks `PreToolUse` (entrada JSON, código de saída para bloquear). Implementar em Python stdlib:
-   - `guarda_shell` (P-01 em `docs/SECURITY.md`): exclusão, git push, Beekeeper-Privado (inclusive caminho montado), ofuscação;
-   - registro de leituras em `knowledge/clients/` e `reports/` para o teste de isolamento.
-   Testes `unittest` com os casos A–D do R-01, variantes de ofuscação e comandos legítimos que não podem ser bloqueados. Repetir o teste de bloqueio com `claude -p` (método em `docs/INTEGRATIONS.md`).
+1. ~~Hooks (D-017)~~ **feito 30/10/2026**: `scripts/hooks/guarda_shell.py` e `registro_isolamento.py`, 29 testes, teste 5 com `claude -p`. Contorna o R-02 (analisador de PowerShell quebrado). **Falta:** repetir em sessão interativa nova (`git status` sem prompt, `git push` negado).
 2. Confirmar o formato de agents (`.claude/agents/`) e Skills (`.claude/skills/<nome>/SKILL.md`) com teste de reconhecimento.
 3. Criar Gestor de Conhecimento e Auditor de Performance (somente leitura).
 4. Criar Skills `auditoria-meta-ads`, `relatorio-performance`, `triagem-inbox`.

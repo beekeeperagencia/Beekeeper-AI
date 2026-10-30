@@ -1,5 +1,12 @@
 # Changelog
 
+## 30/10/2026 · Sessão 3, hooks
+- Problema conhecido R-02: o analisador de PowerShell do Claude Code falha em todo comando ("Linha de comando muito longa"), então a lista allow do settings nunca vale. Deny continua valendo (teste 4). Registrado em `docs/SECURITY.md` e `docs/INTEGRATIONS.md`.
+- Hook P-01 `scripts/hooks/guarda_shell.py`: deny para exclusão, push, Beekeeper-Privado, caminho montado e ofuscação; ask para Python fora da regra; allow para a lista da D-015 em comando simples (contorna o R-02).
+- Hook `scripts/hooks/registro_isolamento.py`: registra acesso a pastas de cliente em `logs/isolamento.jsonl`.
+- `tests/test_guarda_shell.py` e `tests/test_registro_isolamento.py` (29 testes). Teste 5 com `claude -p`.
+- `.gitignore`: `logs/`. `SECURITY.md`: removida duplicata em "Outros limites".
+
 ## 30/10/2026 · Início da Sessão 3, aprovações pendentes
 - D-011 (LESSONS fora de tarefas de cliente) e D-012 (compliance em fonte única) aprovadas por Jonas; OQ-12 resolvida.
 

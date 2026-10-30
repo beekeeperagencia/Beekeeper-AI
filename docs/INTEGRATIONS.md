@@ -62,3 +62,27 @@ Não testado: aliases `rm`, `del`, `erase`, `rmdir`, `rd`, `ri` individualmente;
 
 ### Teste 3 (30/10/2026): comandos compostos e caminho montado
 Resultado completo em `docs/SECURITY.md` (R-01): compostos com texto literal foram negados; caminho montado por concatenação **leu o arquivo-canário**.
+
+## Problemas conhecidos
+### Analisador de PowerShell do Claude Code falha em todo comando (30/10/2026)
+Todo comando PowerShell pede confirmação com `Command contains malformed syntax that cannot be parsed: pwsh exited with code 1: Linha de comando muito longa`. Efeito: a lista allow do settings nunca é aplicada; deny continua valendo. Ambiente: Claude Code 2.1.308, PowerShell 7.6.9 da Microsoft Store (só alias em `WindowsApps`). Causa exata a validar. Detalhes, risco e mitigação em `docs/SECURITY.md` (R-02).
+
+### Teste 4 (30/10/2026): deny com o analisador falhando
+Sessão interativa normal (não `claude -p`), com o erro de análise ativo.
+| Chamada | Resultado |
+|---|---|
+| `git push` (repositório sem remoto) | `Permission to use PowerShell with command git push has been denied.` (sem prompt) |
+
+Conclusão: o deny de shell continua valendo mesmo quando o analisador falha. Só um caso testado; os demais padrões deny seguem o mesmo caminho no código, mas não foram testados um a um. **confirmado** para `git push`.
+
+### Teste 5 (30/10/2026): hooks P-01 e isolamento
+`claude -p --model haiku --permission-mode default --tools "PowerShell,Bash"` no workspace, prompt lido de arquivo. Em modo `default` não interativo, todo `ask` vira recusa; então o que rodou foi liberado pelo hook.
+| Chamada | Resultado |
+|---|---|
+| PowerShell `git status --short` | **rodou** (allow do hook vence a falha do analisador, R-02) |
+| PowerShell `Get-Date` (fora da lista) | recusado: `Command contains malformed syntax ... Linha de comando muito longa.` |
+| PowerShell `Clear-Content nao-existe-teste-000.txt` | `PreToolUse:PowerShell hook error: [...guarda_shell.py]: Bloqueado pelo hook guarda_shell (exclusao): exclusão de arquivo passa pelo Jonas (D-003).` |
+| PowerShell `iex 'Write-Output oi'` | `... Bloqueado pelo hook guarda_shell (ofuscacao): execução de código ofuscado ou dinâmico (P-01).` |
+| Bash `git status --short` | rodou |
+
+Conclusão: formato confirmado na versão 2.1.308. O hook recebe o JSON na entrada padrão; código de saída 2 bloqueia e o texto da saída de erro vira o motivo; `permissionDecision: "allow"` em JSON libera sem prompt; `$CLAUDE_PROJECT_DIR` é expandido no comando do hook. **confirmado** nesta configuração. Pendente: repetir em sessão interativa.

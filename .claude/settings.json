@@ -3,6 +3,22 @@
   "env": {
     "PYTHONUTF8": "1"
   },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "PowerShell|Bash",
+        "hooks": [
+          { "type": "command", "command": "py -3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/guarda_shell.py\"", "timeout": 20 }
+        ]
+      },
+      {
+        "matcher": "Read|Edit|Write|Grep|Glob|PowerShell|Bash",
+        "hooks": [
+          { "type": "command", "command": "py -3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/registro_isolamento.py\"", "timeout": 10 }
+        ]
+      }
+    ]
+  },
   "permissions": {
     "allow": [
       "PowerShell(py -3 scripts/*)",

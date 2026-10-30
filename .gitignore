@@ -20,6 +20,9 @@ private/
 # Configuração pessoal do Claude Code (não versionar)
 .claude/settings.local.json
 
+# Registros dos hooks (guarda_shell, isolamento)
+logs/
+
 # Temporários
 __pycache__/
 *.pyc
