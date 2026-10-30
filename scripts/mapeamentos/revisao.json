@@ -1,0 +1,19 @@
+{
+  "_origem": "proposta do Claude na Sessão 3 (30/10/2026) para operacionalizar estilo-conteudo.md e as regras gerais da compliance-matrix",
+  "_status": "a validar por Jonas (OQ-19). Termos proibidos por cliente NÃO ficam aqui: são lidos da compliance-matrix (fonte única, D-012).",
+  "cara_de_ia": [
+    "no mundo de hoje", "nos dias de hoje", "em um mundo cada vez mais", "vamos mergulhar", "mergulhe", "desvende",
+    "desbloqueie", "nao e apenas", "mais do que nunca", "potencialize", "eleve seu", "eleve sua", "transforme sua vida",
+    "e crucial", "e fundamental ressaltar", "vale ressaltar", "em suma", "neste artigo, vamos", "sem mais delongas",
+    "no cenario atual", "cada vez mais competitivo", "jornada de"
+  ],
+  "promessas": {
+    "_nota": "Alertas, não proibições: exigem conferir termos do cliente e a compliance-matrix antes de publicar.",
+    "lista": [
+      "garantido", "garantida", "garantia de", "aprovacao garantida", "aprovado na hora", "100%", "sem consulta",
+      "sem burocracia", "cura", "curar", "resultado imediato", "resultados imediatos", "sem juros", "taxa zero",
+      "o melhor de", "a melhor de", "o unico", "a unica", "numero 1", "sem riscos", "risco zero", "sem dor"
+    ]
+  },
+  "tipos_peca": ["legenda", "gmn", "roteiro", "carrossel", "anuncio", "youtube", "artigo", "relatorio", "geral"]
+}

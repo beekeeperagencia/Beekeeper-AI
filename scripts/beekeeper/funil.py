@@ -79,8 +79,8 @@ def calcular(d, limiares=None):
 def markdown(f):
     linhas = ["| Etapa | Quantidade | Taxa | Base | Custo por etapa | Confiança |", "|---|---|---|---|---|---|"]
     for rotulo, q, taxa, base, custo, conf in f.etapas:
-        linhas.append(f"| {rotulo} | {fmt_num(q)} | {fmt_pct(taxa, 1) if taxa is not None else '—'} | "
-                      f"{base or '—'} | {fmt_brl(custo)} | {conf or '—'} |")
+        linhas.append(f"| {rotulo} | {fmt_num(q)} | {fmt_pct(taxa, 1) if taxa is not None else '-'} | "
+                      f"{base or '-'} | {fmt_brl(custo)} | {conf or '-'} |")
     linhas.append("")
     linhas.append(f"- Maior perda: {f.gargalo or 'não calculável (etapas insuficientes)'}")
     r = f.receita

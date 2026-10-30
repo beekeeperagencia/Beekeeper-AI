@@ -13,9 +13,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from beekeeper import (conhecimento, funil, google, heuristicas, leads, meta, periodo,  # noqa: E402
-                       rastreamento, relatorio)
-from beekeeper.numeros import fmt_brl, fmt_data, fmt_num, ler_texto  # noqa: E402
+from beekeeper import (conhecimento, conteudo, funil, google, heuristicas, leads, meta,  # noqa: E402
+                       periodo, rastreamento, relatorio, revisor)
+from beekeeper.numeros import carregar_mapa, fmt_brl, fmt_data, fmt_num, ler_texto  # noqa: E402
 
 COMANDOS = {}
 
@@ -212,6 +212,36 @@ def cmd_leads(args):
         sys.exit(f"ERRO (LGPD): {erro}")
     print(leads.markdown(leads.analisar(registros, colunas, categorias)))
     return 0
+
+
+# ---------- revisão ----------
+
+@comando("revisar", "revisão de peça/relatório: compliance (matriz), estilo, isolamento, LGPD")
+def cmd_revisar(args):
+    p = argparse.ArgumentParser(prog="bk.py revisar")
+    p.add_argument("arquivo")
+    p.add_argument("--cliente", required=True, help="slug")
+    p.add_argument("--tipo", default="geral", choices=revisor_tipos())
+    p.add_argument("--checklist", action="store_true", help="lista as regras da matriz para conferência manual")
+    a = p.parse_args(args)
+    texto, _ = ler_texto(a.arquivo)
+    ocorrencias = revisor.revisar(texto, a.cliente, a.tipo)
+    if a.tipo in conteudo.VALIDADORES:
+        ocorrencias += conteudo.VALIDADORES[a.tipo](texto)
+    for o in sorted(ocorrencias, key=lambda o: (o.nivel != "erro", o.linha)):
+        print(f"  {o}")
+    erros = sum(o.nivel == "erro" for o in ocorrencias)
+    print(f"{erros} erro(s), {len(ocorrencias) - erros} alerta(s). "
+          + ("REPROVADO: corrigir antes de entregar." if erros else "Sem erro automático: revisar os alertas e o checklist."))
+    if a.checklist:
+        print("\nChecklist manual (compliance-matrix):")
+        for titulo, regra in revisor.checklist(a.cliente):
+            print(f"  [{titulo}] {regra}")
+    return 1 if erros else 0
+
+
+def revisor_tipos():
+    return carregar_mapa("revisao.json")["tipos_peca"]
 
 
 # ---------- conhecimento ----------

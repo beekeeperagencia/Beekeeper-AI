@@ -40,7 +40,7 @@ Fórmulas:
 ### Funil
 | Etapa | Quantidade | Taxa | Base | Custo por etapa | Confiança |
 |---|---|---|---|---|---|
-| Conversas/leads | 37 | — | — | R$ 15,14 | — |
+| Conversas/leads | 37 | - | - | R$ 15,14 | - |
 | Responderam | 29 | 78,4% | ÷ conversas/leads | R$ 19,31 | confiança média (n = 37) |
 | Qualificados | 18 | 62,1% | ÷ responderam | R$ 31,11 | confiança baixa (n = 29) |
 | Orçamentos/propostas | 11 | 61,1% | ÷ qualificados | R$ 50,91 | confiança baixa (n = 18) |
