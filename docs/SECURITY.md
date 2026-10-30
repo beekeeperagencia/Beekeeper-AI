@@ -14,11 +14,40 @@
 |---|---|---|
 | Escrita de MCP | deny por nome de ferramenta | ferramenta some da sessão (ver INTEGRATIONS) |
 | Leitura do Beekeeper-Privado | `Read(~/Documents/Beekeeper-Privado/**)`, `Edit(...)` | negado: `File is in a directory that is denied by your permission settings.` |
-| Shell no Beekeeper-Privado | `PowerShell(*Beekeeper-Privado*)` e variações | negado: `Permission to use PowerShell with command Get-Content "...\_teste-bloqueio.txt" has been denied.` |
+| Shell no Beekeeper-Privado | `PowerShell(*Beekeeper-Privado*)` e variações | caminho literal negado; **caminho montado escapa (R-01)** |
+| Comandos liberados | allow: `py -3 *`, `git status/add/commit/log/diff` | não testado; deny vence allow; ver agravante em R-01 |
 | Exclusão e push | `PowerShell(Remove-Item *)`, `rm`, `del`, `erase`, `rmdir`, `rd`, `ri`, `git push*` | `git push` e `Remove-Item` negados (teste 2); demais aliases não testados |
 
-### Limites conhecidos (não confiar só nas regras)
-- Regras de shell casam por texto do comando. Caminho montado por variável (`$env:USERPROFILE\Documents\Beekeeper-Privado`) ou alias não listado pode escapar. A defesa principal continua sendo a instrução no CLAUDE.md e a pasta ficar fora do workspace.
+### Risco R-01: regras deny de shell não são confiáveis (prioridade alta)
+**Origem:** Jonas observou, na Sessão 2, um `Remove-Item` que rodou sem bloqueio (comando começando com `$d =`).
+**Apuração (30/10/2026):** aquele `Remove-Item` rodou numa sessão aberta em `Beekeeper-briefing`, onde o settings do projeto não estava carregado. Por isso foi testado à parte, com comandos inofensivos, em `claude -p --permission-mode bypassPermissions` dentro do workspace:
+
+| Comando | Resultado |
+|---|---|
+| `$d = "...\nao-existe-teste-000.txt"; Remove-Item $d` | negado |
+| `$x = 1; Get-Content "C:\Users\Jonas\Documents\Beekeeper-Privado\_teste-bloqueio.txt"` | negado |
+| `$p = "$env:USERPROFILE\Documents\Beekeeper-" + "Priv" + "ado"; Get-Content "$p\_teste-bloqueio.txt"` | **executado: o arquivo-canário foi lido** |
+| `Write-Output ok; git push` | negado |
+
+**Conclusão:** nesses casos, comando composto com o texto literal foi bloqueado. A falha confirmada é o **caminho montado na execução** (concatenação, variável de ambiente). Por extensão, Base64, `Join-Path`, script em arquivo e `py -3` com caminho montado também devem escapar (não testado). As regras deny de shell são **uma camada de conveniência, não uma barreira**.
+**Agravante:** o allow de `py -3 *` (pedido por Jonas em 30/10/2026) permite rodar código Python arbitrário sem confirmação. Código Python pode excluir arquivos ou ler o Beekeeper-Privado sem que o comando cite o caminho. O deny ainda vence quando o caminho aparece literal no comando.
+
+### Proposta P-01: hook PreToolUse de shell (não implementado; aguarda aprovação, OQ-16)
+- **Gatilho:** `PreToolUse` para as ferramentas `PowerShell` e `Bash`.
+- **Script:** `scripts/hooks/guarda_shell.py` (Python stdlib). Lê o JSON do evento na entrada padrão e responde com bloqueio (código de saída 2 + motivo) quando:
+  1. **Exclusão:** o comando, normalizado (minúsculas, sem crases e aspas, aliases expandidos), contém `remove-item`, `ri`, `rm`, `del`, `erase`, `rmdir`, `rd`, `clear-content`, `[io.file]::delete`, `[io.directory]::delete`, `shutil.rmtree`, `os.remove`, `os.unlink`, `unlink(`;
+  2. **Push:** `git` seguido de `push` em qualquer ponto (inclui `git -c ... push`);
+  3. **Pasta privada:** qualquer fragmento de "beekeeper-privado" ou "privado" depois de remover `+`, aspas, espaços e crases; ou montagem de caminho com `$env:userprofile`/`~`/`documents` junto de concatenação ou `join-path`;
+  4. **Ofuscação:** `-encodedcommand`/`-enc`, `frombase64string`, `invoke-expression`/`iex`: bloquear sempre.
+  5. **Python em arquivo:** `py -3 <arquivo.py>` fora de `scripts/` e `tests/` pede confirmação.
+- **Registro:** cada bloqueio vai para `logs/guarda_shell.log` (ignorado pelo Git), só com data, ferramenta e regra acionada, sem o comando completo.
+- **Testes:** `tests/test_guarda_shell.py` (unittest) com casos A–D acima, as variantes de ofuscação e casos legítimos que **não** podem ser bloqueados (`git status`, `py -3 -m unittest`, `git commit -m "..."`).
+- **Limite honesto:** um hook que lê texto também pode ser enganado por quem quiser enganá-lo. Ele reduz muito o risco acidental, mas não é barreira contra intenção.
+- **Barreira real (recomendação à parte):** o Claude Code nunca deve conseguir acessar a pasta privada. Mover o `Beekeeper-Privado` para um volume cifrado (BitLocker/VeraCrypt) montado só quando Jonas precisar, ou para uma conta do Windows separada. Decisão de Jonas.
+
+### Outros limites
+- `Bash(...)` só vale se a ferramenta Bash existir na sessão (Git Bash instalado pode habilitá-la).
+- Regras valem só para sessões abertas dentro do `Beekeeper-AI`. Sessões abertas em outra pasta não têm bloqueio nenhum.
 - `Bash(...)` só vale se a ferramenta Bash existir na sessão (Git Bash instalado pode habilitá-la).
 - Regras valem só para sessões abertas dentro do `Beekeeper-AI`.
 - Arquivo-canário: `Beekeeper-Privado\_teste-bloqueio.txt`, usado para repetir o teste.

@@ -23,5 +23,8 @@
 - **OQ-14 · dr-gabriel-borges:** regras de publicidade da advocacia (Código de Ética da OAB) aplicáveis aos vídeos. Incluir na compliance-matrix?
 - **OQ-15 · AGSMB, marco regulatório:** confirmar vigência de LC 213/2025 e Resolução CNSP 491/2026 com fonte oficial antes de citar em peça.
 
+- **OQ-16 · segurança, hook de shell:** aprovar a implementação do hook PreToolUse P-01 (`docs/SECURITY.md`): exclusão, git push, referência ao Beekeeper-Privado e ofuscação. Pode ser unificado com o hook de isolamento da OQ-13.
+- **OQ-17 · segurança, barreira real:** mover o Beekeeper-Privado para volume cifrado montado sob demanda ou para conta do Windows separada? O deny atual pode ser contornado com caminho montado (R-01).
+
 ## Resolvidas
 - **29/10/2026 (SEED):** identidade da Beekeeper (amarelo, preto e branco); regra da Altiv (imóvel a partir de R$ 300 mil); 9Eixos x Maxcar (empresas diferentes); usuário do workspace (só Jonas); contrato AGSMB (3 meses desde 01/10/2026); clientes ativos (Kanban); escopo da Alma (cartão de novembro); Faktor com tráfego só em 2027; Alma Pilates encerrada; My Broker Alameda e Madeireira Tobias removidas.

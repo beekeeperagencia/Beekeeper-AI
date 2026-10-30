@@ -1,5 +1,11 @@
 # Changelog
 
+## 30/10/2026 · Sessão 2, ajustes pós-revisão de Jonas (2º commit)
+- Recriados 6 arquivos do `_TEMPLATE` (marca, oferta, campanhas, kpis, decisoes, fontes); D-013 atualizada.
+- `settings.json`: lista allow para `py -3 *`, `git status/add/commit/log/diff` (D-015).
+- Teste 3 (comandos compostos): compostos com texto literal negados; caminho montado por concatenação leu o arquivo-canário do Beekeeper-Privado. Registrado como risco R-01 em `docs/SECURITY.md`, com proposta de hook PreToolUse P-01 (não implementado; OQ-16) e barreira real (OQ-17). D-016.
+- CLAUDE.md: regra explícita de nunca acessar o Beekeeper-Privado, nem por caminho montado.
+
 ## 30/10/2026 · Sessão 2 / Fase 1: fundação local
 **Criado**
 - Workspace `C:\Users\Jonas\Documents\Beekeeper-AI`, Git local (branch `main`, identidade só no repositório, `core.autocrlf=false`, `.gitattributes` com LF).
@@ -14,7 +20,7 @@
 
 **Testado:** UTF-8 sem BOM; deny de MCP, Read, PowerShell, `git push`, `Remove-Item`; carregamento do CLAUDE.md; `env` do settings; higiene (0 problemas).
 
-**Não feito por decisão de Jonas:** cadastro da Aprova Brasil; arquivos vazios do `_TEMPLATE`.
+**Não feito por decisão de Jonas:** cadastro da Aprova Brasil.
 
 ## 29/10/2026 · Sessão 1 / Fase 0: diagnóstico
 - Auditoria do ambiente e arquitetura aprovadas (somente leitura).

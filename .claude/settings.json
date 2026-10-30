@@ -4,6 +4,14 @@
     "PYTHONUTF8": "1"
   },
   "permissions": {
+    "allow": [
+      "PowerShell(py -3 *)",
+      "PowerShell(git status*)",
+      "PowerShell(git add *)",
+      "PowerShell(git commit *)",
+      "PowerShell(git log*)",
+      "PowerShell(git diff*)"
+    ],
     "deny": [
       "mcp__claude_ai_Abency__create_post",
       "mcp__claude_ai_Abency__update_post",

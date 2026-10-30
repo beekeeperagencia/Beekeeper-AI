@@ -59,3 +59,6 @@ Mesmo método, `--tools "PowerShell"`.
 Conclusão: deny de shell funciona; `env` do settings é aplicado; CLAUDE.md do projeto é carregado automaticamente quando a sessão abre no workspace. **confirmado**
 
 Não testado: aliases `rm`, `del`, `erase`, `rmdir`, `rd`, `ri` individualmente; regras `Bash(...)` (ferramenta Bash não habilitada nos testes).
+
+### Teste 3 (30/10/2026): comandos compostos e caminho montado
+Resultado completo em `docs/SECURITY.md` (R-01): compostos com texto literal foram negados; caminho montado por concatenação **leu o arquivo-canário**.

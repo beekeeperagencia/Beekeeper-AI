@@ -2,13 +2,24 @@
 
 > Log cronológico. Mais recente no topo. Formato: `templates/decisao.md`. Alterar entradas existentes exige aprovação do Jonas.
 
+### D-016 · 30/10/2026 · Regras deny de shell rebaixadas a camada de conveniência
+- **Contexto:** teste com comando composto mostrou que caminho montado na execução escapa do deny de shell (`docs/SECURITY.md`, R-01).
+- **Decisão:** registrar o risco; propor hook PreToolUse (P-01) sem implementar agora. A proteção do Beekeeper-Privado não é considerada garantida.
+- **Quem decidiu:** Jonas (registro e proposta); implementação pendente (OQ-16).
+
+### D-015 · 30/10/2026 · Lista allow de comandos
+- **Decisão:** allow sem confirmação para `py -3 *`, `git status`, `git add`, `git commit`, `git log`, `git diff`. O deny continua prevalecendo sobre o allow.
+- **Risco aceito:** `py -3 *` executa Python arbitrário sem confirmação (SECURITY R-01, agravante).
+- **Quem decidiu:** Jonas.
+
 ### D-014 · 30/10/2026 · Aprova Brasil sem cadastro
 - **Decisão:** a prospect Aprova Brasil não ganha cadastro em `knowledge/`. Slug retirado do CLAUDE.md e da compliance-matrix.
 - **Quem decidiu:** Jonas.
 
-### D-013 · 30/10/2026 · Template de cliente enxuto
-- **Decisão:** `_TEMPLATE/` contém `README.md` (descreve todos os arquivos possíveis) e `perfil.md`. Os demais (marca, oferta, campanhas, kpis, decisoes, fontes) são criados quando houver conteúdo.
-- **Quem decidiu:** Jonas recusou a criação dos arquivos vazios.
+### D-013 · 30/10/2026 · Template de cliente completo
+- **Decisão:** `_TEMPLATE/` tem README, perfil, marca, oferta, campanhas, kpis, decisoes e fontes. No cadastro real, cria-se só o que tiver conteúdo (perfil e fontes obrigatórios).
+- **Histórico:** os 6 arquivos foram recusados por engano e recriados no mesmo dia.
+- **Quem decidiu:** Jonas.
 
 ### D-012 · 30/10/2026 · Compliance em fonte única
 - **Decisão:** regras de compliance ficam só em `knowledge/agency/compliance-matrix.md`. Cadastros apontam para a seção do cliente; não há `compliance.md` por cliente.

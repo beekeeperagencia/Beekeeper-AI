@@ -42,7 +42,7 @@ Decisão relevante segue FPCL: Fale → Planeje → Confronte → Libere. Opera�
 ## Segurança e LGPD
 - Nunca solicite nem grave senha, token, chave de API, cookie ou URL de conector que contenha token (a URL do conector CarrosseiA nunca aparece em docs, logs ou commits).
 - Nomes de leads e associados nunca entram na base. Em relatórios: Lead-001, Lead-002.
-- Contratos e financeiro da agência: `C:\Users\Jonas\Documents\Beekeeper-Privado`, fora do workspace e com leitura bloqueada.
+- Contratos e financeiro da agência: `C:\Users\Jonas\Documents\Beekeeper-Privado`, fora do workspace. Nunca acessar, nem por caminho montado, script ou Python. O bloqueio técnico é parcial (`docs/SECURITY.md`, R-01); esta regra vale por si.
 - Antes de todo commit: `py -3 scripts/verificar_higiene.py`.
 
 ## Ferramentas reais

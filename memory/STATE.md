@@ -17,6 +17,7 @@
 7. Commit + atualizar este arquivo.
 
 ## Pendências com Jonas (prioridade)
+0. **Segurança (alta):** decidir OQ-16 (hook de shell P-01) e OQ-17 (barreira real para o Beekeeper-Privado). Hoje o deny de shell é contornável com caminho montado (SECURITY R-01), e `py -3 *` está liberado sem confirmação.
 1. **Exports Meta Ads de set/out da AGSMB até 15/11/2026** (define o piloto: D-008, OQ-08).
 2. Aplicar canal `stable` do Claude Code (comando no resumo da Sessão 2; D-007).
 3. Decidir OQ-11 (ativos da 9Eixos no BM da agência) e OQ-10 (escopo da 9Eixos).
@@ -27,4 +28,4 @@
 ## Avisos
 - Regras do projeto só valem com o Claude Code aberto dentro de `Beekeeper-AI`.
 - Terminais abertos antes da instalação do Git não o enxergam: abrir terminal novo.
-- Arquivos do `_TEMPLATE` além de README/perfil não existem por decisão (D-013).
+- Se OQ-16 for aprovada antes da Sessão 3, implementar o hook P-01 primeiro (com `tests/test_guarda_shell.py`), possivelmente junto com o hook de isolamento da OQ-13.

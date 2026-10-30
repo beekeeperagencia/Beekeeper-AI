@@ -20,7 +20,7 @@ Beekeeper-AI/
 │   └── skills/               # Fase 2: auditoria-meta-ads, relatorio-performance, triagem-inbox
 ├── knowledge/
 │   ├── agency/               # serviços, equipe, ferramentas, identidade, compliance-matrix, glossário
-│   ├── clients/_TEMPLATE/    # README + perfil; demais arquivos sob demanda
+│   ├── clients/_TEMPLATE/    # README + perfil, marca, oferta, campanhas, kpis, decisoes, fontes
 │   ├── clients/<slug>/       # perfil, fontes (+ campanhas/marca/oferta/kpis/decisoes se houver)
 │   ├── archive/              # ex-clientes e projetos pontuais
 │   └── playbooks/            # estilo-conteudo, heuristicas-auditoria
@@ -65,4 +65,6 @@ Fora do workspace: `C:\Users\Jonas\Documents\Beekeeper-Privado` (contratos e fin
 ## Permissões (resumo)
 - deny: escrita de MCP (Abency, CarrosseiA `criar_carrossel`, Claude Docs `create/update/delete/batch`); Read/Edit e shell no Beekeeper-Privado; `git push`; comandos de exclusão.
 - ask: pesquisa de keywords, geogrid, `canva_export_design`.
+- allow: `py -3 *`, `git status/add/commit/log/diff`.
+- Limite: deny de shell é camada de conveniência; caminho montado escapa (SECURITY R-01). Hook PreToolUse proposto (P-01, OQ-16).
 - Detalhes e resultado dos testes: `docs/INTEGRATIONS.md` e `docs/SECURITY.md`.
