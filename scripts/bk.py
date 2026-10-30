@@ -312,6 +312,43 @@ def cmd_nome_arquivo(args):
     return 0
 
 
+# ---------- SEO ----------
+
+@comando("seo-pagina", "auditoria factual de HTML salvo: title, meta, H1, alt, canonical, noindex, schema, NAP")
+def cmd_seo_pagina(args):
+    p = argparse.ArgumentParser(prog="bk.py seo-pagina")
+    p.add_argument("html")
+    p.add_argument("--nap", help="JSON {nome, telefone, endereco} do cadastro do cliente")
+    p.add_argument("--cidade")
+    a = p.parse_args(args)
+    nap = None
+    if a.nap:
+        with open(a.nap, encoding="utf-8") as f:
+            nap = json.load(f)
+    problemas, pagina = seo.auditar_pagina(ler_texto(a.html)[0], nap, a.cidade)
+    print(f"title: {pagina.title or 'ausente'}")
+    print(f"description: {pagina.description or 'ausente'}")
+    print(f"títulos: {', '.join(f'H{n}' for n, _ in pagina.headings) or 'nenhum'}")
+    print(f"schema: {', '.join(seo.tipos_schema(pagina)) or 'nenhum'}")
+    return imprimir_verificacao(problemas)
+
+
+@comando("schema-local", "gera JSON-LD LocalBusiness (e FAQPage) a partir de JSON com dados do cadastro")
+def cmd_schema_local(args):
+    p = argparse.ArgumentParser(prog="bk.py schema-local")
+    p.add_argument("json", help="{nome, tipo, telefone, url, rua, bairro, cidade, uf, cep, ...; faq: [[p, r], ...]}")
+    a = p.parse_args(args)
+    with open(a.json, encoding="utf-8") as f:
+        dados = json.load(f)
+    try:
+        print(seo.bloco_jsonld(seo.schema_local(dados)))
+        if dados.get("faq"):
+            print(seo.bloco_jsonld(seo.schema_faq(dados["faq"])))
+    except seo.ErroSchema as erro:
+        sys.exit(f"ERRO: {erro}")
+    return 0
+
+
 # ---------- vídeo ----------
 
 @comando("srt", "legenda SRT com tempo ESTIMADO a partir do roteiro (5 partes) ou texto corrido")

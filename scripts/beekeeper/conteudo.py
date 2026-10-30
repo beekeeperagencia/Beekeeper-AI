@@ -10,6 +10,7 @@ import re
 
 from .numeros import normalizar_texto
 from .revisor import Ocorrencia
+from .seo import validar_artigo
 
 SLIDE = re.compile(r"^#{2,3}\s*slide\s*(\d+)", re.I | re.M)
 CAMPO = re.compile(r"^\s*(t[ií]tulo|apoio)\s*:\s*(.*)$", re.I | re.M)
@@ -123,6 +124,7 @@ def repeticao(legenda, roteiro, limite=0.5):
 
 
 VALIDADORES = {
+    "artigo": validar_artigo,
     "carrossel": validar_carrossel,
     "roteiro": validar_roteiro,
     "legenda": validar_legenda,

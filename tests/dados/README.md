@@ -17,4 +17,6 @@ Nunca usar estes números em relatório de cliente.
 | `funil_SINTETICO.json` | funil de um período com mensalidade e permanência (receita recorrente) |
 | `carrossel_SINTETICO.md` | carrossel no formato da skill (6 slides, título/apoio, CTA final) |
 | `roteiro_SINTETICO.md` | roteiro de anúncio nas 5 partes, em primeira pessoa |
+| `pagina_SINTETICO_ruim.html` / `pagina_SINTETICO_boa.html` | auditoria de SEO de página (com e sem problemas) |
+| `artigo_SINTETICO.md` | artigo de blog no formato da skill (título SEO, meta, H1, FAQ) |
 | `arte_SINTETICO.json` | dados de arte com as cores da agência (Favo de Ideias de teste) |
