@@ -13,3 +13,5 @@ Nunca usar estes números em relatório de cliente.
 | `meta_SINTETICO_dois_periodos.csv` | dois períodos do mesmo anúncio: fadiga x leilão (H1) |
 | `google_SINTETICO_termos.csv` | termos de pesquisa com 2 linhas de título, total, `--`, intenção errada, amostra pequena |
 | `site_SINTETICO.html` | Pixel duplicado, GTM sem noscript, GA4 direto, Google Ads sem conversão, 2 números de WhatsApp |
+| `leads_SINTETICO.csv` | leads anonimizados (Lead-001...) com motivo de perda e tempo de resposta |
+| `funil_SINTETICO.json` | funil de um período com mensalidade e permanência (receita recorrente) |

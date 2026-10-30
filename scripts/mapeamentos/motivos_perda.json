@@ -1,0 +1,21 @@
+{
+  "_origem": "proposta do Claude na Sessão 3 (30/10/2026), a partir da skill qualidade-de-leads do briefing (seção 6)",
+  "_status": "a validar por Jonas (OQ-19). Palavras-chave casadas sem acento e em minúsculas; a primeira categoria que casar vence.",
+  "categorias": {
+    "midia": ["fora da regiao", "outra cidade", "outro estado", "nao pediu", "clicou sem querer", "engano", "curioso", "fora do perfil", "nao e o publico", "menor de idade", "procurava emprego", "procurava outro servico"],
+    "oferta": ["preco", "caro", "valor", "concorrente", "mais barato", "nao tem o servico", "nao atende", "condicao", "prazo", "parcelamento", "nao aprovado", "sem credito"],
+    "atendimento": ["demorou", "sem resposta da empresa", "nao retornamos", "esqueceu", "nao fez follow", "sem follow", "atendimento", "vendedor nao respondeu"],
+    "lead_sumiu": ["nao respondeu", "parou de responder", "visualizou", "sumiu", "sem retorno do cliente", "ghost"],
+    "crm": ["sem registro", "nao registrado", "perdido no crm", "sem etiqueta", "sem informacao"]
+  },
+  "colunas": {
+    "lead": ["lead", "id", "id_lead"],
+    "origem": ["origem", "anuncio", "criativo", "campanha", "fonte"],
+    "respondeu": ["respondeu", "lead_respondeu"],
+    "tempo_resposta_min": ["tempo_resposta_min", "tempo_primeira_resposta_min", "tempo_resposta"],
+    "qualificado": ["qualificado"],
+    "orcamento": ["orcamento", "proposta"],
+    "venda": ["venda", "fechou", "vendido"],
+    "motivo_perda": ["motivo_perda", "motivo", "motivo da perda"]
+  }
+}

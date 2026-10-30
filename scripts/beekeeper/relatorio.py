@@ -74,6 +74,45 @@ def secao_funil(funil):
     return modulo_funil.markdown(modulo_funil.calcular(funil))
 
 
+def periodico(cliente, canal, exp, linhas_atual, linhas_anterior, comparacao_md, sintetico=False, funil=None,
+              leads_md=None, data_extracao=None):
+    """Relatório semanal/mensal: período, fonte, limitações, métricas, insights, decisões, próximos passos."""
+    ia = min((r["inicio"] for r in linhas_atual if r.get("inicio")), default=None)
+    fa = max((r["fim"] for r in linhas_atual if r.get("fim")), default=None)
+    ib = min((r["inicio"] for r in linhas_anterior if r.get("inicio")), default=None)
+    fb = max((r["fim"] for r in linhas_anterior if r.get("fim")), default=None)
+    s = _selo(sintetico)
+    arquivos = ", ".join(Path(a).name for a in exp.arquivo.split(" + "))
+    partes = [
+        f"# Relatório de performance: {cliente} · {canal} · {fmt_data(ia)} a {fmt_data(fa)}"
+        + (" · DEMONSTRAÇÃO" if sintetico else ""),
+        "",
+        f"> Gerado em: {date.today().isoformat()} por `scripts/bk.py` · Status: rascunho, não revisado por Jonas",
+        f"> {SELO}" if sintetico else "> Dados reais do cliente: não circular fora da tarefa deste cliente.",
+        "",
+        "## 1. Período e fonte" + s,
+        f"- Atual: {fmt_data(ia)} a {fmt_data(fa)} · Comparado com: {fmt_data(ib)} a {fmt_data(fb)}",
+        f"- Fonte: {arquivos} · Data de extração: {data_extracao or 'não informada'}",
+        "",
+        "## 2. Limitações" + s,
+    ]
+    partes += [f"- {a}" for a in exp.avisos if a.nivel != "info"] or ["- Sem avisos de qualidade do export."]
+    if (fa and ia and fb and ib) and (fa - ia) != (fb - ib):
+        partes.append("- Períodos com durações diferentes: comparar taxas, não totais.")
+    partes += ["- Variação com base pequena engana: ver a linha de confiança de cada entidade.",
+               "", "## 3. Métricas" + s, comparacao_md, "",
+               "## 4. Funil" + s, secao_funil(funil)]
+    if leads_md:
+        partes += ["", "### Qualidade dos leads", leads_md]
+    partes += ["", "## 5. Insights" + s,
+               "[COMPLETAR] 3 a 5 leituras, cada uma com evidência (número e n), hipótese e confiança. "
+               "Separar dado de hipótese.", "",
+               "## 6. Decisões" + s, "[COMPLETAR] o que foi decidido no período e por quem (ou 'nenhuma').", "",
+               "## 7. Próximos passos" + s,
+               "[COMPLETAR] ações em manter / testar / corrigir / pausar somente após aprovação / dados que faltam."]
+    return "\n".join(partes) + "\n"
+
+
 def rascunho(cliente, canal, exp, achados, colunas, formulas, campos_nome, sintetico=False, funil=None,
              data_extracao=None):
     hoje = date.today().isoformat()

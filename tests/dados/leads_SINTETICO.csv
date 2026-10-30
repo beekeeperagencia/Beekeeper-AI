@@ -1,0 +1,11 @@
+lead,origem,respondeu,tempo_resposta_min,qualificado,orcamento,venda,motivo_perda
+Lead-001,Video prova,sim,5,sim,sim,sim,
+Lead-002,Video prova,sim,8,sim,sim,nao,achou caro
+Lead-003,Video prova,sim,12,sim,sim,nao,preço acima do concorrente
+Lead-004,Video prova,nao,,nao,nao,nao,não respondeu
+Lead-005,Arte X,sim,240,sim,nao,nao,demorou para receber resposta
+Lead-006,Arte X,sim,180,nao,nao,nao,outra cidade
+Lead-007,Arte X,nao,,nao,nao,nao,
+Lead-008,Arte nova,sim,7,sim,sim,sim,
+Lead-009,Arte nova,sim,9,sim,sim,nao,valor da adesão
+Lead-010,Arte nova,sim,6,nao,nao,nao,queria saber de outro assunto

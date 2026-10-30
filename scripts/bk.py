@@ -13,7 +13,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from beekeeper import conhecimento, funil, google, heuristicas, meta, rastreamento, relatorio  # noqa: E402
+from beekeeper import (conhecimento, funil, google, heuristicas, leads, meta, periodo,  # noqa: E402
+                       rastreamento, relatorio)
 from beekeeper.numeros import fmt_brl, fmt_data, fmt_num, ler_texto  # noqa: E402
 
 COMANDOS = {}
@@ -144,6 +145,72 @@ def cmd_funil(args):
     print(funil.markdown(funil.calcular(dados)))
     for achado in heuristicas.funil(dados):
         print(achado.markdown())
+    return 0
+
+
+def separar_periodos(linhas):
+    """Se o export tiver exatamente dois períodos distintos, devolve (anterior, atual)."""
+    periodos = sorted({(r.get("inicio"), r.get("fim")) for r in linhas if r.get("inicio")})
+    if len(periodos) != 2:
+        return None
+    anterior, atual = periodos
+    return ([r for r in linhas if (r.get("inicio"), r.get("fim")) == anterior],
+            [r for r in linhas if (r.get("inicio"), r.get("fim")) == atual])
+
+
+@comando("relatorio-periodo", "relatório semanal/mensal Meta: período atual x anterior, funil e leads")
+def cmd_relatorio_periodo(args):
+    p = argparse.ArgumentParser(prog="bk.py relatorio-periodo")
+    p.add_argument("arquivos", nargs="+", help="export(s) do período atual (ou um export com os dois períodos)")
+    p.add_argument("--anterior", nargs="*", default=[], help="export(s) do período anterior")
+    p.add_argument("--cliente", required=True)
+    p.add_argument("--por", default="campanha", choices=["campanha", "conjunto", "anuncio", "total"])
+    p.add_argument("--funil")
+    p.add_argument("--leads", help="CSV anonimizado de leads (Lead-001...)")
+    p.add_argument("--extracao")
+    p.add_argument("--sintetico", action="store_true")
+    p.add_argument("--saida")
+    a = p.parse_args(args)
+    todos = a.arquivos + a.anterior
+    exp = meta.combinar([meta.ler(c) for c in todos])
+    if a.anterior:
+        nomes_ant = {str(Path(x)) for x in a.anterior}
+        exp_ant = meta.combinar([meta.ler(c) for c in nomes_ant])
+        exp_atu = meta.combinar([meta.ler(c) for c in a.arquivos])
+        anterior, atual = exp_ant.linhas, exp_atu.linhas
+    else:
+        partes = separar_periodos(exp.linhas)
+        if partes is None:
+            sys.exit("ERRO: informe --anterior, ou use um export com exatamente dois períodos distintos.")
+        anterior, atual = partes
+    por = None if a.por == "total" else a.por
+    comparacao = periodo.markdown(periodo.comparar(atual, anterior, por))
+    dados_funil = funil.carregar(a.funil) if a.funil else None
+    if dados_funil is not None and dados_funil.get("investimento") is None:
+        dados_funil["investimento"] = sum(r.get("valor_usado") or 0 for r in atual)
+    leads_md = None
+    if a.leads:
+        try:
+            registros, colunas, categorias = leads.ler(a.leads)
+        except leads.DadoPessoal as erro:
+            sys.exit(f"ERRO (LGPD): {erro}")
+        leads_md = leads.markdown(leads.analisar(registros, colunas, categorias))
+    texto = relatorio.periodico(a.cliente, "Meta Ads", exp, atual, anterior, comparacao,
+                                eh_sintetico(todos, a.sintetico), dados_funil, leads_md, a.extracao)
+    saida_relatorio(texto, a.saida)
+    return 1 if exp.erros else 0
+
+
+@comando("leads", "qualidade de leads (CSV anonimizado): mídia x oferta x atendimento x CRM")
+def cmd_leads(args):
+    p = argparse.ArgumentParser(prog="bk.py leads")
+    p.add_argument("csv")
+    a = p.parse_args(args)
+    try:
+        registros, colunas, categorias = leads.ler(a.csv)
+    except leads.DadoPessoal as erro:
+        sys.exit(f"ERRO (LGPD): {erro}")
+    print(leads.markdown(leads.analisar(registros, colunas, categorias)))
     return 0
 
 
