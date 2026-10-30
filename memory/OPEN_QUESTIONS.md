@@ -21,6 +21,18 @@
 
 - **OQ-18 · 9eixos-brasil, migração de BM:** executar o plano de `knowledge/clients/9eixos-brasil/decisoes.md` (validar regras atuais da Meta, combinar com o cliente, definir data).
 
+### Novas (Sessão 3, construção dos agentes)
+- **OQ-19 · pontos de corte e listas propostos pelo Claude:** validar ou ajustar. Todos estão em `scripts/mapeamentos/` e são editáveis:
+  - `limiares.json`: confiança baixa abaixo de n = 30 e média abaixo de 100; CTR 0% conta como rejeição a partir de 1.000 impressões; fadiga só com frequência ≥ 2,0 e piora ≥ 30% no custo por resultado; suspeita de atendimento a partir de 30 conversas sem venda; candidato a negativa no Google com R$ 30 ou 10 cliques sem conversão.
+  - `revisao.json`: frases com "cara de IA" e palavras de promessa que geram alerta.
+  - `google_ads.json`: termos de intenção errada (curso, emprego, grátis...).
+  - `motivos_perda.json`: palavras que classificam perda em mídia, oferta, atendimento, lead que sumiu e CRM.
+- **OQ-20 · instalar ffmpeg (e transcrição, ex.: Whisper)?** Sem isso, o Editor de Vídeo só gera os comandos e a legenda fica com tempo estimado. Instalar exige aprovação (CLAUDE.md).
+- **OQ-21 · limites de plataforma marcados "a validar":** post de GMN 1.500 caracteres, descrição de produto 1.000, resposta a avaliação 4.096, imagem no Meta até 30 MB, legenda de vídeo com 2 linhas de 42 caracteres e até 17 caracteres/s, áudio em -14 LUFS. Conferir na interface vigente e com o Breno (padrão de legenda e áudio).
+- **OQ-22 · exports reais:** um CSV real do Meta e um do Google Ads (qualquer cliente, só para conferir os cabeçalhos) validam os mapeamentos. Hoje os parsers só foram testados com dados sintéticos.
+- **OQ-23 · agentes do plano que não foram construídos:** o Estrategista de Tráfego (planejamento de campanha por arquivo de importação) e o Analista de CRM (Kommo) ficaram de fora da lista desta sessão. Rastreamento entrou no Gestor de Tráfego e qualidade de leads no Analista. Construir os dois depois ou manter fora?
+- **OQ-24 · Aprova Brasil no Revisor:** o Revisor acusa menção a outro cliente pelos nomes do `memory/INDEX.md`. A Aprova Brasil não tem cadastro (D-014), então uma menção a ela numa peça da AGSMB, Maxcar ou 9Eixos passa sem alerta. Vale ter uma lista curta de "nomes sensíveis sem cadastro", ou isso contraria a D-014?
+
 ## Resolvidas
 - **30/10/2026 · OQ-12:** D-011 (LESSONS fora de tarefas de cliente) e D-012 (compliance em fonte única) aprovadas por Jonas.
 - **30/10/2026 · OQ-10:** escopo da 9Eixos = Kanban (D-019).

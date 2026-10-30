@@ -2,6 +2,12 @@
 
 > Log cronológico. Mais recente no topo. Formato: `templates/decisao.md`. Alterar entradas existentes exige aprovação do Jonas.
 
+### D-021 · 30/10/2026 · Construção autônoma dos 9 agentes do roadmap
+- **Contexto:** o briefing limitava a Fase 2 a 2 agentes e 3 Skills e pedia proposta e aprovação antes de cada etapa seguinte.
+- **Decisão:** Jonas mandou concluir a Sessão 3 e construir em sequência, sem aprovação a cada passo: Gestor de Conhecimento, Gestor de Tráfego (Meta, Google, rastreamento), Analista (relatórios e funil), Revisor (compliance e estilo), Social Media, Designer, Editor de Vídeo, SEO de Blog e Site e GMN. Cada um com agente, Skills, testes com dados sintéticos e commit. O que não bloqueia vai para OPEN_QUESTIONS.
+- **Consequência:** os 9 agentes e as 19 Skills estão em **beta**. O critério de produção do ROADMAP continua valendo: 3 casos reais aprovados e passagem pelo Revisor. A lista substitui os agentes 3 a 10 do `docs/ARCHITECTURE.md` (ver OQ-23 para os que ficaram de fora).
+- **Quem decidiu:** Jonas (instrução de 30/10/2026). Registro feito pelo Claude.
+
 ### D-020 · 30/10/2026 · 9Eixos: risco do BM aceito e migração planejada
 - **Contexto:** ativos de Meta Ads da 9Eixos no BM "Beekeeper Agencia" (OQ-11, L-11).
 - **Decisão:** risco aceito por ora; planejar migração dos ativos para o BM do cliente, com a Beekeeper como parceira. Plano em `knowledge/clients/9eixos-brasil/decisoes.md`.

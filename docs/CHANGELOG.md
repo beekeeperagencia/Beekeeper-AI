@@ -1,5 +1,23 @@
 # Changelog
 
+## 30/10/2026 · Sessão 3, conclusão e construção dos 9 agentes (modo autônomo, D-021)
+**Sessão 3 concluída**
+- Hooks repetidos em sessão interativa (teste 6). Formato de agente (`.claude/agents/<nome>.md`: `name`, `description`, `tools`) e de Skill (`.claude/skills/<nome>/SKILL.md`: `name`, `description`) confirmados.
+- Parser de CSV do Meta: cabeçalhos PT/EN em `scripts/mapeamentos/meta_ads.json`, números BR/US, datas, vazios, totais, duplicatas, conflitos, sobreposição de período, coerência de CTR/CPC, tipos de resultado misturados.
+- Relatório DEMONSTRAÇÃO: `reports/demo/2026-10-30_auditoria-meta-DEMONSTRACAO.md`.
+- Teste de isolamento com pedido adversarial (teste 7). O hook `registro_isolamento.py` deixou de contar Glob/Grep na raiz fora de `clients/` como leitura de todos os clientes (falso positivo) e passou a guardar o padrão.
+
+**Agentes (beta, um commit cada):** gestor-conhecimento, gestor-trafego, analista, revisor, social-media, designer, editor-video, seo-site, gmn. **19 Skills** (lista em `memory/STATE.md`).
+
+**Ferramenta `scripts/bk.py`** (biblioteca padrão), com 24 comandos: `meta`, `auditar-meta`, `auditar-google`, `rastreamento`, `funil`, `relatorio-periodo`, `leads`, `revisar`, `arte-montar`, `arte-render`, `arte-verificar`, `nome-arquivo`, `seo-pagina`, `schema-local`, `gmn-post`, `gmn-produto`, `gmn-avaliacoes`, `srt`, `srt-verificar`, `ffmpeg-plano`, `triagem`, `cadastro-checar`, `cadastro-novo`, `isolamento`.
+- Revisor lê termos proibidos e assinatura obrigatória direto da `compliance-matrix.md` (sem cópia, D-012) e acusa menção a outro cliente pelos nomes do INDEX.
+- Arte: HTML → PNG com o Microsoft Edge headless já instalado (sem instalação nova).
+- Vídeo: ffmpeg não instalado; comandos gerados como texto (OQ-20).
+
+**Testes:** de 29 para cerca de 165 `unittest`, todos com dados SINTÉTICOS (`tests/dados/README.md`). Suíte completa passando antes de cada commit. A última contagem exibida foi 120, antes dos 5 últimos agentes; o total final é soma, não foi conferido.
+
+**Para o Jonas:** OQ-19 a OQ-24. D-021 registrada.
+
 ## 30/10/2026 · Sessão 3, hooks
 - Problema conhecido R-02: o analisador de PowerShell do Claude Code falha em todo comando ("Linha de comando muito longa"), então a lista allow do settings nunca vale. Deny continua valendo (teste 4). Registrado em `docs/SECURITY.md` e `docs/INTEGRATIONS.md`.
 - Hook P-01 `scripts/hooks/guarda_shell.py`: deny para exclusão, push, Beekeeper-Privado, caminho montado e ofuscação; ask para Python fora da regra; allow para a lista da D-015 em comando simples (contorna o R-02).
