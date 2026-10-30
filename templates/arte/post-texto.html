@@ -1,0 +1,33 @@
+<!doctype html>
+<!-- Modelo de arte "post-texto" (Beekeeper AI OS). Campos entre chaves duplas preenchidos por: py -3 scripts/bk.py arte-montar -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+  :root {
+    --fundo: {{cor_fundo}};
+    --texto: {{cor_texto}};
+    --destaque: {{cor_destaque}};
+  }
+  html, body { margin: 0; width: {{largura}}px; height: {{altura}}px; overflow: hidden; }
+  body {
+    background: var(--fundo); color: var(--texto);
+    font-family: "{{fonte_titulo}}", "Montserrat", Arial, sans-serif;
+    display: flex; flex-direction: column; justify-content: center;
+    box-sizing: border-box; padding: 0 96px;
+  }
+  .selo { font-size: 30px; font-weight: 700; letter-spacing: 6px; color: var(--destaque); margin-bottom: 40px; }
+  h1 { font-size: {{tamanho_titulo}}px; line-height: 1.1; font-weight: 800; margin: 0 0 48px; }
+  p { font-family: "{{fonte_texto}}", "Montserrat", Arial, sans-serif; font-size: 42px; line-height: 1.35;
+      font-weight: 500; margin: 0; max-width: 860px; }
+  .rodape { position: absolute; left: 96px; right: 96px; bottom: 80px; font-size: 32px; font-weight: 700;
+            color: var(--destaque); }
+</style>
+</head>
+<body>
+  <div class="selo">{{selo}}</div>
+  <h1>{{titulo}}</h1>
+  <p>{{apoio}}</p>
+  <div class="rodape">{{rodape}}</div>
+</body>
+</html>

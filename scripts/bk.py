@@ -13,8 +13,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from beekeeper import (conhecimento, conteudo, funil, google, heuristicas, leads, meta,  # noqa: E402
-                       periodo, rastreamento, relatorio, revisor)
+from beekeeper import (arte, conhecimento, conteudo, funil, google, heuristicas, leads,  # noqa: E402
+                       meta, periodo, rastreamento, relatorio, revisor, seo)
 from beekeeper.numeros import carregar_mapa, fmt_brl, fmt_data, fmt_num, ler_texto  # noqa: E402
 
 COMANDOS = {}
@@ -245,6 +245,71 @@ def cmd_revisar(args):
 
 def revisor_tipos():
     return carregar_mapa("revisao.json")["tipos_peca"]
+
+
+# ---------- arte ----------
+
+@comando("arte-montar", "monta HTML de arte a partir de modelo em templates/arte e dados JSON")
+def cmd_arte_montar(args):
+    p = argparse.ArgumentParser(prog="bk.py arte-montar")
+    p.add_argument("dados", help="JSON com os campos do modelo (cores do marca.md do cliente)")
+    p.add_argument("--modelo", default="post-texto")
+    p.add_argument("--formato", default="feed", choices=list(arte.FORMATOS))
+    p.add_argument("--saida", required=True, help="arquivo .html")
+    a = p.parse_args(args)
+    with open(a.dados, encoding="utf-8") as f:
+        dados = json.load(f)
+    try:
+        texto = arte.montar(a.modelo, a.formato, dados)
+    except (arte.ErroArte, FileNotFoundError) as erro:
+        sys.exit(f"ERRO: {erro}")
+    gravar(a.saida, texto)
+    return 0
+
+
+@comando("arte-render", "renderiza HTML em PNG no tamanho exato do formato (Edge headless)")
+def cmd_arte_render(args):
+    p = argparse.ArgumentParser(prog="bk.py arte-render")
+    p.add_argument("html")
+    p.add_argument("--formato", default="feed", choices=list(arte.FORMATOS))
+    p.add_argument("--saida", required=True, help="arquivo .png (nome SEO: hífen, sem acento, sufixo de cidade)")
+    p.add_argument("--cidade")
+    a = p.parse_args(args)
+    try:
+        saida = arte.renderizar(a.html, a.formato, a.saida)
+    except arte.ErroArte as erro:
+        sys.exit(f"ERRO: {erro}")
+    print(f"gravado: {saida}")
+    return imprimir_verificacao(arte.verificar(saida, a.formato, a.cidade))
+
+
+@comando("arte-verificar", "confere pixels, peso e nome SEO de PNG/JPEG para um formato Meta")
+def cmd_arte_verificar(args):
+    p = argparse.ArgumentParser(prog="bk.py arte-verificar")
+    p.add_argument("imagem")
+    p.add_argument("--formato", required=True, choices=list(arte.FORMATOS))
+    p.add_argument("--cidade")
+    a = p.parse_args(args)
+    return imprimir_verificacao(arte.verificar(a.imagem, a.formato, a.cidade))
+
+
+def imprimir_verificacao(problemas):
+    for nivel, msg in problemas:
+        print(f"  [{nivel}] {msg}")
+    erros = sum(n == "erro" for n, _ in problemas)
+    print("OK: pixels e peso dentro do formato." if not problemas else f"{erros} erro(s), {len(problemas) - erros} alerta(s).")
+    return 1 if erros else 0
+
+
+@comando("nome-arquivo", "nome de arquivo SEO: hífen, sem acento, sufixo de cidade")
+def cmd_nome_arquivo(args):
+    p = argparse.ArgumentParser(prog="bk.py nome-arquivo")
+    p.add_argument("descricao")
+    p.add_argument("--cidade", required=True)
+    p.add_argument("--ext", required=True)
+    a = p.parse_args(args)
+    print(seo.nome_arquivo(a.descricao, a.cidade, a.ext))
+    return 0
 
 
 # ---------- conhecimento ----------
