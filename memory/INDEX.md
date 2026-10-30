@@ -1,6 +1,6 @@
 # Mapa do conhecimento
 
-> Última revisão: 30/10/2026. Atualizar sempre que criar, mover ou arquivar arquivo de conhecimento.
+> Última revisão: 30/10/2026 (fim da Sessão 3). Atualizar sempre que criar, mover ou arquivar arquivo de conhecimento.
 
 ## Clientes ativos (fonte: Kanban, snapshot 29/10/2026)
 | Slug | Cliente | Segmento | Arquivos |
@@ -38,4 +38,13 @@
 
 ## Templates
 - `templates/`: briefing, oferta, campanha, decisao, relatorio, registro-fonte.
+- `templates/arte/post-texto.html`: modelo de arte (designer, `bk.py arte-montar`).
 - `knowledge/clients/_TEMPLATE/`: cadastro de cliente novo.
+
+## Agentes, Skills e ferramenta
+- `.claude/agents/` (9) e `.claude/skills/` (19): tabela em `docs/ARCHITECTURE.md`.
+- `scripts/bk.py` (comandos), `scripts/mapeamentos/` (colunas, limiares e listas editáveis, a validar: OQ-19).
+
+## Relatórios
+- `reports/<slug>/`: relatórios e entregas por cliente.
+- `reports/demo/`: cliente fictício, dados SINTÉTICOS (relatório DEMONSTRAÇÃO). Não é cliente.

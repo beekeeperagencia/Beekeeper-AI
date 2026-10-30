@@ -12,7 +12,7 @@
 - **9 agentes** em `.claude/agents/`: gestor-conhecimento, gestor-trafego, analista, revisor, social-media, designer, editor-video, seo-site, gmn.
 - **19 Skills** em `.claude/skills/`: triagem-inbox, cadastro-cliente, checagem-isolamento, auditoria-meta-ads, auditoria-google-ads, auditoria-rastreamento, relatorio-performance, qualidade-de-leads, revisao-entrega, roteiro-video, carrossel, legenda-post, arte-estatica, briefing-criativo, edicao-video, auditoria-seo-site, artigo-blog, post-gmn, auditoria-gmn.
 - **Ferramenta local:** `py -3 scripts/bk.py <comando>` (biblioteca em `scripts/beekeeper/`, mapeamentos editáveis em `scripts/mapeamentos/`). Lista: `py -3 scripts/bk.py -h`.
-- **Testes:** suíte `unittest` passando no último commit de código (`7e89772`), com dados sintéticos em `tests/dados/`. Total estimado em 165 (soma); contagem final não conferida.
+- **Testes:** 164 `unittest` passando (conferido em 30/10/2026), com dados sintéticos em `tests/dados/`.
 - **Relatório DEMONSTRAÇÃO:** `reports/demo/2026-10-30_auditoria-meta-DEMONSTRACAO.md` (cliente fictício).
 
 ## Verificado nesta sessão
@@ -27,12 +27,10 @@
 - Leituras do Abency (Meta, Google, GSC, GBP, GTM) não chamadas nesta sessão: o formato de retorno não foi testado.
 - ffmpeg não instalado: comandos de vídeo gerados, não executados (OQ-20).
 
-## Onde parou (pausa pedida por Jonas, 30/10/2026)
-Construção dos 9 agentes concluída e commitada. A sessão parou na documentação de fechamento. Já feitos: OPEN_QUESTIONS (OQ-19 a OQ-24), DECISIONS (D-021), CHANGELOG e este STATE.
-**Falta atualizar:** `docs/ARCHITECTURE.md` (tabela de agentes e Skills, árvore com `scripts/beekeeper/`, `scripts/mapeamentos/`, `templates/arte/`, `tests/dados/`), `docs/ROADMAP.md` (status da Fase 2), `memory/INDEX.md` (`templates/arte/`, `reports/demo/`), `README.md` (roteiro mínimo de uso e lista de agentes), `docs/ENVIRONMENT.md` (formato de agentes/Skills confirmado, render com Edge), um ponteiro curto no `CLAUDE.md` para agentes e `bk.py`, e a contagem final de testes.
+## Sessão 3 encerrada
+Documentação de fechamento concluída: ARCHITECTURE, ROADMAP, INDEX, README (roteiro mínimo de uso), ENVIRONMENT e ponteiro no CLAUDE.md. Nada pendente do lado do Claude antes do piloto.
 
 ## Próximo passo
-0. Terminar a documentação listada em "Onde parou" e fazer commit.
 1. Jonas responde as OQ-19 a OQ-24 (lista em `memory/OPEN_QUESTIONS.md`).
 2. Piloto (Fase 3): primeiro export real → `triagem-inbox` → `auditoria-meta-ads` → comparar com a decisão que Jonas já tomou → registrar as divergências. Cada caso aprovado vira `tests/evals/<skill>/`.
 3. Ajustar mapeamentos e limiares com os dados reais.
@@ -48,3 +46,4 @@ Construção dos 9 agentes concluída e commitada. A sessão parou na documenta�
 - Regras do projeto só valem com o Claude Code aberto dentro de `Beekeeper-AI`.
 - Hook P-01: comando de shell cujo texto cite "git push" ou junte `Documents` com `+` é bloqueado, mesmo dentro de texto. Para gravar documentação, usar Edit/Write.
 - Script novo em `scripts/` ou `tests/` pede aprovação até o commit (P-01). Em modo autônomo a aprovação foi automática.
+- Nunca `py -3 -c`: lógica Python vai num arquivo em `scripts/` (pedido do Jonas, 30/10/2026).

@@ -14,7 +14,9 @@
 - Arte: HTML → PNG com o Microsoft Edge headless já instalado (sem instalação nova).
 - Vídeo: ffmpeg não instalado; comandos gerados como texto (OQ-20).
 
-**Testes:** de 29 para cerca de 165 `unittest`, todos com dados SINTÉTICOS (`tests/dados/README.md`). Suíte completa passando antes de cada commit. A última contagem exibida foi 120, antes dos 5 últimos agentes; o total final é soma, não foi conferido.
+**Testes:** de 29 para 164 `unittest` (conferido), todos com dados SINTÉTICOS (`tests/dados/README.md`).
+
+**Fechamento:** ARCHITECTURE (agentes, árvore, ferramentas), ROADMAP (status), INDEX, README (agentes e roteiro mínimo de uso), ENVIRONMENT (formatos confirmados, Edge, sem `py -3 -c`), ponteiro no CLAUDE.md.
 
 **Para o Jonas:** OQ-19 a OQ-24. D-021 registrada.
 

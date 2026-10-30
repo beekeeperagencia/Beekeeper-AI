@@ -21,7 +21,9 @@
 | Git | 2.56.0.windows.3 | instalado na Sessão 2 (winget); `core.autocrlf=true` no sistema, neutralizado por `.gitattributes` |
 | VS Code | 1.143.1, `code` no PATH | instalado na Sessão 2 (winget) |
 | Node, npm, gh | não instalados | desnecessários até agora |
-| ffmpeg | não instalado | só no pipeline de vídeo (roadmap) |
+| ffmpeg | não instalado | Editor de Vídeo só gera os comandos; instalar exige aprovação (OQ-20) |
+| Microsoft Edge | `C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe` | usado em modo headless pelo designer para HTML → PNG; tamanho exato confirmado nos 3 formatos Meta (30/10/2026) |
+| Pillow | não instalado | desnecessário: arte é renderizada pelo Edge |
 | winget | disponível | |
 
 ## Codificação
@@ -37,14 +39,16 @@
 | Settings de projeto | `.claude/settings.json` (versionado) | confirmado por teste de deny |
 | Settings local | `.claude/settings.local.json` (ignorado pelo Git) | não usado |
 | Settings de usuário | `~/.claude/settings.json` (`theme`, `autoUpdatesChannel`) | confirmado |
-| Agents de projeto | `.claude/agents/<nome>.md` | formato da documentação; **não verificado** (Fase 2) |
-| Skills de projeto | `.claude/skills/<nome>/SKILL.md` | formato da documentação; **não verificado** (Fase 2) |
-| Hooks | chave `hooks` no settings | não usado; avaliar na Fase 2 (OQ-13) |
+| Agents de projeto | `.claude/agents/<nome>.md` (frontmatter `name`, `description`, `tools`) | confirmado na 2.1.308 (teste 6, INTEGRATIONS): 9 agentes reconhecidos |
+| Skills de projeto | `.claude/skills/<nome>/SKILL.md` (frontmatter `name`, `description`) | confirmado (teste 6): 19 Skills listadas e invocáveis por `/nome` |
+| Hooks | chave `hooks` no settings: `guarda_shell.py` e `registro_isolamento.py` | em uso desde a Sessão 3; confirmado (testes 5 e 6) |
 | Memória automática | `~/.claude/projects/<caminho>/memory/`, índice `MEMORY.md`, por caminho de projeto, fora do repositório | confirmado (pasta existe) |
 | MCPs | conectores Claude.ai herdados da conta: Abency, CarrosseiA, Claude Docs; nenhum em `~/.claude.json` | confirmado (`claude mcp list`) |
 | Plugins | só marketplace oficial | confirmado |
 
 ## Comandos úteis
 - Versão: `claude --version` · Saúde: `claude doctor` · MCPs: `claude mcp list`.
-- Testes Python: `py -3 -m unittest discover -s tests`.
+- Testes Python: `py -3 -m unittest discover -s tests` (164 testes em 30/10/2026).
+- Ferramenta do projeto: `py -3 scripts/bk.py -h`.
+- Python sempre a partir de arquivo em `scripts/`; nunca `py -3 -c` (pedido do Jonas, 30/10/2026).
 - Higiene antes de commit: `py -3 scripts/verificar_higiene.py`.
