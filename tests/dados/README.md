@@ -15,3 +15,5 @@ Nunca usar estes números em relatório de cliente.
 | `site_SINTETICO.html` | Pixel duplicado, GTM sem noscript, GA4 direto, Google Ads sem conversão, 2 números de WhatsApp |
 | `leads_SINTETICO.csv` | leads anonimizados (Lead-001...) com motivo de perda e tempo de resposta |
 | `funil_SINTETICO.json` | funil de um período com mensalidade e permanência (receita recorrente) |
+| `carrossel_SINTETICO.md` | carrossel no formato da skill (6 slides, título/apoio, CTA final) |
+| `roteiro_SINTETICO.md` | roteiro de anúncio nas 5 partes, em primeira pessoa |

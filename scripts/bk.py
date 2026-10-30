@@ -223,11 +223,14 @@ def cmd_revisar(args):
     p.add_argument("--cliente", required=True, help="slug")
     p.add_argument("--tipo", default="geral", choices=revisor_tipos())
     p.add_argument("--checklist", action="store_true", help="lista as regras da matriz para conferência manual")
+    p.add_argument("--roteiro", help="com --tipo legenda: roteiro do vídeo, para checar repetição")
     a = p.parse_args(args)
     texto, _ = ler_texto(a.arquivo)
     ocorrencias = revisor.revisar(texto, a.cliente, a.tipo)
     if a.tipo in conteudo.VALIDADORES:
         ocorrencias += conteudo.VALIDADORES[a.tipo](texto)
+    if a.roteiro:
+        ocorrencias += conteudo.repeticao(texto, ler_texto(a.roteiro)[0])
     for o in sorted(ocorrencias, key=lambda o: (o.nivel != "erro", o.linha)):
         print(f"  {o}")
     erros = sum(o.nivel == "erro" for o in ocorrencias)
