@@ -1,5 +1,12 @@
 # Changelog
 
+## 30/10/2026 · Sessão 2, decisões finais de Jonas (3º commit)
+- `settings.json`: allow de Python restrito a `py -3 scripts/*` (+ `scripts\*`) e `py -3 -m unittest*` (D-015 revisada; R-01 atualizado).
+- Hooks de shell (P-01) e de isolamento aprovados para a Sessão 3 (D-017).
+- Beekeeper-Privado sem conteúdo sensível; barreira real adiada (D-018).
+- 9Eixos: escopo = Kanban (D-019); risco do BM aceito e plano de migração em `knowledge/clients/9eixos-brasil/decisoes.md` (D-020, OQ-18).
+- 9Eixos: criado `campanhas.md` com o dia 1 (28/09/2026), que faltava na importação do SEED.
+
 ## 30/10/2026 · Sessão 2, ajustes pós-revisão de Jonas (2º commit)
 - Recriados 6 arquivos do `_TEMPLATE` (marca, oferta, campanhas, kpis, decisoes, fontes); D-013 atualizada.
 - `settings.json`: lista allow para `py -3 *`, `git status/add/commit/log/diff` (D-015).

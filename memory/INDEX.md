@@ -7,7 +7,7 @@
 |---|---|---|---|
 | `agsmb` | AGSMB / IGDM | proteção veicular ⚠ concorrente | perfil, campanhas, fontes |
 | `maxcar` | Maxcar | proteção veicular ⚠ concorrente | perfil, fontes |
-| `9eixos-brasil` | 9Eixos Brasil | proteção veicular (pesados) ⚠ concorrente | perfil, fontes |
+| `9eixos-brasil` | 9Eixos Brasil | proteção veicular (pesados) ⚠ concorrente | perfil, campanhas, decisoes, fontes |
 | `dr-gabriel-borges` | Dr. Gabriel Borges | advocacia para associações do segmento ⚠ | perfil, fontes |
 | `altiv-capital` | Altiv Capital Imobiliário | crédito com garantia de imóvel | perfil, campanhas, fontes |
 | `alpha-solucoes` | Alpha Soluções Ltda | consórcio / planos | perfil, fontes |

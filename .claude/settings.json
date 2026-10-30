@@ -5,7 +5,9 @@
   },
   "permissions": {
     "allow": [
-      "PowerShell(py -3 *)",
+      "PowerShell(py -3 scripts/*)",
+      "PowerShell(py -3 scripts\\*)",
+      "PowerShell(py -3 -m unittest*)",
       "PowerShell(git status*)",
       "PowerShell(git add *)",
       "PowerShell(git commit *)",

@@ -2,14 +2,32 @@
 
 > Log cronológico. Mais recente no topo. Formato: `templates/decisao.md`. Alterar entradas existentes exige aprovação do Jonas.
 
+### D-020 · 30/10/2026 · 9Eixos: risco do BM aceito e migração planejada
+- **Contexto:** ativos de Meta Ads da 9Eixos no BM "Beekeeper Agencia" (OQ-11, L-11).
+- **Decisão:** risco aceito por ora; planejar migração dos ativos para o BM do cliente, com a Beekeeper como parceira. Plano em `knowledge/clients/9eixos-brasil/decisoes.md`.
+- **Quem decidiu:** Jonas.
+
+### D-019 · 30/10/2026 · 9Eixos: escopo vigente é o do Kanban
+- **Decisão:** vale o escopo do Kanban desde set/2026. Escopo do briefing original fica como histórico superado (OQ-10).
+- **Quem decidiu:** Jonas.
+
+### D-018 · 30/10/2026 · Beekeeper-Privado sem conteúdo sensível
+- **Decisão:** por enquanto nada sensível fica no Beekeeper-Privado; contratos continuam no Autentique e no sistema de contratos. Barreira real (volume cifrado ou conta separada) reavaliada quando houver necessidade (OQ-17).
+- **Quem decidiu:** Jonas.
+
+### D-017 · 30/10/2026 · Hooks de shell e de isolamento aprovados
+- **Decisão:** implementar na Sessão 3 o hook PreToolUse P-01 (`docs/SECURITY.md`) junto com o hook de registro de leituras para isolamento (OQ-13), ambos com testes `unittest`.
+- **Quem decidiu:** Jonas (OQ-16 e OQ-13).
+
 ### D-016 · 30/10/2026 · Regras deny de shell rebaixadas a camada de conveniência
 - **Contexto:** teste com comando composto mostrou que caminho montado na execução escapa do deny de shell (`docs/SECURITY.md`, R-01).
 - **Decisão:** registrar o risco; propor hook PreToolUse (P-01) sem implementar agora. A proteção do Beekeeper-Privado não é considerada garantida.
-- **Quem decidiu:** Jonas (registro e proposta); implementação pendente (OQ-16).
+- **Quem decidiu:** Jonas (registro e proposta). Implementação aprovada em D-017.
 
-### D-015 · 30/10/2026 · Lista allow de comandos
-- **Decisão:** allow sem confirmação para `py -3 *`, `git status`, `git add`, `git commit`, `git log`, `git diff`. O deny continua prevalecendo sobre o allow.
-- **Risco aceito:** `py -3 *` executa Python arbitrário sem confirmação (SECURITY R-01, agravante).
+### D-015 · 30/10/2026 · Lista allow de comandos (revisada)
+- **Decisão:** allow sem confirmação para `py -3 scripts/*` (e a grafia `scripts\*` do Windows), `py -3 -m unittest*`, `git status`, `git add`, `git commit`, `git log`, `git diff`. Python com `-c` ou fora de `scripts/` pede aprovação do Jonas. O deny continua prevalecendo sobre o allow.
+- **Histórico:** a primeira versão liberava `py -3 *`; trocada no mesmo dia por permitir Python arbitrário sem confirmação.
+- **Risco residual:** o Claude pode criar arquivo novo em `scripts/` e executá-lo sem confirmação (SECURITY R-01). Coberto na Sessão 3 pelo hook P-01.
 - **Quem decidiu:** Jonas.
 
 ### D-014 · 30/10/2026 · Aprova Brasil sem cadastro

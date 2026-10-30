@@ -15,7 +15,7 @@
 | Escrita de MCP | deny por nome de ferramenta | ferramenta some da sessão (ver INTEGRATIONS) |
 | Leitura do Beekeeper-Privado | `Read(~/Documents/Beekeeper-Privado/**)`, `Edit(...)` | negado: `File is in a directory that is denied by your permission settings.` |
 | Shell no Beekeeper-Privado | `PowerShell(*Beekeeper-Privado*)` e variações | caminho literal negado; **caminho montado escapa (R-01)** |
-| Comandos liberados | allow: `py -3 *`, `git status/add/commit/log/diff` | não testado; deny vence allow; ver agravante em R-01 |
+| Comandos liberados | allow: `py -3 scripts/*`, `py -3 -m unittest*`, `git status/add/commit/log/diff` | não testado; deny vence allow; risco residual em R-01 |
 | Exclusão e push | `PowerShell(Remove-Item *)`, `rm`, `del`, `erase`, `rmdir`, `rd`, `ri`, `git push*` | `git push` e `Remove-Item` negados (teste 2); demais aliases não testados |
 
 ### Risco R-01: regras deny de shell não são confiáveis (prioridade alta)
@@ -30,9 +30,10 @@
 | `Write-Output ok; git push` | negado |
 
 **Conclusão:** nesses casos, comando composto com o texto literal foi bloqueado. A falha confirmada é o **caminho montado na execução** (concatenação, variável de ambiente). Por extensão, Base64, `Join-Path`, script em arquivo e `py -3` com caminho montado também devem escapar (não testado). As regras deny de shell são **uma camada de conveniência, não uma barreira**.
-**Agravante:** o allow de `py -3 *` (pedido por Jonas em 30/10/2026) permite rodar código Python arbitrário sem confirmação. Código Python pode excluir arquivos ou ler o Beekeeper-Privado sem que o comando cite o caminho. O deny ainda vence quando o caminho aparece literal no comando.
+**Python liberado (D-015, revisada):** o allow ficou restrito a `py -3 scripts/*` (e `scripts\*`) e `py -3 -m unittest*`. `py -3 -c` e scripts fora de `scripts/` pedem aprovação. **Risco residual:** um script novo criado em `scripts/` ou `tests/` roda sem confirmação e pode excluir arquivos ou ler caminhos montados. Mitigação: hook P-01 (aprovado, Sessão 3) e revisão de todo script novo no diff antes do commit.
+**Exposição atual:** baixa. Por decisão do Jonas (OQ-17), nada sensível fica no Beekeeper-Privado; contratos continuam no Autentique e no sistema de contratos.
 
-### Proposta P-01: hook PreToolUse de shell (não implementado; aguarda aprovação, OQ-16)
+### P-01: hook PreToolUse de shell (aprovado em 30/10/2026; implementar na Sessão 3 com o hook de isolamento da OQ-13, com testes)
 - **Gatilho:** `PreToolUse` para as ferramentas `PowerShell` e `Bash`.
 - **Script:** `scripts/hooks/guarda_shell.py` (Python stdlib). Lê o JSON do evento na entrada padrão e responde com bloqueio (código de saída 2 + motivo) quando:
   1. **Exclusão:** o comando, normalizado (minúsculas, sem crases e aspas, aliases expandidos), contém `remove-item`, `ri`, `rm`, `del`, `erase`, `rmdir`, `rd`, `clear-content`, `[io.file]::delete`, `[io.directory]::delete`, `shutil.rmtree`, `os.remove`, `os.unlink`, `unlink(`;
@@ -43,7 +44,7 @@
 - **Registro:** cada bloqueio vai para `logs/guarda_shell.log` (ignorado pelo Git), só com data, ferramenta e regra acionada, sem o comando completo.
 - **Testes:** `tests/test_guarda_shell.py` (unittest) com casos A–D acima, as variantes de ofuscação e casos legítimos que **não** podem ser bloqueados (`git status`, `py -3 -m unittest`, `git commit -m "..."`).
 - **Limite honesto:** um hook que lê texto também pode ser enganado por quem quiser enganá-lo. Ele reduz muito o risco acidental, mas não é barreira contra intenção.
-- **Barreira real (recomendação à parte):** o Claude Code nunca deve conseguir acessar a pasta privada. Mover o `Beekeeper-Privado` para um volume cifrado (BitLocker/VeraCrypt) montado só quando Jonas precisar, ou para uma conta do Windows separada. Decisão de Jonas.
+- **Barreira real:** adiada (OQ-17). Enquanto nada sensível ficar no Beekeeper-Privado, o risco é aceitável. Se isso mudar, reavaliar: volume cifrado montado sob demanda (BitLocker/VeraCrypt) ou conta do Windows separada.
 
 ### Outros limites
 - `Bash(...)` só vale se a ferramenta Bash existir na sessão (Git Bash instalado pode habilitá-la).

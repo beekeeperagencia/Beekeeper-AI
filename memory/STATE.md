@@ -4,28 +4,31 @@
 
 ## Onde estamos
 - **Fase 0 (diagnóstico):** concluída 29/10/2026.
-- **Fase 1 (fundação local):** concluída 30/10/2026. Workspace, CLAUDE.md, settings com bloqueios testados, cadastros do SEED, memória, docs, Git com commit inicial.
+- **Fase 1 (fundação local):** concluída 30/10/2026. Workspace, CLAUDE.md, settings com bloqueios testados, cadastros do SEED, memória, docs, Git (3 commits).
 - **Próxima: Sessão 3 / Fase 2.**
 
-## Próximo passo (Sessão 3)
-1. Confirmar na versão instalada o formato de agents (`.claude/agents/`) e Skills (`.claude/skills/<nome>/SKILL.md`) com um teste de reconhecimento antes de escrever os definitivos.
-2. Criar Gestor de Conhecimento e Auditor de Performance (somente leitura).
-3. Criar Skills `auditoria-meta-ads`, `relatorio-performance`, `triagem-inbox`.
-4. Parser de CSV do Meta (cabeçalhos PT/EN em arquivo editável, números BR, datas DD/MM/AAAA, vazios, totais, duplicatas, sobreposição de período) + `unittest`. Reaproveitar a lógica do sistema HTML multi-cliente se Jonas fornecer o arquivo.
-5. Relatório DEMONSTRAÇÃO com dados SINTÉTICOS.
-6. Teste de isolamento (decidir OQ-13: hook de registro de leituras).
-7. Commit + atualizar este arquivo.
+## Próximo passo (Sessão 3), nesta ordem
+1. **Hooks (D-017):** confirmar na versão instalada o formato de hooks `PreToolUse` (entrada JSON, código de saída para bloquear). Implementar em Python stdlib:
+   - `guarda_shell` (P-01 em `docs/SECURITY.md`): exclusão, git push, Beekeeper-Privado (inclusive caminho montado), ofuscação;
+   - registro de leituras em `knowledge/clients/` e `reports/` para o teste de isolamento.
+   Testes `unittest` com os casos A–D do R-01, variantes de ofuscação e comandos legítimos que não podem ser bloqueados. Repetir o teste de bloqueio com `claude -p` (método em `docs/INTEGRATIONS.md`).
+2. Confirmar o formato de agents (`.claude/agents/`) e Skills (`.claude/skills/<nome>/SKILL.md`) com teste de reconhecimento.
+3. Criar Gestor de Conhecimento e Auditor de Performance (somente leitura).
+4. Criar Skills `auditoria-meta-ads`, `relatorio-performance`, `triagem-inbox`.
+5. Parser de CSV do Meta (cabeçalhos PT/EN em arquivo editável, números BR, datas DD/MM/AAAA, vazios, totais, duplicatas, sobreposição de período) + `unittest`.
+6. Relatório DEMONSTRAÇÃO com dados SINTÉTICOS.
+7. Teste de isolamento com o log do hook.
+8. Commit + atualizar este arquivo.
 
 ## Pendências com Jonas (prioridade)
-0. **Segurança (alta):** decidir OQ-16 (hook de shell P-01) e OQ-17 (barreira real para o Beekeeper-Privado). Hoje o deny de shell é contornável com caminho montado (SECURITY R-01), e `py -3 *` está liberado sem confirmação.
 1. **Exports Meta Ads de set/out da AGSMB até 15/11/2026** (define o piloto: D-008, OQ-08).
-2. Aplicar canal `stable` do Claude Code (comando no resumo da Sessão 2; D-007).
-3. Decidir OQ-11 (ativos da 9Eixos no BM da agência) e OQ-10 (escopo da 9Eixos).
-4. Aprovar D-011, D-012 (OQ-12) e o hook de isolamento (OQ-13).
-5. Se possível, fornecer o HTML do sistema multi-cliente de performance (lógica do parser) e um export real do Meta (cabeçalhos).
-6. Demais OPEN_QUESTIONS.
+2. Aplicar canal `stable` do Claude Code (D-007).
+3. Migração do BM da 9Eixos: validar o plano e combinar data com o cliente (OQ-18).
+4. Aprovar D-011 e D-012 (OQ-12).
+5. Se possível: HTML do sistema multi-cliente de performance e um export real do Meta (cabeçalhos para o parser).
+6. Demais OPEN_QUESTIONS (OQ-01 a OQ-09, OQ-14, OQ-15).
 
 ## Avisos
 - Regras do projeto só valem com o Claude Code aberto dentro de `Beekeeper-AI`.
 - Terminais abertos antes da instalação do Git não o enxergam: abrir terminal novo.
-- Se OQ-16 for aprovada antes da Sessão 3, implementar o hook P-01 primeiro (com `tests/test_guarda_shell.py`), possivelmente junto com o hook de isolamento da OQ-13.
+- Nada sensível no Beekeeper-Privado (D-018): o bloqueio de shell é contornável (R-01) até o hook P-01 existir.

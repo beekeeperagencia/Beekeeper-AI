@@ -16,15 +16,15 @@
 - **OQ-09 · archive:** projetos fora do Kanban (reboques, Andressa, Meu Imóvel): manter cadastro ou arquivar? Hoje em `knowledge/archive/projetos-pontuais.md`.
 
 ### Novas (Sessão 2)
-- **OQ-10 · 9eixos-brasil, escopo:** briefing original (10 vídeos, 10 artes, Meta + Google, GMN, redes, YouTube, R$ 3.500/mês) diverge do Kanban desde set/2026 (8 GMN, 6 artes, 4 vídeos, relatório semanal, visitas mensais). Qual vale?
-- **OQ-11 · 9eixos-brasil, BM:** ativos de Meta Ads dentro do BM "Beekeeper Agencia", contra a regra da agência (L-11). Migrar para BM do cliente?
 - **OQ-12 · compliance:** aprovar D-011 (LESSONS fora de tarefas de cliente) e D-012 (compliance em fonte única).
-- **OQ-13 · isolamento:** aprovar para a Fase 2 um hook `PreToolUse` (Python stdlib) que registra leituras em `knowledge/clients/` e `reports/`, tornando o teste de isolamento mensurável.
 - **OQ-14 · dr-gabriel-borges:** regras de publicidade da advocacia (Código de Ética da OAB) aplicáveis aos vídeos. Incluir na compliance-matrix?
 - **OQ-15 · AGSMB, marco regulatório:** confirmar vigência de LC 213/2025 e Resolução CNSP 491/2026 com fonte oficial antes de citar em peça.
 
-- **OQ-16 · segurança, hook de shell:** aprovar a implementação do hook PreToolUse P-01 (`docs/SECURITY.md`): exclusão, git push, referência ao Beekeeper-Privado e ofuscação. Pode ser unificado com o hook de isolamento da OQ-13.
-- **OQ-17 · segurança, barreira real:** mover o Beekeeper-Privado para volume cifrado montado sob demanda ou para conta do Windows separada? O deny atual pode ser contornado com caminho montado (R-01).
+- **OQ-18 · 9eixos-brasil, migração de BM:** executar o plano de `knowledge/clients/9eixos-brasil/decisoes.md` (validar regras atuais da Meta, combinar com o cliente, definir data).
 
 ## Resolvidas
+- **30/10/2026 · OQ-10:** escopo da 9Eixos = Kanban (D-019).
+- **30/10/2026 · OQ-11:** risco do BM aceito; migração planejada (D-020, OQ-18).
+- **30/10/2026 · OQ-13 e OQ-16:** hooks de isolamento e de shell aprovados para a Sessão 3 (D-017).
+- **30/10/2026 · OQ-17:** nada sensível no Beekeeper-Privado; barreira real reavaliada quando necessário (D-018).
 - **29/10/2026 (SEED):** identidade da Beekeeper (amarelo, preto e branco); regra da Altiv (imóvel a partir de R$ 300 mil); 9Eixos x Maxcar (empresas diferentes); usuário do workspace (só Jonas); contrato AGSMB (3 meses desde 01/10/2026); clientes ativos (Kanban); escopo da Alma (cartão de novembro); Faktor com tráfego só em 2027; Alma Pilates encerrada; My Broker Alameda e Madeireira Tobias removidas.

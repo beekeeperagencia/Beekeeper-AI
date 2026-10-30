@@ -47,7 +47,7 @@ Fora do workspace: `C:\Users\Jonas\Documents\Beekeeper-Privado` (contratos e fin
 - Regra no CLAUDE.md: uma tarefa = um cliente; leitura restrita a `clients/<slug>`, `reports/<slug>`, playbooks e agency.
 - Grupo de concorrentes: `agsmb`, `maxcar`, `9eixos-brasil` (+ `dr-gabriel-borges` com o mesmo cuidado).
 - `memory/LESSONS.md` não é lido em tarefa de cliente (D-011).
-- Limite honesto: o Claude Code não restringe leitura por pasta dinamicamente. A regra depende de instrução; o teste da Fase 2 verifica. Hook de registro de leituras proposto (OQ-13).
+- Limite honesto: o Claude Code não restringe leitura por pasta dinamicamente. A regra depende de instrução; o teste da Fase 2 verifica com o hook de registro de leituras (aprovado, D-017).
 
 ## Agentes (planejamento)
 | # | Agente | Fase | Observação |
@@ -65,6 +65,7 @@ Fora do workspace: `C:\Users\Jonas\Documents\Beekeeper-Privado` (contratos e fin
 ## Permissões (resumo)
 - deny: escrita de MCP (Abency, CarrosseiA `criar_carrossel`, Claude Docs `create/update/delete/batch`); Read/Edit e shell no Beekeeper-Privado; `git push`; comandos de exclusão.
 - ask: pesquisa de keywords, geogrid, `canva_export_design`.
-- allow: `py -3 *`, `git status/add/commit/log/diff`.
-- Limite: deny de shell é camada de conveniência; caminho montado escapa (SECURITY R-01). Hook PreToolUse proposto (P-01, OQ-16).
+- allow: `py -3 scripts/*` (e `scripts\*`), `py -3 -m unittest*`, `git status/add/commit/log/diff`. Python com `-c` ou fora de `scripts/` pede aprovação.
+- Limite: deny de shell é camada de conveniência; caminho montado escapa (SECURITY R-01).
+- Hooks PreToolUse aprovados para a Sessão 3 (D-017): P-01 (shell: exclusão, push, Beekeeper-Privado, ofuscação) e registro de leituras para isolamento.
 - Detalhes e resultado dos testes: `docs/INTEGRATIONS.md` e `docs/SECURITY.md`.
