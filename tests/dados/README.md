@@ -1,0 +1,12 @@
+# Dados de teste: SINTÉTICOS
+
+Todos os arquivos desta pasta são **SINTÉTICOS**, criados na Sessão 3 (30/10/2026) só para validar scripts e formatos.
+Não representam nenhum cliente, campanha, venda ou pessoa real. Nomes de campanha levam `[SINTETICO]`.
+Nunca usar estes números em relatório de cliente.
+
+| Arquivo | Para quê |
+|---|---|
+| `meta_SINTETICO_pt_anuncio.csv` | cabeçalho PT, números BR, DD/MM/AAAA, linha de total, duplicata exata, célula vazia, CTR 0% |
+| `meta_SINTETICO_en_campanha.csv` | cabeçalho EN, números US, AAAA-MM-DD |
+| `meta_SINTETICO_sobreposto.csv` | período que se sobrepõe ao do arquivo EN |
+| `meta_SINTETICO_conflito.csv` | mesma campanha e período com valores diferentes |

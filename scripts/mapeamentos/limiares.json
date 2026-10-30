@@ -1,0 +1,27 @@
+{
+  "_origem": "proposta do Claude na Sessão 3 (30/10/2026) para operacionalizar knowledge/playbooks/heuristicas-auditoria.md",
+  "_status": "a validar por Jonas (OQ-19). Nenhum destes números é regra da plataforma; são pontos de corte para levantar alerta.",
+  "confianca": {
+    "_nota": "n = eventos no denominador da taxa (ex.: cliques para taxa de conversão). Heurística 9.",
+    "baixa_abaixo_de": 30,
+    "media_abaixo_de": 100
+  },
+  "ctr_zero": {
+    "_nota": "Heurística 2: 'entrega relevante' = pelo menos estas impressões com 0 clique no link.",
+    "impressoes_minimas": 1000
+  },
+  "fadiga": {
+    "_nota": "Heurística 1: abaixo desta frequência a piora aponta para leilão/CPC, não fadiga.",
+    "frequencia_baixa_abaixo_de": 2.0,
+    "piora_minima_custo_resultado_pct": 30
+  },
+  "conversas_sem_venda": {
+    "_nota": "Heurística 3: a partir de quantas conversas/leads sem venda o atendimento vira suspeito principal.",
+    "conversas_minimas": 30
+  },
+  "google_termos": {
+    "_nota": "Candidato a negativa: custo sem conversão. Sempre com revisão humana do termo.",
+    "custo_minimo_sem_conversao": 30.0,
+    "cliques_minimos_sem_conversao": 10
+  }
+}
