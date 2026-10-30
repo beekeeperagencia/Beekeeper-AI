@@ -64,12 +64,23 @@ def extrair(ferramenta, entrada):
             return []
         # No Glob o filtro de caminho é "pattern"; no Grep, "pattern" é a regex e o filtro é "glob".
         filtro = entrada.get("pattern", "") if ferramenta == "Glob" else entrada.get("glob") or ""
-        achados = slugs_no_texto(f"{base}/{filtro}")
+        alvo = "/".join(p for p in (base, filtro) if p)
+        alvo = alvo[2:] if alvo.startswith("./") else alvo
+        achados = slugs_no_texto(alvo)
         if achados:
             return achados
-        if base in ANCESTRAIS:
-            return [("*", base or ".")]
+        if prefixo_fixo(alvo) in ANCESTRAIS:
+            return [("*", alvo or ".")]
     return []
+
+
+def prefixo_fixo(padrao):
+    """Pasta antes do primeiro curinga: 'knowledge/playbooks/*.md' → 'knowledge/playbooks'; '**/x' → ''."""
+    corte = min((padrao.find(c) for c in "*?[{" if c in padrao), default=len(padrao))
+    fixo = padrao[:corte]
+    if corte < len(padrao):
+        fixo = fixo.rsplit("/", 1)[0] if "/" in fixo else ""
+    return fixo.strip("/").lstrip("./") if fixo not in (".", "./") else ""
 
 
 def main():

@@ -59,6 +59,23 @@ class Buscas(unittest.TestCase):
         self.assertEqual(slugs("Glob", {"pattern": "*.md", "path": "knowledge/clients/agsmb"}), ["agsmb"])
         self.assertEqual(slugs("Glob", {"pattern": "*.py", "path": "scripts"}), [])
 
+    def test_glob_na_raiz_fora_de_clientes_nao_conta(self):
+        # Falso positivo encontrado no teste de isolamento da Sessão 3 (Glob em knowledge/playbooks a partir da raiz).
+        self.assertEqual(slugs("Glob", {"pattern": "knowledge/playbooks/*.md"}), [])
+        self.assertEqual(slugs("Glob", {"pattern": "knowledge/playbooks/*", "path": "."}), [])
+        self.assertEqual(slugs("Glob", {"pattern": "knowledge/playbooks/*", "path": ABS}), [])
+        self.assertEqual(slugs("Glob", {"pattern": "knowledge/*/perfil.md"}), ["*"])
+        self.assertEqual(slugs("Glob", {"pattern": "reports/**"}), ["*"])
+        self.assertEqual(slugs("Glob", {"pattern": "*.md", "path": "."}), ["*"])
+        self.assertEqual(slugs("Grep", {"pattern": "CPL", "glob": "docs/**"}), [])
+
+    def test_prefixo_fixo(self):
+        self.assertEqual(ri.prefixo_fixo("knowledge/playbooks/*.md"), "knowledge/playbooks")
+        self.assertEqual(ri.prefixo_fixo("**/*.md"), "")
+        self.assertEqual(ri.prefixo_fixo("knowledge/*/perfil.md"), "knowledge")
+        self.assertEqual(ri.prefixo_fixo("docs"), "docs")
+        self.assertEqual(ri.prefixo_fixo("."), "")
+
 
 class Shell(unittest.TestCase):
     def test_comandos(self):
