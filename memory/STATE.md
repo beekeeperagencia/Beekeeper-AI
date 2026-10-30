@@ -24,9 +24,8 @@
 1. **Exports Meta Ads de set/out da AGSMB até 15/11/2026** (define o piloto: D-008, OQ-08).
 2. Aplicar canal `stable` do Claude Code (D-007).
 3. Migração do BM da 9Eixos: validar o plano e combinar data com o cliente (OQ-18).
-4. Aprovar D-011 e D-012 (OQ-12).
-5. Se possível: HTML do sistema multi-cliente de performance e um export real do Meta (cabeçalhos para o parser).
-6. Demais OPEN_QUESTIONS (OQ-01 a OQ-09, OQ-14, OQ-15).
+4. Se possível: HTML do sistema multi-cliente de performance e um export real do Meta (cabeçalhos para o parser).
+5. Demais OPEN_QUESTIONS (OQ-01 a OQ-09, OQ-14, OQ-15).
 
 ## Avisos
 - Regras do projeto só valem com o Claude Code aberto dentro de `Beekeeper-AI`.

@@ -42,12 +42,12 @@
 ### D-012 · 30/10/2026 · Compliance em fonte única
 - **Decisão:** regras de compliance ficam só em `knowledge/agency/compliance-matrix.md`. Cadastros apontam para a seção do cliente; não há `compliance.md` por cliente.
 - **Motivo:** evitar duas versões divergentes da mesma regra.
-- **Quem decidiu:** proposta do Claude na Sessão 2 [a validar por Jonas].
+- **Quem decidiu:** Jonas aprovou em 30/10/2026 (OQ-12), a partir de proposta do Claude na Sessão 2.
 
 ### D-011 · 30/10/2026 · LESSONS fora das tarefas de cliente
 - **Decisão:** `memory/LESSONS.md` cita clientes e números e não é lido em tarefa de cliente. Heurísticas genéricas (do briefing) ficam em `knowledge/playbooks/heuristicas-auditoria.md`.
 - **Motivo:** isolamento entre concorrentes.
-- **Quem decidiu:** proposta do Claude na Sessão 2 [a validar por Jonas].
+- **Quem decidiu:** Jonas aprovou em 30/10/2026 (OQ-12), a partir de proposta do Claude na Sessão 2.
 
 ### D-010 · 30/10/2026 · Convenção de status por cabeçalho
 - **Decisão:** cada arquivo de cadastro declara origem e status padrão no cabeçalho; exceções marcadas no fato (`[confirmado ...]`, `[a validar]`, `não disponível`).

@@ -1,5 +1,8 @@
 # Changelog
 
+## 30/10/2026 · Início da Sessão 3, aprovações pendentes
+- D-011 (LESSONS fora de tarefas de cliente) e D-012 (compliance em fonte única) aprovadas por Jonas; OQ-12 resolvida.
+
 ## 30/10/2026 · Sessão 2, decisões finais de Jonas (3º commit)
 - `settings.json`: allow de Python restrito a `py -3 scripts/*` (+ `scripts\*`) e `py -3 -m unittest*` (D-015 revisada; R-01 atualizado).
 - Hooks de shell (P-01) e de isolamento aprovados para a Sessão 3 (D-017).

@@ -16,13 +16,13 @@
 - **OQ-09 · archive:** projetos fora do Kanban (reboques, Andressa, Meu Imóvel): manter cadastro ou arquivar? Hoje em `knowledge/archive/projetos-pontuais.md`.
 
 ### Novas (Sessão 2)
-- **OQ-12 · compliance:** aprovar D-011 (LESSONS fora de tarefas de cliente) e D-012 (compliance em fonte única).
 - **OQ-14 · dr-gabriel-borges:** regras de publicidade da advocacia (Código de Ética da OAB) aplicáveis aos vídeos. Incluir na compliance-matrix?
 - **OQ-15 · AGSMB, marco regulatório:** confirmar vigência de LC 213/2025 e Resolução CNSP 491/2026 com fonte oficial antes de citar em peça.
 
 - **OQ-18 · 9eixos-brasil, migração de BM:** executar o plano de `knowledge/clients/9eixos-brasil/decisoes.md` (validar regras atuais da Meta, combinar com o cliente, definir data).
 
 ## Resolvidas
+- **30/10/2026 · OQ-12:** D-011 (LESSONS fora de tarefas de cliente) e D-012 (compliance em fonte única) aprovadas por Jonas.
 - **30/10/2026 · OQ-10:** escopo da 9Eixos = Kanban (D-019).
 - **30/10/2026 · OQ-11:** risco do BM aceito; migração planejada (D-020, OQ-18).
 - **30/10/2026 · OQ-13 e OQ-16:** hooks de isolamento e de shell aprovados para a Sessão 3 (D-017).
