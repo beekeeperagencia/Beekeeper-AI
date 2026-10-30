@@ -13,7 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from beekeeper import (arte, conhecimento, conteudo, funil, google, heuristicas, leads,  # noqa: E402
+from beekeeper import (arte, conhecimento, conteudo, funil, gmn, google, heuristicas, leads,  # noqa: E402
                        meta, periodo, rastreamento, relatorio, revisor, seo, video)
 from beekeeper.numeros import carregar_mapa, fmt_brl, fmt_data, fmt_num, ler_texto  # noqa: E402
 
@@ -346,6 +346,59 @@ def cmd_schema_local(args):
             print(seo.bloco_jsonld(seo.schema_faq(dados["faq"])))
     except seo.ErroSchema as erro:
         sys.exit(f"ERRO: {erro}")
+    return 0
+
+
+# ---------- GMN ----------
+
+@comando("gmn-post", "valida post de GMN: AEO, sem hashtag, CTA WhatsApp, endereço, site, localização")
+def cmd_gmn_post(args):
+    p = argparse.ArgumentParser(prog="bk.py gmn-post")
+    p.add_argument("arquivo")
+    p.add_argument("--cliente", required=True)
+    p.add_argument("--endereco", help="endereço completo como está no cadastro")
+    p.add_argument("--site")
+    p.add_argument("--cidade")
+    p.add_argument("--bairro")
+    a = p.parse_args(args)
+    texto = ler_texto(a.arquivo)[0]
+    ocorrencias = revisor.revisar(texto, a.cliente, "gmn") + gmn.validar_post(texto, a.endereco, a.site, a.cidade,
+                                                                              a.bairro)
+    vistos = set()
+    for o in sorted(ocorrencias, key=lambda o: (o.nivel != "erro", o.linha)):
+        if str(o) not in vistos:
+            vistos.add(str(o))
+            print(f"  {o}")
+    erros = sum(o.nivel == "erro" for o in ocorrencias)
+    print(f"{len(texto.strip())} caracteres. " + ("REPROVADO." if erros else "Sem erro automático."))
+    return 1 if erros else 0
+
+
+@comando("gmn-produto", "valida título (até 58 caracteres) e descrição de produto do GMN")
+def cmd_gmn_produto(args):
+    p = argparse.ArgumentParser(prog="bk.py gmn-produto")
+    p.add_argument("titulo")
+    p.add_argument("--descricao", default="")
+    a = p.parse_args(args)
+    ocorrencias = gmn.validar_produto(a.titulo, a.descricao)
+    for o in ocorrencias:
+        print(f"  {o}")
+    print(f"título: {len(a.titulo)} caracteres. " + ("REPROVADO." if ocorrencias else "OK."))
+    return 1 if ocorrencias else 0
+
+
+@comando("gmn-avaliacoes", "resumo de avaliações (JSON sem nome de autor): média, pendentes, temas negativos")
+def cmd_gmn_avaliacoes(args):
+    p = argparse.ArgumentParser(prog="bk.py gmn-avaliacoes")
+    p.add_argument("json")
+    a = p.parse_args(args)
+    with open(a.json, encoding="utf-8") as f:
+        r = gmn.resumo_avaliacoes(json.load(f))
+    print(f"Avaliações: {r['total']} · média {fmt_num(r['media'], 2)} · respondidas {r['respondidas']}")
+    print("Distribuição: " + ", ".join(f"{n}★ {q}" for n, q in r["distribuicao"].items()))
+    print(f"Sem resposta há mais de {gmn.LIMITES['dias_sem_resposta']} dias: {len(r['pendentes'])}")
+    if r["temas_negativos"]:
+        print("Palavras frequentes em notas até 3: " + ", ".join(f"{p} ({q})" for p, q in r["temas_negativos"]))
     return 0
 
 

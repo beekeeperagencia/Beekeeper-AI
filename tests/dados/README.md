@@ -20,3 +20,5 @@ Nunca usar estes números em relatório de cliente.
 | `pagina_SINTETICO_ruim.html` / `pagina_SINTETICO_boa.html` | auditoria de SEO de página (com e sem problemas) |
 | `artigo_SINTETICO.md` | artigo de blog no formato da skill (título SEO, meta, H1, FAQ) |
 | `arte_SINTETICO.json` | dados de arte com as cores da agência (Favo de Ideias de teste) |
+| `gmn_post_SINTETICO.txt` | post de GMN no formato da skill (AEO, endereço, site, WhatsApp) |
+| `avaliacoes_SINTETICO.json` | avaliações sem nome de autor para o resumo |

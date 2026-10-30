@@ -1,0 +1,7 @@
+[
+  {"nota": 5, "data": "2026-10-01", "respondida": true, "texto": "Atendimento rápido e preço justo."},
+  {"nota": 5, "data": "2026-10-10", "respondida": true, "texto": "Resolveram o barulho do freio."},
+  {"nota": 4, "data": "2026-10-20", "respondida": false, "texto": "Bom serviço."},
+  {"nota": 2, "data": "2026-10-05", "respondida": false, "texto": "Demorou muito, esperei demais pela entrega."},
+  {"nota": 3, "data": "2026-10-28", "respondida": false, "texto": "Serviço ok mas demorou."}
+]

@@ -123,9 +123,15 @@ def repeticao(legenda, roteiro, limite=0.5):
     return []
 
 
+def validar_gmn(texto):
+    from .gmn import validar_post  # import tardio: gmn importa revisor
+    return validar_post(texto)
+
+
 VALIDADORES = {
     "artigo": validar_artigo,
     "carrossel": validar_carrossel,
+    "gmn": validar_gmn,
     "roteiro": validar_roteiro,
     "legenda": validar_legenda,
     "youtube": validar_youtube,
