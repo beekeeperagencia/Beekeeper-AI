@@ -37,12 +37,12 @@
 ### Novas (Sessão 4, piloto AGSMB, 31/10/2026)
 - **OQ-25 · agsmb, premissa do parser:** o Meta deixou "Resultados" e CTR vazios nas faixas de idade sem evento, e a consolidação tratou vazio como zero. Conferir no Gerenciador se outubro (01 a 30/10) fecha em **38 conversas e R$ 507,66**. Se não fechar, a premissa cai.
 - **OQ-26 · agsmb, gasto de outubro:** R$ 507,66 contra o teto de R$ 1.500 (2 conjuntos × R$ 25 × 30). Houve outra conta ou BM (novo consultor) rodando para a AGSMB? O conjunto LEADS começou ou mudou em 20/10? Pede série diária por conjunto.
-- **OQ-27 · inbox, 14 arquivos do Google Ads sem cliente no nome:** segundo o Jonas, um deles é da AGSMB e os demais são da Marrom Motors. A primeira linha de todos é só cabeçalho, sem nome de conta: não dá para identificar sem abrir os dados. Nada foi renomeado. Jonas indica qual é da AGSMB. Pelos cabeçalhos, são downloads dos cartões da "Visão geral", não os relatórios de termos de pesquisa, palavras-chave e campanhas que o parser espera.
 - **OQ-28 · padrão de nome do inbox:** `<slug>_<tipo>_<AAAA-MM-DD>` não comporta um export em vários arquivos (14 do mesmo cliente, tipo e data). Proposta: aceitar sufixo opcional `<slug>_<tipo>_<AAAA-MM-DD>_<parte>.<ext>` (ex.: `_campanhas`, `_termos`). Aprovar antes de mudar o `triagem`.
 - **OQ-29 · ferramenta, divergências do piloto:** no rascunho do `auditar-meta`, (a) o total de resultados fica "não disponível" quando algum anúncio não tem resultado, mesmo com soma possível; (b) a CTR de link informada pela plataforma não aparece quando falta "Cliques no link"; (c) a janela de atribuição é fixa como "não disponível" mesmo com a coluna no export. O relatório final foi completado à mão. Corrigir no código?
 - **OQ-30 · agsmb, vigência de preço:** o Vídeo 1 se chama "A partir de 2,00". Se o criativo anuncia valor, confirmar a vigência com o cliente (compliance-matrix). O criativo não foi visto.
 
 ## Resolvidas
+- **31/10/2026 · OQ-27:** os 14 CSVs do Google Ads no inbox são todos da Marrom Motors (Jonas). O "arquivo da AGSMB" era o export do Meta, lido pelo Claude como se fosse um dos do Google. A AGSMB não roda Google Ads. Pelos cabeçalhos, os arquivos são downloads dos cartões da "Visão geral", não os relatórios de termos, palavras-chave e campanhas que o parser espera: conferir na sessão da Marrom.
 - **30/10/2026 · OQ-12:** D-011 (LESSONS fora de tarefas de cliente) e D-012 (compliance em fonte única) aprovadas por Jonas.
 - **30/10/2026 · OQ-10:** escopo da 9Eixos = Kanban (D-019).
 - **30/10/2026 · OQ-11:** risco do BM aceito; migração planejada (D-020, OQ-18).

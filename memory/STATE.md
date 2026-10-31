@@ -39,8 +39,8 @@ Documentação de fechamento concluída: ARCHITECTURE, ROADMAP, INDEX, README (r
 ## Próximo passo
 1. Jonas revisa `reports/agsmb/2026-10-31_auditoria-meta.md`, confere OQ-25 no Gerenciador e compara com a própria leitura de outubro. As divergências entram em OQ-29 ou nos mapeamentos. Caso aprovado vira `tests/evals/auditoria-meta-ads/`.
 2. Totais do consultor → `reports/agsmb/2026-10-31_funil-outubro_PREENCHER.json` → `bk.py funil`.
-3. Export de setembro (mesmo formato) → auditoria comparativa set x out.
-4. **Sessão separada da Marrom Motors:** Jonas indica qual dos 14 CSVs do Google é da AGSMB (OQ-27), renomeia ou aprova o padrão com sufixo (OQ-28), depois triagem e validação do parser do Google.
+3. Export de setembro (mesmo formato) → auditoria comparativa set x out. Recolocar junto o export de outubro (`agsmb_export-meta_2026-10-31.csv`), retirado do inbox em 31/10/2026.
+4. **Sessão separada da Marrom Motors:** os 14 CSVs do Google no inbox são dela (OQ-27 resolvida). Renomear ou aprovar o padrão com sufixo (OQ-28), depois triagem e validação do parser do Google.
 
 ## Pendências com Jonas (prioridade)
 1. **Export Meta Ads de setembro da AGSMB até 15/11/2026** (D-008, OQ-08) e totais de outubro do consultor.
