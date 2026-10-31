@@ -46,6 +46,8 @@ OFUSCACAO = re.compile(
 )
 SHELL_PS = re.compile(r"(?<![\w-])(pwsh|powershell)(\.exe)?(?![\w-])")
 PYTHON = re.compile(r"(?<![\w-])(py|python3?)(\.exe)?(?![\w-])")
+# -c logo depois de py, py -3, python ou python3 (não pega grep -c, wc -c, git -c nem "arquivo.py -c").
+PYTHON_C = re.compile(r"(?<![\w.-])(py|python3?)(\.exe)?(\s+-3(\.\d+)?)?\s+-c")
 
 # Comando simples: depois de remover literais, só estes caracteres (sem ; | & < > $ ( ) { } @ crase nem quebra de linha).
 SIMPLES = re.compile(r"[\w \-./\\:=,%~^'\"]*")
@@ -182,7 +184,7 @@ def avaliar(comando, pendencias=pendencias_codigo):
     if decisao:
         return decisao
     # Python dentro de comando composto: ainda vale a regra 5.
-    if PYTHON.search(normalizar(comando)) and re.search(r"\s-c\b", comando):
+    if PYTHON_C.search(normalizar(comando)):
         return Decisao("ask", "python-c", "Python com -c pede aprovação (D-015)")
     return None
 

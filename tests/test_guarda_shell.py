@@ -151,7 +151,26 @@ class PythonPedeAprovacao(unittest.TestCase):
         self.assertEqual(decidir('py -3 -c "print(1)"'), ("ask", "python-c"))
 
     def test_python_c_em_composto(self):
-        self.assertEqual(decidir('cd scripts; py -3 -c "print(1)"'), ("ask", "python-c"))
+        for cmd in ['cd scripts; py -3 -c "print(1)"', 'git status; python -c "print(1)"',
+                    'git status && python3 -c "print(1)"', 'git status | py -c "print(1)"',
+                    'git status; C:\\Python312\\python.exe -c "print(1)"', 'git status; py -3.12 -c "print(1)"']:
+            with self.subTest(cmd=cmd):
+                self.assertEqual(decidir(cmd), ("ask", "python-c"))
+
+    def test_outros_dash_c_nao_sao_python(self):
+        """Falso positivo corrigido em 31/10/2026: -c de outro comando, mesmo com 'py' no comando."""
+        for cmd in [
+            "grep -c COMPLETAR reports/x.md",
+            "grep -c def tests/test_meta_parser.py",
+            "wc -c scripts/bk.py",
+            "head -c 2500 inbox/x.csv",
+            "git -c core.pager=cat log --oneline",
+            "py -3 scripts/bk.py revisar x.md --cliente y; grep -c COMPLETAR x.md",
+            "py -3 scripts/bk.py meta x.csv | head -c 2500",
+            "git -c color.ui=never diff; wc -c scripts/beekeeper/meta.py",
+        ]:
+            with self.subTest(cmd=cmd):
+                self.assertNotEqual(decidir(cmd), ("ask", "python-c"))
 
     def test_python_fora_de_scripts(self):
         for cmd in ["py -3 C:\\temp\\x.py", "py -3 inbox/x.py", "py -3 scripts/../x.py", "py -3 -m pip install x"]:
