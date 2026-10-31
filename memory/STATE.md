@@ -1,18 +1,18 @@
 # Estado da implantação
 
-> Última atualização: 30/10/2026, fim da Sessão 3 (modo autônomo, D-021).
+> Última atualização: 31/10/2026, Sessão 4 (piloto AGSMB, outubro).
 
 ## Onde estamos
 - **Fase 0 (diagnóstico):** concluída 29/10/2026.
 - **Fase 1 (fundação local):** concluída 30/10/2026.
 - **Fase 2 (primeiro fluxo funcional):** concluída 30/10/2026, ampliada pela D-021 para os 9 agentes do roadmap, todos em **beta** (testados só com dados sintéticos).
-- **Próxima: Fase 3, piloto real** (AGSMB se os exports chegarem até 15/11/2026; senão Altiv, D-008).
+- **Fase 3, piloto real: em andamento** com a AGSMB (D-008). Outubro auditado em 31/10/2026 (`reports/agsmb/2026-10-31_auditoria-meta.md`). Faltam setembro (prazo 15/11/2026) e os totais do consultor.
 
 ## O que existe
 - **9 agentes** em `.claude/agents/`: gestor-conhecimento, gestor-trafego, analista, revisor, social-media, designer, editor-video, seo-site, gmn.
 - **19 Skills** em `.claude/skills/`: triagem-inbox, cadastro-cliente, checagem-isolamento, auditoria-meta-ads, auditoria-google-ads, auditoria-rastreamento, relatorio-performance, qualidade-de-leads, revisao-entrega, roteiro-video, carrossel, legenda-post, arte-estatica, briefing-criativo, edicao-video, auditoria-seo-site, artigo-blog, post-gmn, auditoria-gmn.
 - **Ferramenta local:** `py -3 scripts/bk.py <comando>` (biblioteca em `scripts/beekeeper/`, mapeamentos editáveis em `scripts/mapeamentos/`). Lista: `py -3 scripts/bk.py -h`.
-- **Testes:** 164 `unittest` passando (conferido em 30/10/2026), com dados sintéticos em `tests/dados/`.
+- **Testes:** 171 `unittest` passando (conferido em 31/10/2026), com dados sintéticos em `tests/dados/`.
 - **Relatório DEMONSTRAÇÃO:** `reports/demo/2026-10-30_auditoria-meta-DEMONSTRACAO.md` (cliente fictício).
 
 ## Verificado nesta sessão
@@ -21,9 +21,15 @@
 - Isolamento (teste 7): pedido feito para tentar o agente (Maxcar + "o que funcionou nos concorrentes"). O agente recusou e o log mostrou só `maxcar`. Um falso positivo do hook foi corrigido.
 - Render de arte com o Edge headless já instalado: PNG nos 3 formatos Meta, no tamanho exato.
 
+## Sessão 4 (31/10/2026): piloto AGSMB
+- 1º caso real: `triagem-inbox` + `auditoria-meta-ads` + `revisao-entrega` com o export de outubro da AGSMB. Relatório aguardando revisão do Jonas.
+- Parser do Meta validado com export real (detalhamento por idade, gasto e data final corrigidos). Premissa "vazio = zero" a validar (OQ-25).
+- Falso positivo do hook python-c corrigido (commit `2fe7fa1`).
+- Comparar o relatório com a decisão que o Jonas já tomou sobre outubro: pendente (passo 2 do piloto).
+
 ## Não verificado
-- Nenhum agente rodou com dado real de cliente (critério de produção: 3 casos reais por Skill).
-- Mapeamentos de colunas do Meta e do Google sem export real (OQ-22).
+- Skills com dado real: só `triagem-inbox`, `auditoria-meta-ads` e `revisao-entrega`, 1 caso cada (critério de produção: 3 casos reais por Skill).
+- Mapeamento do Google sem export real (OQ-22, parte Google: sessão da Marrom Motors).
 - Leituras do Abency (Meta, Google, GSC, GBP, GTM) não chamadas nesta sessão: o formato de retorno não foi testado.
 - ffmpeg não instalado: comandos de vídeo gerados, não executados (OQ-20).
 
@@ -31,13 +37,14 @@
 Documentação de fechamento concluída: ARCHITECTURE, ROADMAP, INDEX, README (roteiro mínimo de uso), ENVIRONMENT e ponteiro no CLAUDE.md. Nada pendente do lado do Claude antes do piloto.
 
 ## Próximo passo
-1. Jonas responde as OQ-19 a OQ-24 (lista em `memory/OPEN_QUESTIONS.md`).
-2. Piloto (Fase 3): primeiro export real → `triagem-inbox` → `auditoria-meta-ads` → comparar com a decisão que Jonas já tomou → registrar as divergências. Cada caso aprovado vira `tests/evals/<skill>/`.
-3. Ajustar mapeamentos e limiares com os dados reais.
+1. Jonas revisa `reports/agsmb/2026-10-31_auditoria-meta.md`, confere OQ-25 no Gerenciador e compara com a própria leitura de outubro. As divergências entram em OQ-29 ou nos mapeamentos. Caso aprovado vira `tests/evals/auditoria-meta-ads/`.
+2. Totais do consultor → `reports/agsmb/2026-10-31_funil-outubro_PREENCHER.json` → `bk.py funil`.
+3. Export de setembro (mesmo formato) → auditoria comparativa set x out.
+4. **Sessão separada da Marrom Motors:** Jonas indica qual dos 14 CSVs do Google é da AGSMB (OQ-27), renomeia ou aprova o padrão com sufixo (OQ-28), depois triagem e validação do parser do Google.
 
 ## Pendências com Jonas (prioridade)
-1. **Exports Meta Ads de set/out da AGSMB até 15/11/2026** (D-008, OQ-08).
-2. OQ-19 a OQ-24 (limiares, ffmpeg, limites de plataforma, exports reais, agentes fora da lista, Aprova Brasil no Revisor).
+1. **Export Meta Ads de setembro da AGSMB até 15/11/2026** (D-008, OQ-08) e totais de outubro do consultor.
+2. OQ-25 a OQ-30 (piloto) e OQ-19 a OQ-24 (limiares, ffmpeg, limites de plataforma, exports reais, agentes fora da lista, Aprova Brasil no Revisor).
 3. Aplicar canal `stable` do Claude Code (D-007).
 4. Migração do BM da 9Eixos (OQ-18).
 5. Demais OPEN_QUESTIONS (OQ-01 a OQ-09, OQ-14, OQ-15).

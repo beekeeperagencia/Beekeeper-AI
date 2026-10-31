@@ -1,15 +1,15 @@
 {
-  "_origem": "briefing v2, seção 7 (cabeçalhos citados) + nomes usuais do Gerenciador de Anúncios",
-  "_status": "a validar com export real do Meta (STATE, pendência 4). Editar aqui, não no código.",
-  "_como_editar": "Cada campo canônico recebe a lista de cabeçalhos aceitos. Comparação ignora maiúsculas, acentos e espaços repetidos.",
+  "_origem": "briefing v2, seção 7 (cabeçalhos citados) + nomes usuais do Gerenciador de Anúncios. Ajustado em 31/10/2026 com o primeiro export real (nível anúncio, PT-BR, detalhamento por idade).",
+  "_status": "cabeçalhos de 31/10/2026 validados com export real (OQ-22); os demais nomes seguem a validar. Editar aqui, não no código.",
+  "_como_editar": "Cada campo canônico recebe a lista de cabeçalhos aceitos. Comparação ignora maiúsculas, acentos e espaços repetidos. Campos em 'detalhamento' entram na identidade da linha e são consolidados por anúncio na auditoria.",
   "colunas": {
     "campanha": ["Nome da campanha", "Campaign name"],
     "conjunto": ["Nome do conjunto de anúncios", "Ad set name"],
     "anuncio": ["Nome do anúncio", "Ad name"],
     "inicio": ["Início dos relatórios", "Reporting starts"],
-    "fim": ["Término dos relatórios", "Reporting ends"],
-    "veiculacao": ["Veiculação da campanha", "Veiculação do conjunto de anúncios", "Veiculação do anúncio", "Campaign delivery", "Ad set delivery", "Ad delivery"],
-    "valor_usado": ["Valor usado (BRL)", "Amount spent (BRL)", "Valor usado", "Amount spent"],
+    "fim": ["Término dos relatórios", "Encerramento dos relatórios", "Reporting ends"],
+    "veiculacao": ["Veiculação da campanha", "Veiculação do conjunto de anúncios", "Veiculação do anúncio", "Veiculação de campanha", "Veiculação de conjunto de anúncios", "Veiculação de anúncio", "Campaign delivery", "Ad set delivery", "Ad delivery"],
+    "valor_usado": ["Valor usado (BRL)", "Amount spent (BRL)", "Valor usado", "Amount spent", "Valor gasto (BRL)", "Valor gasto"],
     "resultados": ["Resultados", "Results"],
     "indicador_resultado": ["Indicador de resultados", "Result indicator", "Tipo de resultado", "Result type"],
     "custo_por_resultado": ["Custo por resultado", "Custo por resultados", "Cost per result", "Cost per results"],
@@ -22,13 +22,20 @@
     "cpc_link": ["CPC (custo por clique no link) (BRL)", "CPC (custo por clique no link)", "CPC (cost per link click) (BRL)", "CPC (cost per link click)"],
     "cpm": ["CPM (custo por 1.000 impressões) (BRL)", "CPM (custo por 1.000 impressões)", "CPM (cost per 1,000 impressions) (BRL)", "CPM (cost per 1,000 impressions)"],
     "conversas": ["Conversas por mensagem iniciadas", "Messaging conversations started"],
-    "leads": ["Leads", "Leads (formulário)", "On-Facebook leads"]
+    "leads": ["Leads", "Leads (formulário)", "On-Facebook leads"],
+    "idade": ["Idade", "Age"],
+    "sexo": ["Sexo", "Gênero", "Gender"],
+    "plataforma": ["Plataforma", "Platform"],
+    "posicionamento": ["Posicionamento", "Placement"],
+    "dispositivo": ["Plataforma do dispositivo", "Device platform"],
+    "regiao": ["Região", "Region"]
   },
   "tipos": {
-    "texto": ["campanha", "conjunto", "anuncio", "veiculacao", "indicador_resultado"],
+    "texto": ["campanha", "conjunto", "anuncio", "veiculacao", "indicador_resultado", "idade", "sexo", "plataforma", "posicionamento", "dispositivo", "regiao"],
     "data": ["inicio", "fim"],
     "numero": ["valor_usado", "resultados", "custo_por_resultado", "impressoes", "alcance", "frequencia", "cliques_link", "ctr_link", "ctr_todos", "cpc_link", "cpm", "conversas", "leads"]
   },
+  "detalhamento": ["idade", "sexo", "plataforma", "posicionamento", "dispositivo", "regiao"],
   "somaveis": ["valor_usado", "resultados", "impressoes", "cliques_link", "conversas", "leads"],
   "linha_total": ["total", "totais", "resultados gerais", "overall results", "total geral"]
 }

@@ -11,6 +11,7 @@ Nunca usar estes números em relatório de cliente.
 | `meta_SINTETICO_sobreposto.csv` | período que se sobrepõe ao do arquivo EN |
 | `meta_SINTETICO_conflito.csv` | mesma campanha e período com valores diferentes |
 | `meta_SINTETICO_dois_periodos.csv` | dois períodos do mesmo anúncio: fadiga x leilão (H1) |
+| `meta_SINTETICO_idade.csv` | formato do 1º export real (31/10/2026): "Encerramento dos relatórios", "Valor gasto (BRL)", detalhamento por idade, vazios |
 | `google_SINTETICO_termos.csv` | termos de pesquisa com 2 linhas de título, total, `--`, intenção errada, amostra pequena |
 | `site_SINTETICO.html` | Pixel duplicado, GTM sem noscript, GA4 direto, Google Ads sem conversão, 2 números de WhatsApp |
 | `leads_SINTETICO.csv` | leads anonimizados (Lead-001...) com motivo de perda e tempo de resposta |

@@ -11,7 +11,7 @@
 |---|---|---|---|---|---|---|
 | 12–26/08/2026 | Meta Ads | R$ 1.143,37 | 77 | 35 | 2 | SEED (F-001) |
 | set/2026 | Meta Ads | não disponível | não disponível | não disponível | não disponível | pendente |
-| out/2026 | Meta Ads | não disponível | não disponível | não disponível | não disponível | pendente |
+| 01–30/10/2026 | Meta Ads (conta "CONTA-AGSMB-01") | R$ 507,66 | 38 conversas iniciadas (Meta) [a validar, OQ-25] | não disponível (consultor) | não disponível (consultor) | F-003 |
 
 Métricas derivadas de 12–26/08/2026 (calculadas a partir dos números históricos acima):
 - Custo por lead = 1.143,37 ÷ 77 = R$ 14,85
@@ -27,5 +27,11 @@ Métricas derivadas de 12–26/08/2026 (calculadas a partir dos números histór
 - Ativos com entrega e CTR de link 0%: rejeitados pelo público.
 - Uma arte teve mais conversas por alcance/frequência; outra teve o melhor CTR e o menor custo por lead.
 
+## Outubro/2026 (F-003, histórico)
+- 2 conjuntos ativos, "AGSMB - GO/DF- 25-64 - VENDAS" e "AGSMB - GO/DF- 25-64 - LEADS", R$ 25/dia cada no export, os dois otimizando para conversa, com os mesmos 3 vídeos (Vídeo 1 "A partir de 2,00", Vídeo 3 "Prova Visual Prejuízo", Vídeo 4 "Prova Visual Prejuízo V2").
+- Gasto de R$ 507,66, cerca de 34% do teto dos dois orçamentos no mês. Causa não determinada (ver auditoria de 31/10/2026).
+- Análise completa: `reports/agsmb/2026-10-31_auditoria-meta.md`.
+
 ## Pendências
-- Resultados de setembro e outubro e status da campanha do novo consultor (OPEN_QUESTIONS).
+- Setembro (export) e status da campanha do novo consultor (OPEN_QUESTIONS, OQ-08).
+- Totais de outubro do consultor por etiqueta: `reports/agsmb/2026-10-31_funil-outubro_PREENCHER.json`.

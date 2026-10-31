@@ -38,6 +38,7 @@ class Export:
     codificacao: str = "utf-8"
     nivel: str = ""
     preambulo: list = field(default_factory=list)
+    detalhado: list = field(default_factory=list)  # linhas por faixa (idade, sexo...) antes da consolidação
 
     def avisar(self, nivel, mensagem):
         self.avisos.append(Aviso(nivel, mensagem))

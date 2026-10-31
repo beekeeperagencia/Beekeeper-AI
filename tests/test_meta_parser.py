@@ -166,6 +166,52 @@ class Problemas(unittest.TestCase):
         self.assertTrue(any("mistura" in m for m in mensagens(exp, "alerta")))
 
 
+class DetalhamentoPorIdade(unittest.TestCase):
+    """Formato do primeiro export real (31/10/2026): 'Encerramento dos relatórios', 'Valor gasto', faixa de idade."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.exp = meta.ler(DADOS / "meta_SINTETICO_idade.csv")
+        cls.por_anuncio = {r["anuncio"]: r for r in cls.exp.linhas}
+
+    def test_faixas_nao_viram_conflito(self):
+        self.assertEqual(self.exp.erros, [])
+        self.assertEqual(len(self.exp.detalhado), 6)
+        self.assertEqual(len(self.exp.linhas), 2)
+
+    def test_cabecalhos_do_export_real(self):
+        for campo in ("fim", "valor_usado", "veiculacao", "idade"):
+            self.assertIn(campo, self.exp.reconhecidas)
+
+    def test_soma_por_anuncio(self):
+        a = self.por_anuncio["[SINTETICO] Vídeo A"]
+        self.assertAlmostEqual(a["valor_usado"], 55.0)
+        self.assertEqual(a["resultados"], 5)
+        self.assertEqual(a["impressoes"], 2000)
+        self.assertEqual(a["alcance"], 1650)  # idade separa pessoas: alcance somável
+        self.assertAlmostEqual(a["ctr_link"], 1.0)  # (1,0 × 1000 + 2,0 × 500 + vazio) ÷ 2000
+        self.assertEqual(a["fim"], date(2026, 10, 30))
+
+    def test_todas_as_faixas_vazias_ficam_ausentes(self):
+        b = self.por_anuncio["[SINTETICO] Vídeo B"]
+        self.assertIsNone(b["resultados"])
+        self.assertIsNone(b["ctr_link"])
+        self.assertAlmostEqual(b["valor_usado"], 2.25)
+
+    def test_avisa_vazio_tratado_como_zero(self):
+        alertas = mensagens(self.exp, "alerta")
+        self.assertTrue(any("'Resultados' vazio em 1 de 6" in m for m in alertas))
+        self.assertTrue(any("sem 'Cliques no link'" in m for m in alertas))
+
+    def test_posicionamento_nao_soma_alcance(self):
+        texto = ("Nome do anúncio,Posicionamento,Impressões,Alcance,Valor gasto (BRL)\n"
+                 "X,Feed,100,90,1.5\nX,Stories,50,45,0.5\n")
+        exp = meta.ler(temporario(texto.encode("utf-8")))
+        self.assertEqual(len(exp.linhas), 1)
+        self.assertIsNone(exp.linhas[0]["alcance"])
+        self.assertTrue(exp.linhas[0]["_alcance_nao_somavel"])
+
+
 class Metricas(unittest.TestCase):
     def test_razao(self):
         m = metricas.razao("CTR", "c ÷ i", 460, 37500, 100)

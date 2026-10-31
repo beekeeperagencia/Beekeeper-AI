@@ -1,0 +1,7 @@
+"Início dos relatórios","Encerramento dos relatórios","Nome do anúncio",Idade,"Veiculação de anúncio",Resultados,"Indicador de resultados","Valor gasto (BRL)",Impressões,Alcance,"Nome do conjunto de anúncios","CTR (taxa de cliques no link)"
+2026-10-01,2026-10-30,"[SINTETICO] Vídeo A",25-34,active,3,actions:onsite_conversion.messaging_conversation_started_7d,30.5,1000,800,"[SINTETICO] Conjunto 1",1.0
+2026-10-01,2026-10-30,"[SINTETICO] Vídeo B",25-34,active,,,1.5,100,90,"[SINTETICO] Conjunto 1",
+2026-10-01,2026-10-30,"[SINTETICO] Vídeo A",35-44,active,2,actions:onsite_conversion.messaging_conversation_started_7d,20.25,500,400,"[SINTETICO] Conjunto 1",2.0
+2026-10-01,2026-10-30,"[SINTETICO] Vídeo B",35-44,active,,,0.5,50,50,"[SINTETICO] Conjunto 1",
+2026-10-01,2026-10-30,"[SINTETICO] Vídeo A",45-54,active,,,4.25,500,450,"[SINTETICO] Conjunto 1",
+2026-10-01,2026-10-30,"[SINTETICO] Vídeo B",45-54,active,,,0.25,10,10,"[SINTETICO] Conjunto 1",

@@ -1,0 +1,13 @@
+{
+  "_aviso": "AGSMB, outubro/2026 (01 a 30/10). Investimento e conversas do export Meta (F-003, histórico, premissa a validar). Campos null: preencher com os totais do consultor (etiquetas do WhatsApp). Null = não disponível; 0 só se o consultor confirmar zero.",
+  "investimento": 507.66,
+  "conversas": 38,
+  "respostas": null,
+  "qualificados": null,
+  "orcamentos": null,
+  "vendas": null,
+  "receita": null,
+  "mensalidade_media": null,
+  "permanencia_meses": null,
+  "recorrente": true
+}

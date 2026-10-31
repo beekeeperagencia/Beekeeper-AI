@@ -1,5 +1,25 @@
 # Changelog
 
+## 31/10/2026 · Sessão 4, piloto da Fase 3 (AGSMB, outubro)
+**Isolamento:** sessão só da AGSMB (decisão do Jonas). Marrom Motors (triagem, fontes e parser do Google) fica para sessão separada.
+
+**Triagem do inbox:** 15 arquivos fora do padrão de nome.
+- AGSMB renomeado: `CONTA-AGSMB-01-Anúncios-1-de-out-de-2026-30-de-out-de-2026.csv` → `agsmb_export-meta_2026-10-31.csv` (F-003).
+- 14 do Google Ads sem cliente no nome: só a 1ª linha lida (autorizado pelo Jonas), sem nome de conta. Nada renomeado (OQ-27, OQ-28).
+- Setembro da AGSMB não chegou; auditoria só de outubro (decisão do Jonas).
+
+**Parser do Meta, validado com export real (OQ-22, parte Meta):**
+- `meta_ads.json`: "Encerramento dos relatórios" (fim), "Valor gasto (BRL)" (valor usado), "Veiculação de anúncio" e variantes, e colunas de detalhamento (idade, sexo, plataforma, posicionamento, dispositivo, região).
+- Por quê: sem isso o export real saía sem gasto, sem data final e com 24 falsos conflitos (as faixas de idade eram lidas como duplicatas).
+- `meta.py`: o detalhamento entra na identidade da linha e é consolidado por anúncio (originais em `exp.detalhado`). Vazio em Resultados ou CTR numa faixa conta como zero, com aviso (premissa a validar, OQ-25). Alcance só é somado quando a faixa separa pessoas (idade, sexo, região). Avisos novos: sem "Cliques no link" e sem "Nome da campanha".
+- `tests/dados/meta_SINTETICO_idade.csv` e 6 testes novos.
+
+**Hook `guarda_shell` (commit separado):** a regra python-c em comando composto acionava com qualquer "py" (até "arquivo.py") mais qualquer "-c" (grep, wc, head, git). Agora exige -c logo depois de py, py -3, python ou python3. Testes de falso positivo e de composto.
+
+**Entregas:** `reports/agsmb/2026-10-31_auditoria-meta.md` (revisão automática e checklist aprovados) e `reports/agsmb/2026-10-31_funil-outubro_PREENCHER.json` (aguarda totais do consultor).
+
+**Divergências do piloto (ferramenta):** OQ-29. **Testes:** 171 `unittest` passando.
+
 ## 30/10/2026 · Sessão 3, conclusão e construção dos 9 agentes (modo autônomo, D-021)
 **Sessão 3 concluída**
 - Hooks repetidos em sessão interativa (teste 6). Formato de agente (`.claude/agents/<nome>.md`: `name`, `description`, `tools`) e de Skill (`.claude/skills/<nome>/SKILL.md`: `name`, `description`) confirmados.
