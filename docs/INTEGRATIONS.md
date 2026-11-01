@@ -13,6 +13,7 @@ Os conectores do Claude.ai da conta do Jonas aparecem automaticamente no Claude 
 - **Deny (escrita):** `create_post`, `update_post`, `delete_post`, `upload_media`, `get_media_upload_url`, `wp_create_draft`, `wp_update_post`, `wp_update_seo_meta`, `brevo_create_campaign`, `brevo_update_campaign`, `brevo_send_test`, `brevo_upload_image`, `keywords_tracked_add`, `keywords_refresh_snapshots`, `keywords_generate_clusters`.
 - **Riscos:** escrita publica ou altera ativos reais de clientes; o servidor falha com chamadas em paralelo (fazer uma por vez); a organização tem várias marcas: sempre passar o `brand_id` do cliente da tarefa (isolamento).
 - **Observação de teste:** `delete_post` recebe `campaign_id` (inteiro), não `post_id`.
+- **Estado da conta (01/11/2026):** `list_brands` retornou `account_status: trial_expired`, `blocked: true`, nenhuma brand. Teste gratuito encerrado: dados, relatórios e conectores bloqueados até um plano ser ativado (os dados ficam guardados). Nenhuma leitura de Meta foi feita. **confirmado** (retorno da ferramenta)
 - **Condição para liberar escrita:** aprovação do Jonas por ação, com escopo e trilha de auditoria (Fase 4+).
 - **Alternativa manual:** exports CSV do Gerenciador de Anúncios e do Google Ads em `inbox/`.
 

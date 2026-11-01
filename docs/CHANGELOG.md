@@ -1,5 +1,10 @@
 # Changelog
 
+## 01/11/2026 · AGSMB: tentativa de leitura pelo Abency
+- Jonas autorizou ler Meta Ads da AGSMB pelo Abency, sem escrita. O `list_brands` retornou `trial_expired`, e nenhum dado foi lido. Relatório e `fontes.md` não mudaram: não houve fonte nova.
+- D-022: Meta Ads de preferência pelo Abency (leitura) e CSV como alternativa, valendo depois que o plano for reativado.
+- OQ-25 recebeu o conflito 61 x 38 conversas. OQ-26 recebeu a informação "rodou todos os dias". INTEGRATIONS e STATE registram a conta bloqueada.
+
 ## 31/10/2026 · Sessão 4, piloto da Fase 3 (AGSMB, outubro)
 **Isolamento:** sessão só da AGSMB (decisão do Jonas). Marrom Motors (triagem, fontes e parser do Google) fica para sessão separada.
 

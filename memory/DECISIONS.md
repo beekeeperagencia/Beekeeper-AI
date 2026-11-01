@@ -2,6 +2,14 @@
 
 > Log cronológico. Mais recente no topo. Formato: `templates/decisao.md`. Alterar entradas existentes exige aprovação do Jonas.
 
+### D-022 · 01/11/2026 · Meta Ads: Abency (leitura) antes do CSV
+- **Contexto:** o export CSV do Meta da AGSMB veio sem colunas importantes (campanha, frequência, cliques no link), cobrindo só até 30/10, e com a premissa "vazio = zero" (OQ-25). Jonas autorizou ler a AGSMB pelo Abency (`meta_ads_overview`, `meta_ads_campaigns`, `meta_ads_structure`, `meta_ads_timeseries`, `meta_ads_compare`), só a brand dela e sem escrita.
+- **Decisão:** daqui em diante, dados de Meta Ads vêm de preferência do Abency em modo leitura. O CSV do Gerenciador vira alternativa.
+- **Ressalva no registro:** em 01/11/2026 o `list_brands` retornou `account_status: trial_expired` (conta sem plano, dados e conectores bloqueados). Até o plano ser reativado, o CSV continua sendo a única fonte que funciona. Reativar envolve pagamento: decisão do Jonas.
+- **Alternativas consideradas:** manter o CSV como padrão (descartada por Jonas: depende de export manual e vem com colunas faltando).
+- **Quem decidiu:** Jonas (instrução de 01/11/2026). Registro feito pelo Claude.
+- **Critério de revisão:** primeira leitura real do Abency. Conferir se os totais batem com o Gerenciador antes de abandonar o CSV.
+
 ### D-021 · 30/10/2026 · Construção autônoma dos 9 agentes do roadmap
 - **Contexto:** o briefing limitava a Fase 2 a 2 agentes e 3 Skills e pedia proposta e aprovação antes de cada etapa seguinte.
 - **Decisão:** Jonas mandou concluir a Sessão 3 e construir em sequência, sem aprovação a cada passo: Gestor de Conhecimento, Gestor de Tráfego (Meta, Google, rastreamento), Analista (relatórios e funil), Revisor (compliance e estilo), Social Media, Designer, Editor de Vídeo, SEO de Blog e Site e GMN. Cada um com agente, Skills, testes com dados sintéticos e commit. O que não bloqueia vai para OPEN_QUESTIONS.
