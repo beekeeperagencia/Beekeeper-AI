@@ -1,5 +1,19 @@
 # Changelog
 
+## 01/11/2026 · AGSMB: base de outubro confirmada e recomendações revistas
+- Jonas confirmou no Gerenciador a base de 01 a 31/10: 41 conversas e R$ 548,65. A contagem de 61 foi descartada. OQ-25 resolvida, H-f descartada.
+- Triagem: `agsmb_export-meta_2026-10-completo.csv.csv` (F-005) foi renomeado para `agsmb_export-meta_2026-11-01.csv`. O conteúdo é igual ao do F-004 (só o VENDAS), não o export com 7 anúncios (OQ-31).
+- Relatório reescrito sobre a base do mês. Novidades:
+  - LEADS em 31/10 derivado da base: R$ 15,19 e 0 conversas.
+  - Tabela por vídeo: a "prova visual de prejuízo" (Vídeos 3 e 4) fez 71% das conversas.
+  - Teto: 35,4%, com H-a (orçamento menor em parte do mês) como hipótese principal.
+- Recomendações revistas:
+  - Instrumentação por anúncio subiu de prioridade.
+  - O Vídeo 4 no LEADS fica.
+  - O Vídeo 3 no LEADS não terá entrega forçada: mesmo conceito do Vídeo 4.
+  - A pausa do Vídeo 4 vale só para o VENDAS.
+- JSON do funil, `fontes.md` (F-005, F-006) e `campanhas.md` atualizados.
+
 ## 01/11/2026 · AGSMB: tentativa de leitura pelo Abency
 - Jonas autorizou ler Meta Ads da AGSMB pelo Abency, sem escrita. O `list_brands` retornou `trial_expired`, e nenhum dado foi lido. Relatório e `fontes.md` não mudaram: não houve fonte nova.
 - D-022: Meta Ads de preferência pelo Abency (leitura) e CSV como alternativa, valendo depois que o plano for reativado.
