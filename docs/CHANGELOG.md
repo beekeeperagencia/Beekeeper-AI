@@ -5,6 +5,11 @@
 - D-022: Meta Ads de preferência pelo Abency (leitura) e CSV como alternativa, valendo depois que o plano for reativado.
 - OQ-25 recebeu o conflito 61 x 38 conversas. OQ-26 recebeu a informação "rodou todos os dias". INTEGRATIONS e STATE registram a conta bloqueada.
 
+## 01/11/2026 · AGSMB: export de outubro completo e reconciliação 38 x 61
+- Triagem: `agsmb_export-meta_2026-10-01-a-31.csv.csv` (extensão dupla e data fora do padrão) foi renomeado para `agsmb_export-meta_2026-11-01.csv` (F-004). Traz **só o conjunto VENDAS** (R$ 270,58, 18 conversas, 01 a 31/10). Os outros 18 CSVs do inbox não foram abertos (não são da AGSMB).
+- Relatório `reports/agsmb/2026-10-31_auditoria-meta.md`: totais marcados como "2 conjuntos, não a conta". Nova seção 10 com a reconciliação: 41 conversas nos exports contra 61 no Gerenciador, cerca de 20 sem origem. Hipótese principal H-f: outras campanhas ou conjuntos antes de cerca de 20/10. Diagnósticos 1 e 2 suspensos; referência de funil para as 61. Revisão automática sem erro; uma estimativa corrigida na conferência manual.
+- `fontes.md` (F-004), `campanhas.md` e OQ-25 atualizados.
+
 ## 31/10/2026 · Sessão 4, piloto da Fase 3 (AGSMB, outubro)
 **Isolamento:** sessão só da AGSMB (decisão do Jonas). Marrom Motors (triagem, fontes e parser do Google) fica para sessão separada.
 

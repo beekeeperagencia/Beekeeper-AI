@@ -37,6 +37,7 @@
 Documentação de fechamento concluída: ARCHITECTURE, ROADMAP, INDEX, README (roteiro mínimo de uso), ENVIRONMENT e ponteiro no CLAUDE.md. Nada pendente do lado do Claude antes do piloto.
 
 ## Próximo passo
+0. **(01/11/2026)** AGSMB: o Gerenciador mostra 61 conversas em outubro, e os exports só 41 (F-003 e F-004, que veio só com o VENDAS). Pedir o export por campanha e conjunto, sem filtro de veiculação e por dia, mais o gasto da visão geral (seção 10 do relatório, H-f).
 1. Jonas revisa `reports/agsmb/2026-10-31_auditoria-meta.md`, confere OQ-25 no Gerenciador e compara com a própria leitura de outubro. As divergências entram em OQ-29 ou nos mapeamentos. Caso aprovado vira `tests/evals/auditoria-meta-ads/`.
 2. Totais do consultor → `reports/agsmb/2026-10-31_funil-outubro_PREENCHER.json` → `bk.py funil`.
 3. Export de setembro (mesmo formato) → auditoria comparativa set x out. Recolocar junto o export de outubro (`agsmb_export-meta_2026-10-31.csv`), retirado do inbox em 31/10/2026.
