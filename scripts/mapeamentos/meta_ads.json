@@ -1,6 +1,6 @@
 {
   "_origem": "briefing v2, seção 7 (cabeçalhos citados) + nomes usuais do Gerenciador de Anúncios. Ajustado em 31/10/2026 com o primeiro export real (nível anúncio, PT-BR, detalhamento por idade).",
-  "_status": "cabeçalhos de 31/10/2026 validados com export real (OQ-22); os demais nomes seguem a validar. Editar aqui, não no código.",
+  "_status": "cabeçalhos de 31/10/2026 validados com export real (OQ-22); os demais nomes seguem a validar ('inicio_veiculacao', incluído em 01/11/2026, ainda não visto em export real; lido como texto porque o formato da data não é conhecido). Editar aqui, não no código.",
   "_como_editar": "Cada campo canônico recebe a lista de cabeçalhos aceitos. Comparação ignora maiúsculas, acentos e espaços repetidos. Campos em 'detalhamento' entram na identidade da linha e são consolidados por anúncio na auditoria.",
   "colunas": {
     "campanha": ["Nome da campanha", "Campaign name"],
@@ -8,6 +8,7 @@
     "anuncio": ["Nome do anúncio", "Ad name"],
     "inicio": ["Início dos relatórios", "Reporting starts"],
     "fim": ["Término dos relatórios", "Encerramento dos relatórios", "Reporting ends"],
+    "inicio_veiculacao": ["Início", "Starts"],
     "veiculacao": ["Veiculação da campanha", "Veiculação do conjunto de anúncios", "Veiculação do anúncio", "Veiculação de campanha", "Veiculação de conjunto de anúncios", "Veiculação de anúncio", "Campaign delivery", "Ad set delivery", "Ad delivery"],
     "valor_usado": ["Valor usado (BRL)", "Amount spent (BRL)", "Valor usado", "Amount spent", "Valor gasto (BRL)", "Valor gasto"],
     "resultados": ["Resultados", "Results"],
@@ -31,7 +32,7 @@
     "regiao": ["Região", "Region"]
   },
   "tipos": {
-    "texto": ["campanha", "conjunto", "anuncio", "veiculacao", "indicador_resultado", "idade", "sexo", "plataforma", "posicionamento", "dispositivo", "regiao"],
+    "texto": ["campanha", "conjunto", "anuncio", "veiculacao", "inicio_veiculacao", "indicador_resultado", "idade", "sexo", "plataforma", "posicionamento", "dispositivo", "regiao"],
     "data": ["inicio", "fim"],
     "numero": ["valor_usado", "resultados", "custo_por_resultado", "impressoes", "alcance", "frequencia", "cliques_link", "ctr_link", "ctr_todos", "cpc_link", "cpm", "conversas", "leads"]
   },

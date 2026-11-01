@@ -12,7 +12,7 @@
 - **9 agentes** em `.claude/agents/`: gestor-conhecimento, gestor-trafego, analista, revisor, social-media, designer, editor-video, seo-site, gmn.
 - **19 Skills** em `.claude/skills/`: triagem-inbox, cadastro-cliente, checagem-isolamento, auditoria-meta-ads, auditoria-google-ads, auditoria-rastreamento, relatorio-performance, qualidade-de-leads, revisao-entrega, roteiro-video, carrossel, legenda-post, arte-estatica, briefing-criativo, edicao-video, auditoria-seo-site, artigo-blog, post-gmn, auditoria-gmn.
 - **Ferramenta local:** `py -3 scripts/bk.py <comando>` (biblioteca em `scripts/beekeeper/`, mapeamentos editáveis em `scripts/mapeamentos/`). Lista: `py -3 scripts/bk.py -h`.
-- **Testes:** 171 `unittest` passando (conferido em 31/10/2026), com dados sintéticos em `tests/dados/`.
+- **Testes:** 174 `unittest` passando (conferido em 01/11/2026), com dados sintéticos em `tests/dados/`.
 - **Relatório DEMONSTRAÇÃO:** `reports/demo/2026-10-30_auditoria-meta-DEMONSTRACAO.md` (cliente fictício).
 
 ## Verificado nesta sessão
@@ -37,7 +37,12 @@
 Documentação de fechamento concluída: ARCHITECTURE, ROADMAP, INDEX, README (roteiro mínimo de uso), ENVIRONMENT e ponteiro no CLAUDE.md. Nada pendente do lado do Claude antes do piloto.
 
 ## Próximo passo
-0. **(01/11/2026)** AGSMB: base de outubro confirmada (41 conversas, R$ 548,65), relatório revisto. Faltam o histórico de alterações e a série diária dos 2 conjuntos (gasto em 35% do teto, OQ-26) e o export com os 7 anúncios (OQ-31).
+0. **(01/11/2026)** AGSMB: relatório revisto com cerca de 11 dias de veiculação e diagnóstico de estrutura. Aguarda Jonas:
+   - conferir a coluna "Início";
+   - confirmar o preço do Vídeo 1 (OQ-30);
+   - aprovar a consolidação em 1 conjunto de R$ 50/dia;
+   - mandar a mensagem por vídeo e o funil semanal até 31/12;
+   - responder sobre o export com 7 anúncios (OQ-31).
 1. Jonas revisa `reports/agsmb/2026-10-31_auditoria-meta.md`, confere OQ-25 no Gerenciador e compara com a própria leitura de outubro. As divergências entram em OQ-29 ou nos mapeamentos. Caso aprovado vira `tests/evals/auditoria-meta-ads/`.
 2. Totais do consultor → `reports/agsmb/2026-10-31_funil-outubro_PREENCHER.json` → `bk.py funil`.
 3. Export de setembro (mesmo formato) → auditoria comparativa set x out. Recolocar junto o export de outubro (`agsmb_export-meta_2026-10-31.csv`), retirado do inbox em 31/10/2026.

@@ -1,5 +1,20 @@
 # Changelog
 
+## 01/11/2026 · AGSMB: 11 dias de veiculação, diagnóstico de estrutura e H11
+- **Correção do Jonas:** as campanhas começaram por volta de 20/10, e não em 01/10 (a validar na coluna "Início"). Saíram do relatório a H-a (subentrega) e a recomendação de investigar o histórico de orçamento. As taxas foram refeitas com 11 dias: R$ 49,88/dia, 3,7 conversas/dia e R$ 13,38 por conversa.
+- **Novo diagnóstico principal: estrutura.** Dois conjuntos idênticos dividem o aprendizado (1,6 e 2,1 conversas/dia). Ajustes feitos sobre os números do pedido:
+  - O algoritmo zerou uma das duas versões da prova visual em cada conjunto, e o Vídeo 1 rodou nos dois.
+  - Os vídeos ficaram entre R$ 10,96 e R$ 14,32 no total do mês, e não entre R$ 9 e R$ 13. O Vídeo 1 custou R$ 25,13 onde recebeu mais verba.
+- **Recomendações:**
+  1. consolidar em 1 conjunto de R$ 50/dia (duplicar e pausar os 2 originais);
+  2. mensagem pré-preenchida por vídeo;
+  3. funil semanal do consultor até 31/12.
+  - Ressalvas incluídas: o volume continua abaixo da referência de saída do aprendizado, e a vigência do preço do Vídeo 1 precisa ser confirmada antes de subir a cópia (OQ-30).
+- **H11** em `knowledge/playbooks/heuristicas-auditoria.md` e na Skill `auditoria-meta-ads`: confirmar a data de início e os dias com veiculação antes de concluir subentrega ou calcular gasto por dia. Sem o dado, perguntar ao Jonas.
+- **Parser:** `meta_ads.json` passou a mapear a coluna "Início"/"Starts" (`inicio_veiculacao`, texto, a validar com export real). `meta.py` agora avisa quando ela falta, citando a H11.
+- **Teste:** `tests/dados/meta_SINTETICO_inicio_tardio.csv` cobre 31 dias de período com 11 dias de gasto. A classe `InicioDeVeiculacao` tem 3 testes. Total: 174 testes passando.
+- OQ-26 resolvida. `campanhas.md` atualizado.
+
 ## 01/11/2026 · AGSMB: base de outubro confirmada e recomendações revistas
 - Jonas confirmou no Gerenciador a base de 01 a 31/10: 41 conversas e R$ 548,65. A contagem de 61 foi descartada. OQ-25 resolvida, H-f descartada.
 - Triagem: `agsmb_export-meta_2026-10-completo.csv.csv` (F-005) foi renomeado para `agsmb_export-meta_2026-11-01.csv`. O conteúdo é igual ao do F-004 (só o VENDAS), não o export com 7 anúncios (OQ-31).

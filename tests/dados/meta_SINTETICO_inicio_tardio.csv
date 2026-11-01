@@ -1,0 +1,5 @@
+"Início dos relatórios","Encerramento dos relatórios","Nome do anúncio","Veiculação de anúncio",Resultados,"Indicador de resultados","Orçamento do conjunto de anúncios","Valor gasto (BRL)",Impressões,Alcance,"Nome do conjunto de anúncios"
+2026-10-01,2026-10-31,"[SINTETICO] Vídeo A",active,12,actions:onsite_conversion.messaging_conversation_started_7d,25,150.00,6000,5000,"[SINTETICO] Conjunto 1"
+2026-10-01,2026-10-31,"[SINTETICO] Vídeo B",active,6,actions:onsite_conversion.messaging_conversation_started_7d,25,125.00,5000,4200,"[SINTETICO] Conjunto 1"
+2026-10-01,2026-10-31,"[SINTETICO] Vídeo A",active,14,actions:onsite_conversion.messaging_conversation_started_7d,25,200.00,8000,6500,"[SINTETICO] Conjunto 2"
+2026-10-01,2026-10-31,"[SINTETICO] Vídeo B",active,9,actions:onsite_conversion.messaging_conversation_started_7d,25,75.00,3000,2600,"[SINTETICO] Conjunto 2"

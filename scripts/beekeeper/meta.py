@@ -123,6 +123,10 @@ def ler(caminho, decimal=None):
     if "inicio" not in exp.reconhecidas:
         exp.avisar("alerta", "export sem colunas de período (Início/Término dos relatórios): "
                              "impossível checar sobreposição")
+    if "inicio_veiculacao" not in exp.reconhecidas:
+        exp.avisar("alerta", "export sem 'Início' da campanha ou do conjunto: o período do relatório não é o de "
+                             "veiculação. Antes de concluir subentrega ou calcular gasto por dia, confirmar a data "
+                             "de início e os dias com veiculação com o Jonas (H11)")
     if "cliques_link" not in exp.reconhecidas and "ctr_link" in exp.reconhecidas:
         exp.avisar("alerta", "export sem 'Cliques no link': CTR e CPC de link só como informados pela plataforma "
                              "(não recalculáveis). Incluir a coluna no próximo export")

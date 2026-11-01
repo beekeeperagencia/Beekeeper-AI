@@ -212,6 +212,29 @@ class DetalhamentoPorIdade(unittest.TestCase):
         self.assertTrue(exp.linhas[0]["_alcance_nao_somavel"])
 
 
+class InicioDeVeiculacao(unittest.TestCase):
+    """H11: período de 31 dias, 2 conjuntos de R$ 25/dia e gasto de 11 dias. Sem 'Início', o gasto por dia
+    pelo período do relatório sugere subentrega falsa; o parser tem de avisar para perguntar ao Jonas."""
+
+    def test_sem_inicio_avisa(self):
+        exp = meta.ler(DADOS / "meta_SINTETICO_inicio_tardio.csv")
+        self.assertEqual(exp.erros, [])
+        self.assertAlmostEqual(sum(r["valor_usado"] for r in exp.linhas), 550.0)  # 2 × 25 × 11 dias
+        self.assertTrue(any("sem 'Início'" in m and "H11" in m for m in mensagens(exp, "alerta")))
+
+    def test_inicio_dos_relatorios_nao_e_inicio_de_veiculacao(self):
+        exp = meta.ler(DADOS / "meta_SINTETICO_inicio_tardio.csv")
+        self.assertEqual(exp.reconhecidas["inicio"], "Início dos relatórios")
+        self.assertNotIn("inicio_veiculacao", exp.reconhecidas)
+
+    def test_com_inicio_nao_avisa(self):
+        texto = ("Início dos relatórios,Encerramento dos relatórios,Início,Nome do anúncio,Valor gasto (BRL)\n"
+                 "2026-10-01,2026-10-31,2026-10-20,[SINTETICO] X,275.00\n")
+        exp = meta.ler(temporario(texto.encode("utf-8")))
+        self.assertEqual(exp.linhas[0]["inicio_veiculacao"], "2026-10-20")
+        self.assertFalse(any("H11" in m for m in mensagens(exp)))
+
+
 class Metricas(unittest.TestCase):
     def test_razao(self):
         m = metricas.razao("CTR", "c ÷ i", 460, 37500, 100)

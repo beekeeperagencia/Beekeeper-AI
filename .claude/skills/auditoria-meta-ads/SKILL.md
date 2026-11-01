@@ -7,7 +7,7 @@ description: Auditoria de Meta Ads (Facebook/Instagram) de um cliente da Beekeep
 
 ## Entradas
 - Cliente (slug) definido. Se não estiver claro, perguntar antes de abrir qualquer arquivo.
-- Export CSV no `inbox/` (`<slug>_export-meta_<data>.csv`), de preferência no **nível de anúncio**, com: período, valor usado, resultados e indicador, impressões, alcance, frequência, cliques no link, CTR de link. Para fadiga: dois períodos sem sobreposição.
+- Export CSV no `inbox/` (`<slug>_export-meta_<data>.csv`), de preferência no **nível de anúncio**, com: período, **Início** (data de início da campanha ou do conjunto), valor usado, resultados e indicador, impressões, alcance, frequência, cliques no link, CTR de link. Para fadiga: dois períodos sem sobreposição.
 - Alternativa: Abency (`meta_ads_overview`, `meta_ads_campaigns`, `meta_ads_timeseries`) com o `brand_id` do cliente.
 - Funil do período, se houver (conversas, respostas, qualificados, orçamentos, vendas, mensalidade, permanência) em JSON: ver `bk.py funil`.
 
@@ -25,6 +25,7 @@ description: Auditoria de Meta Ads (Facebook/Instagram) de um cliente da Beekeep
    - H4 hipótese geográfica do cliente x origem real das vendas.
    - H5 sem CRM/registro = instrumentação é o primeiro item.
    - H7 volume não é qualidade · H9 amostra pequena · H10 marca intermediária no criativo.
+   - H11 dias com veiculação: antes de concluir subentrega, calcular gasto ou conversas por dia ou comparar com o teto do orçamento, confirmar a data de início e os dias com veiculação de cada campanha ou conjunto. O período do relatório não é o período de veiculação. Sem a coluna "Início" no export (o `bk.py meta` avisa), **perguntar ao Jonas** e não seguir com a conta até ele responder.
    - O script levanta candidatos; descarte o que o contexto explica e diga por quê.
 5. **Completar os [COMPLETAR]:** impacto potencial, ordem de implementação, critério de sucesso e parada (janela proporcional ao volume), compliance.
 6. **Separar** diagnóstico com dados, hipótese, sugestão e resultado testado. Sem número inventado: o que não está no dado é "não disponível".
@@ -35,6 +36,7 @@ description: Auditoria de Meta Ads (Facebook/Instagram) de um cliente da Beekeep
 
 ## Erros comuns
 - Concluir "fadiga" sem olhar frequência.
+- Dividir o gasto pelos dias do período do relatório e concluir "subentrega" sem saber quando a campanha começou (H11).
 - Somar alcance entre anúncios (pessoas se repetem) ou somar resultados de tipos diferentes.
 - Tratar CTR (todos) como CTR de link.
 - Recomendar editar conjunto com histórico em vez de duplicar.

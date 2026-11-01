@@ -31,7 +31,8 @@ Métricas derivadas de 12–26/08/2026 (calculadas a partir dos números histór
 ## Outubro/2026 (F-003, histórico)
 - 2 conjuntos ativos, "AGSMB - GO/DF- 25-64 - VENDAS" e "AGSMB - GO/DF- 25-64 - LEADS", R$ 25/dia cada no export, os dois otimizando para conversa, com os mesmos 3 vídeos (Vídeo 1 "A partir de 2,00", Vídeo 3 "Prova Visual Prejuízo", Vídeo 4 "Prova Visual Prejuízo V2").
 - Gasto de R$ 507,66, cerca de 34% do teto dos dois orçamentos no mês. Causa não determinada (ver auditoria de 31/10/2026).
-- 01/11/2026: a base do mês é R$ 548,65 e 41 conversas (Jonas), 35,4% do teto. Hipótese principal para o gasto baixo: orçamento menor que R$ 25 em boa parte do mês (a validar com o histórico de alterações). O conceito "prova visual de prejuízo" (Vídeos 3 e 4) gerou 29 das 41 conversas.
+- 01/11/2026: a base do mês é R$ 548,65 e 41 conversas (Jonas). A veiculação começou por volta de 20/10 [informado pelo Jonas em 01/11/2026; a validar na coluna "Início"]: cerca de 11 dias com orçamento cheio, sem subentrega. Ritmo: R$ 49,88/dia, 3,7 conversas/dia, R$ 13,38 por conversa. O conceito "prova visual de prejuízo" (Vídeos 3 e 4) gerou 29 das 41 conversas.
+- Recomendado em 01/11/2026 (aguarda aprovação do Jonas): consolidar num conjunto de R$ 50/dia com os 3 vídeos (duplicar e pausar os 2 originais), mensagem pré-preenchida por vídeo e funil semanal do consultor até 31/12/2026.
 - Análise completa: `reports/agsmb/2026-10-31_auditoria-meta.md`.
 
 ## Pendências
