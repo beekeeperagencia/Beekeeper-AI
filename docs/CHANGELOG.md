@@ -1,5 +1,8 @@
 # Changelog
 
+## 01/11/2026 · AGSMB: mensagens pré-preenchidas por vídeo
+- `reports/agsmb/2026-11-01_mensagens-whatsapp.md` (Gestor de Tráfego): 3 mensagens com palavra-chave por vídeo (simulação / prejuízo / acidente), etiquetas Origem V1/V3/V4/?, instrução ao consultor e passos de configuração. Revisão automática sem erro; aguarda aprovação do Jonas.
+
 ## 01/11/2026 · AGSMB: 11 dias de veiculação, diagnóstico de estrutura e H11
 - **Correção do Jonas:** as campanhas começaram por volta de 20/10, e não em 01/10 (a validar na coluna "Início"). Saíram do relatório a H-a (subentrega) e a recomendação de investigar o histórico de orçamento. As taxas foram refeitas com 11 dias: R$ 49,88/dia, 3,7 conversas/dia e R$ 13,38 por conversa.
 - **Novo diagnóstico principal: estrutura.** Dois conjuntos idênticos dividem o aprendizado (1,6 e 2,1 conversas/dia). Ajustes feitos sobre os números do pedido:
