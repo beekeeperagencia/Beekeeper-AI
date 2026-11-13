@@ -15,6 +15,7 @@
 - **Criativos:** "vários anunciantes" e melhorias automáticas desligados.
 - **WhatsApp:** formulário dentro do WhatsApp (botão "Pedir cotação"). Perguntas hoje: nome, precisa de R$ 100 mil ou mais, imóvel passa de R$ 300 mil, está quitado. Falta perguntar titularidade e renda.
 - **Mensagem pronta:** traz os requisitos e o código do anúncio.
+- **Divergência a corrigir (OQ-47):** desde 11/11/2026 a faixa dos vídeos, os textos dos anúncios, a mensagem pronta e o quiz da LP dizem "quitado ou com saldo devedor sujeito à análise". A regra confirmada pelo Jonas em 12/11/2026 é saldo de até R$ 100 mil.
 - Em 12/11/2026 entrou também a campanha "LEAD FORMULÁRIO" (conjuntos de vídeos e de imagens otimizando para lead). A automação diária ainda apontava para os conjuntos antigos [a validar a estrutura final].
 - **Regra de rota (plano v4):** criativo que diz o óbvio (R$ 100 mil ou mais + imóvel como garantia + os requisitos no título ou nos 3 primeiros segundos) vai para o WhatsApp. Criativo de curiosidade (dor, conta, pergunta) vai para a LP, onde o quiz filtra.
 - **Aprendizado** recomeçou em 11/11/2026. Ninguém mexe até 18/11/2026.

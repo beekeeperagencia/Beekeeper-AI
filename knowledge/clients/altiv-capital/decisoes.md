@@ -3,7 +3,13 @@
 > Formato: `templates/decisao.md`. Mais recente no topo.
 > Origem: CLAUDE.md da LP e plano de Meta Ads v4/v5 (F-003, F-006). Registradas em 12/11/2026 a partir dos arquivos de trabalho; status histórico até o Jonas confirmar.
 
+### AC-009 · 12/11/2026 · Saldo devedor continua até R$ 100 mil e fatos da oferta confirmados
+- **Decisão:** o saldo devedor continua limitado a R$ 100 mil ("continua sendo até 100 mil"). Substitui a parte do saldo da AC-008. Confirmados também: crédito a partir de R$ 100 mil líquidos com LTV 60%; só cidades com 50 mil habitantes ou mais; mais de 25 instituições; taxa "a partir de 1% a.m." só na conta dos juros; liberação estimada em 15 a 20 dias após a documentação; cartório e avaliação não pagos adiantado; anúncios só para homens de 30 a 64 anos. Horários do site e do Google mantidos como estão.
+- **Consequência:** a LP, o quiz, a faixa dos vídeos e os textos dos anúncios de WhatsApp, alterados em 11/11 para "saldo sujeito à análise", estão diferentes da regra (OQ-47).
+- **Quem decidiu:** Jonas [confirmado 12/11/2026].
+
 ### AC-008 · 11/11/2026 · Saldo devedor sem limite fixo e nova linguagem
+> **Parte do saldo substituída pela AC-009 (12/11/2026).** A linguagem ("avaliado acima de", "empréstimo", "liberar") continua valendo.
 - **Contexto:** em 09/11/2026 os criativos passaram a exigir "devendo menos de R$ 100 mil".
 - **Decisão:** "Não vamos limitar até 100 mil de saldo devedor, percebi que pode atrapalhar a operação." A frase passa a ser "quitado ou com saldo devedor sujeito à análise". Nos anúncios: "imóvel avaliado acima de R$ X", "empréstimo" no lugar de "crédito" e "liberar" no lugar de "garantir".
 - **Quem decidiu:** Matheus (cliente).

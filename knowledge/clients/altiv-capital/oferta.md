@@ -6,19 +6,19 @@
 ## Crédito com garantia de imóvel (Home Equity)
 
 - **O que é:** assessoria para conseguir crédito usando casa ou apartamento como garantia. A pessoa continua morando ou usando o imóvel, que fica como garantia até a quitação do contrato.
-- **Para quem:** proprietário de imóvel urbano (casa ou apartamento), regularizado e no próprio nome, em cidade com 50 mil habitantes ou mais, que precisa de R$ 100 mil ou mais e consegue comprovar renda para a nova parcela.
+- **Para quem:** proprietário de imóvel urbano (casa ou apartamento) avaliado acima de R$ 300 mil, regularizado e no próprio nome, quitado ou com saldo devedor de até R$ 100 mil, em cidade com 50 mil habitantes ou mais, que precisa de R$ 100 mil ou mais e consegue comprovar renda para a nova parcela.
 
 ### Condições (fonte: Matheus)
-| Item | Condição | Desde |
+| Item | Condição | Status |
 |---|---|---|
-| Imóvel | Avaliado a partir de R$ 300 mil, urbano, regularizado, no nome do solicitante | 29/10/2026 [confirmado] |
-| Crédito | A partir de R$ 100 mil **líquidos**, até **60% do valor do imóvel** (LTV 60%), sujeito à análise de renda | 04/11/2026 |
-| Saldo devedor | Quitado ou com saldo devedor sujeito à análise. Sem limite fixo. O saldo é quitado com o próprio crédito e o restante vai para o cliente | 11/11/2026 |
-| Cidades | Só cidades com 50 mil habitantes ou mais (exigência dos bancos) | 11/11/2026 (Jonas) |
-| Custos iniciais | Custas de cartório e avaliação do imóvel não são pagas adiantado: entram no total do empréstimo. Usar só esta formulação | 03/11/2026 |
-| Prazo | Liberação estimada em 15 a 20 dias, contados a partir do envio de toda a documentação; varia conforme perfil e análise | 04/11/2026 |
-| Instituições | Proposta enviada a mais de 25 bancos, fintechs e fundos nacionais e internacionais. Nunca citar nomes nem logos | 03/11/2026 |
-| Taxa | "A partir de 1% a.m.", confirmada por escrito. Usar só na conta dos juros do site, sempre como "a partir de" e como exemplo | 05/11/2026 |
+| Imóvel | Avaliado a partir de R$ 300 mil, urbano, regularizado, no nome do solicitante | confirmado 29/10/2026 |
+| Crédito | A partir de R$ 100 mil **líquidos**, até **60% do valor do imóvel** (LTV 60%), sujeito à análise de renda | confirmado 12/11/2026 |
+| Saldo devedor | **Quitado ou com saldo devedor de até R$ 100 mil.** O saldo é quitado com o próprio crédito e o restante vai para o cliente. O "sem limite fixo" pedido pelo Matheus em 11/11 não vale (OQ-47) | confirmado 12/11/2026 |
+| Cidades | Só cidades com 50 mil habitantes ou mais (exigência dos bancos) | confirmado 12/11/2026 |
+| Custos iniciais | Custas de cartório e avaliação do imóvel não são pagas adiantado: entram no total do empréstimo. Usar só esta formulação | confirmado 12/11/2026 |
+| Prazo | Liberação estimada em 15 a 20 dias, contados a partir do envio de toda a documentação; varia conforme perfil e análise | confirmado 12/11/2026 |
+| Instituições | Proposta enviada a mais de 25 bancos, fintechs e fundos nacionais e internacionais. Nunca citar nomes nem logos | confirmado 12/11/2026 |
+| Taxa | "A partir de 1% a.m.". Usar só na conta dos juros do site, sempre como "a partir de" e como exemplo | confirmado 12/11/2026 |
 | Documentos | Variam conforme o perfil. Não listar documentos específicos | 03/11/2026 |
 | Prazo de pagamento "até 20 anos" | **Não usar** até confirmação por escrito | a validar |
 
