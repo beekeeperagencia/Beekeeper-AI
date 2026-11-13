@@ -1,5 +1,12 @@
 # Changelog
 
+## 12/11/2026 · Canva conectado
+- Conector oficial do Canva conectado pelo Jonas. Teste de leitura: 10 designs e 1 kit de marca.
+- `.claude/settings.json`: ferramentas do Canva que criam, alteram, exportam ou comentam ficam em "ask", com os nomes do terminal e do app desktop. Leitura liberada.
+- `docs/INTEGRATIONS.md`: seção do Canva e alerta de que, no app desktop, os conectores têm outro nome e o bloqueio de escrita do Abency, CarrosseiA e Claude Docs não vale (OQ-48).
+- `knowledge/agency/ferramentas.md`: Canva, ElevenLabs e Meta Ads oficial na tabela.
+- Plugin Marketing: ainda não adicionado.
+
 ## 12/11/2026 · ffmpeg instalado e Editor de Vídeo testado de verdade
 - **Instalação:** ffmpeg 9.0.2 full build (Gyan) via winget, com aprovação do Jonas ("Sim, item 2"). Hash verificado pelo winget; no PATH do usuário.
 - **Teste real (vídeo sintético):** os comandos de `bk.py ffmpeg-plano` rodaram sem erro e geraram 9:16 (1080×1920) e 4:5 (1080×1350), H.264 + AAC, com legenda gravada e loudnorm em -14 LUFS.

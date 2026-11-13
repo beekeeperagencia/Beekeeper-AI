@@ -27,6 +27,18 @@ Os conectores do Claude.ai da conta do Jonas aparecem automaticamente no Claude 
 - **Liberado:** `guide`, `query`, `read`, `export`.
 - **Deny:** `create`, `update`, `delete`, `batch`.
 
+## Canva (conector oficial, 12/11/2026)
+- **Objetivo:** buscar, ler, criar, preencher, redimensionar e exportar designs da conta Canva do Jonas.
+- **Conectado em 12/11/2026** pelo Jonas (item 3 do plano de ferramentas). Teste de leitura: `search-designs` listou 10 designs; `list-brand-kits` achou 1 kit de marca. **confirmado** (retorno da ferramenta)
+- **Leitura liberada:** `search-designs`, `read-design`, `list-*`, `get-*`, `search-folders`, `search-brand-templates`, `resolve-shortlink`, `help`, `request-outline-review`.
+- **Ask (cria, altera, exporta ou comenta):** `create-*`, `generate-*`, `autofill-design`, `edit-design`, `copy-design`, `merge-designs`, `resize-design`, `export-design`, `import-*`, `upload-asset-from-url`, `remove-background`, `separate-image-layers`, `move-item-to-folder`, `comment-on-design`, `reply-to-comment`, `publish-brand-template`.
+- Regras em `.claude/settings.json` com os dois nomes do conector: `mcp__claude_ai_Canva__*` (Claude Code no terminal) e `mcp__a77c1717-…__*` (app desktop).
+- **Isolamento:** a conta Canva mistura designs de vários clientes. Numa tarefa de cliente, buscar só pelo nome ou tema daquele cliente.
+
+## Atenção: nome dos conectores no app desktop (12/11/2026)
+- No terminal (`claude`), os conectores aparecem como `mcp__claude_ai_<Nome>__<ferramenta>`, e é isso que as regras de deny e ask do `.claude/settings.json` cobrem.
+- **No app desktop (aba Code), os mesmos conectores aparecem com outro nome**, `mcp__<id do servidor>__<ferramenta>` (ex.: Abency como `mcp__197f794d-…__create_post`). As regras do Abency, CarrosseiA e Claude Docs **não valem** nessas sessões. Visto na sessão de 12/11/2026, em que as ferramentas de escrita do Abency apareceram disponíveis. Ver OQ-48.
+
 ## Não disponíveis no Claude Code
 | Sistema | Uso | Caminho futuro | Condição |
 |---|---|---|---|

@@ -8,6 +8,9 @@
 |---|---|---|
 | MCP Abency | Meta Ads, Google Ads, GA4, GSC, GBP, GTM, WordPress, Brevo, Canva, posts sociais, keywords | Sim, conector Claude.ai. Leitura liberada, escrita bloqueada [confirmado por teste 29/10/2026] |
 | MCP CarrosseiA (pago) | Carrosséis | Sim, conector Claude.ai. `criar_carrossel` bloqueado |
+| Canva (conector oficial) | Buscar, ler, criar, preencher, redimensionar e exportar designs | Sim, conectado em 12/11/2026. Leitura liberada; criar, editar, exportar e comentar pedem confirmação (`docs/INTEGRATIONS.md`) |
+| ElevenLabs (conector) | Imagem, vídeo, voz, transcrição e agentes de voz/WhatsApp | Sim, conector Claude.ai [regras de permissão ainda não definidas] |
+| Meta Ads (conector oficial) | Leitura e gestão de campanhas, insights, Biblioteca de Anúncios | Sim, usado nos relatórios diários de nov/2026 [regras de permissão ainda não definidas] |
 | Kommo CRM | Alma Clinic, Altiv Capital | Não |
 | WhatsApp Business | Atendimento dos clientes | Não |
 | ExeChat | AGSMB | Não |
