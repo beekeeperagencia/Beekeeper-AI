@@ -22,7 +22,7 @@
 - **O que não é:** não é banco, não é instituição financeira, não é correspondente bancário e não concede crédito (decisão do cliente, ver `decisoes.md`).
 - **Regra vigente: imóveis a partir de R$ 300 mil** [confirmado 29/10/2026]. Roteiros com R$ 400 mil / crédito R$ 200 mil estão superados.
 - **Saldo devedor: até R$ 100 mil** [confirmado 12/11/2026, Jonas: "continua sendo até 100 mil"]. Imóvel quitado ou com saldo devedor de até R$ 100 mil. Responde a OQ-01.
-  - **Atenção:** em 11/11/2026 o Matheus pediu "sem limite fixo", e a LP, o quiz, a faixa dos vídeos e os textos dos anúncios passaram a dizer "quitado ou com saldo devedor sujeito à análise". O material no ar está diferente da regra confirmada (OQ-47).
+  - **Atenção:** em 11/11/2026 o Matheus pediu "sem limite fixo", e a LP, o quiz, a faixa dos vídeos e os textos dos anúncios passaram a dizer "quitado ou com saldo devedor sujeito à análise". O Jonas decidiu manter esse material assim (AC-010): o limite de R$ 100 mil é aplicado no atendimento, e a comunicação continua "sujeito à análise".
 - Área: Goiás e todo o Brasil, **só em cidades com 50 mil habitantes ou mais** (exigência dos bancos) [confirmado 12/11/2026, Jonas]. Em Goiás são 24 cidades (IBGE, Censo 2022), de Goiânia a Morrinhos.
 - Sem ticket médio fixo. Referência de mercado: operação média de home equity no Brasil de R$ 267 mil, LTV médio 33%, prazo 13 anos (Abecip, 1º semestre de 2026, F-006).
 - **Outros serviços possíveis** [a validar com o cliente]: avaliações no Google e o site antigo citam financiamento para compra de imóvel, Pronampe e crédito com garantia de veículo. Hoje só o crédito com garantia de imóvel é comunicado.

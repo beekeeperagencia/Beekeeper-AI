@@ -16,7 +16,7 @@
 
 **Pendências novas:** OQ-37 a OQ-46. As principais: propostas para a compliance-matrix (OQ-37), conflito de elétrica na Marrom (OQ-38), Faktor com tráfego antes de 2027 (OQ-39) e fatos novos da Altiv para confirmar (OQ-41).
 
-**Respostas do Jonas no mesmo dia:** Marrom faz elétrica (OQ-38 parcial; compliance-matrix da Marrom atualizada com essa resposta); Faktor sem tráfego até 2027 (OQ-39); Confidence Imports é prospect (OQ-40). Altiv: saldo devedor continua até R$ 100 mil (OQ-01) e os demais fatos da oferta confirmados, horários mantidos (OQ-41 parcial, AC-009); o material no ar ainda diz "saldo sujeito à análise" (OQ-47). DECISIONS e demais fatos `confirmado` não foram alterados.
+**Respostas do Jonas no mesmo dia:** Marrom faz elétrica (OQ-38 parcial; compliance-matrix da Marrom atualizada com essa resposta); Faktor sem tráfego até 2027 (OQ-39); Confidence Imports é prospect (OQ-40). Altiv: saldo devedor continua até R$ 100 mil (OQ-01) e os demais fatos da oferta confirmados, horários mantidos (OQ-41 parcial, AC-009); o material no ar com "saldo sujeito à análise" fica como está, por decisão do Jonas (OQ-47 resolvida, AC-010). DECISIONS e demais fatos `confirmado` não foram alterados.
 
 ## 02/11/2026 · Marrom Motors: triagem do Google Ads, parser validado e auditoria de outubro
 **Isolamento:** sessão só da Marrom. O `agsmb_export-meta_2026-11-01.csv` continua no inbox e não foi aberto.

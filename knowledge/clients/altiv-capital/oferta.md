@@ -13,7 +13,7 @@
 |---|---|---|
 | Imóvel | Avaliado a partir de R$ 300 mil, urbano, regularizado, no nome do solicitante | confirmado 29/10/2026 |
 | Crédito | A partir de R$ 100 mil **líquidos**, até **60% do valor do imóvel** (LTV 60%), sujeito à análise de renda | confirmado 12/11/2026 |
-| Saldo devedor | **Quitado ou com saldo devedor de até R$ 100 mil.** O saldo é quitado com o próprio crédito e o restante vai para o cliente. O "sem limite fixo" pedido pelo Matheus em 11/11 não vale (OQ-47) | confirmado 12/11/2026 |
+| Saldo devedor | **Quitado ou com saldo devedor de até R$ 100 mil.** O saldo é quitado com o próprio crédito e o restante vai para o cliente. Na comunicação (anúncios, LP, peças novas) a formulação é "quitado ou com saldo devedor sujeito à análise"; o limite é aplicado no atendimento (AC-010) | confirmado 12/11/2026 |
 | Cidades | Só cidades com 50 mil habitantes ou mais (exigência dos bancos) | confirmado 12/11/2026 |
 | Custos iniciais | Custas de cartório e avaliação do imóvel não são pagas adiantado: entram no total do empréstimo. Usar só esta formulação | confirmado 12/11/2026 |
 | Prazo | Liberação estimada em 15 a 20 dias, contados a partir do envio de toda a documentação; varia conforme perfil e análise | confirmado 12/11/2026 |

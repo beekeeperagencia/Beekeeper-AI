@@ -3,6 +3,12 @@
 > Formato: `templates/decisao.md`. Mais recente no topo.
 > Origem: CLAUDE.md da LP e plano de Meta Ads v4/v5 (F-003, F-006). Registradas em 12/11/2026 a partir dos arquivos de trabalho; status histórico até o Jonas confirmar.
 
+### AC-010 · 12/11/2026 · Material no ar mantido com "saldo sujeito à análise"
+- **Contexto:** a regra é saldo devedor de até R$ 100 mil (AC-009), mas desde 11/11 os vídeos, as artes, os textos dos anúncios, a mensagem pronta e o quiz da LP dizem "quitado ou com saldo devedor sujeito à análise" (OQ-47).
+- **Decisão:** não corrigir; manter o material como está. O limite de R$ 100 mil é aplicado no atendimento, não na comunicação.
+- **Consequência:** o quiz não barra saldo alto; o atendente confere o saldo na conversa. Peças novas podem seguir a mesma formulação ("sujeito à análise").
+- **Quem decidiu:** Jonas [confirmado 12/11/2026]. Não propor de novo a correção.
+
 ### AC-009 · 12/11/2026 · Saldo devedor continua até R$ 100 mil e fatos da oferta confirmados
 - **Decisão:** o saldo devedor continua limitado a R$ 100 mil ("continua sendo até 100 mil"). Substitui a parte do saldo da AC-008. Confirmados também: crédito a partir de R$ 100 mil líquidos com LTV 60%; só cidades com 50 mil habitantes ou mais; mais de 25 instituições; taxa "a partir de 1% a.m." só na conta dos juros; liberação estimada em 15 a 20 dias após a documentação; cartório e avaliação não pagos adiantado; anúncios só para homens de 30 a 64 anos. Horários do site e do Google mantidos como estão.
 - **Consequência:** a LP, o quiz, a faixa dos vídeos e os textos dos anúncios de WhatsApp, alterados em 11/11 para "saldo sujeito à análise", estão diferentes da regra (OQ-47).
