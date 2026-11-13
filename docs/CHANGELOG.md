@@ -8,7 +8,7 @@
 - Plugin Marketing: ainda não adicionado.
 - **Trava de escrita no app desktop (OQ-48, aprovada pelo Jonas):** deny e ask do Abency, CarrosseiA e Claude Docs repetidos com os nomes que esses conectores têm no app. Teste: `delete_post` com id falso foi negado. Nova pendência: regras para o Meta Ads oficial e a ElevenLabs (OQ-49).
 - **Meta Ads oficial e ElevenLabs travados (OQ-49):** escrita do Meta em "ask" e apagar em "deny"; ligações em lote, telefone, WhatsApp, implantar agente e apagar da ElevenLabs em "deny", geração com crédito em "ask". Testado.
-- **Achado:** as travas só valem no Beekeeper-AI; as pastas de cliente não têm nenhuma. Proposta pronta em `docs/permissoes/travas-conectores.json` para a configuração de usuário. Aplicar foi barrado pela proteção do Claude Code e fica com o Jonas (OQ-50).
+- **Achado:** as travas só valem no Beekeeper-AI; as pastas de cliente não têm nenhuma. Proposta pronta em `docs/permissoes/travas-conectores.json` para a configuração de usuário. A primeira tentativa foi barrada pela proteção do Claude Code; com o ok do Jonas, aplicado na configuração de usuário (OQ-50 resolvida). As travas valem agora em todas as pastas.
 
 ## 12/11/2026 · ffmpeg instalado e Editor de Vídeo testado de verdade
 - **Instalação:** ffmpeg 9.0.2 full build (Gyan) via winget, com aprovação do Jonas ("Sim, item 2"). Hash verificado pelo winget; no PATH do usuário.
