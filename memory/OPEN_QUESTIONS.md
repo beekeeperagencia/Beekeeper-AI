@@ -28,7 +28,8 @@
   - `revisao.json`: frases com "cara de IA" e palavras de promessa que geram alerta.
   - `google_ads.json`: termos de intenção errada (curso, emprego, grátis...).
   - `motivos_perda.json`: palavras que classificam perda em mídia, oferta, atendimento, lead que sumiu e CRM.
-- **OQ-20 · instalar ffmpeg (e transcrição, ex.: Whisper)?** Sem isso, o Editor de Vídeo só gera os comandos e a legenda fica com tempo estimado. Instalar exige aprovação (CLAUDE.md).
+- **OQ-20 · transcrição local (ex.: Whisper)?** O ffmpeg foi instalado em 12/11/2026 (ver Resolvidas). Falta a transcrição: sem ela, a legenda fica com tempo estimado pelo roteiro. Alternativa sem instalar nada: transcrição pelo conector da ElevenLabs. Instalar exige aprovação (CLAUDE.md).
+  - 12/11/2026: o aviso "ffmpeg não instalado" que o `bk.py ffmpeg-plano` imprime ficou desatualizado. Não foi corrigido porque o `scripts/bk.py` tem mudanças de outra sessão ainda sem commit.
 - **OQ-21 · limites de plataforma marcados "a validar":** post de GMN 1.500 caracteres, descrição de produto 1.000, resposta a avaliação 4.096, imagem no Meta até 30 MB, legenda de vídeo com 2 linhas de 42 caracteres e até 17 caracteres/s, áudio em -14 LUFS. Conferir na interface vigente e com o Breno (padrão de legenda e áudio).
 - **OQ-22 · exports reais:** um CSV real do Meta e um do Google Ads (qualquer cliente, só para conferir os cabeçalhos) validam os mapeamentos. Hoje os parsers só foram testados com dados sintéticos.
   - 31/10/2026: **Meta validado** com o export da AGSMB (gasto, data final, veiculação e detalhamento por idade ajustados, ver CHANGELOG). **Google pendente:** fica para a sessão da Marrom Motors (isolamento, decisão do Jonas em 31/10/2026).
@@ -69,6 +70,7 @@
 - **OQ-46 · alma-clinic, pasta de trabalho:** nenhuma pasta da Alma foi encontrada no Desktop em 12/11/2026 (sessões antigas citavam "Alma Clinic", "botox" e "despigmentação"). Onde estão os arquivos? A Alma continua ativa?
 
 ## Resolvidas
+- **12/11/2026 · OQ-20 (parte do ffmpeg):** ffmpeg 9.0.2 instalado via winget com aprovação do Jonas ("Sim, item 2"). Teste real com vídeo sintético: os comandos do `bk.py ffmpeg-plano` geraram 9:16 (1080×1920) e 4:5 (1080×1350) com legenda e loudnorm. Achado: a legenda saía em fonte padrão porque o ffmpeg não enxerga fontes instaladas por usuário; o gerador passou a incluir `fontsdir` automático (teste novo em `tests/test_video.py`). Transcrição local continua aberta.
 - **12/11/2026 · OQ-47:** o material da Altiv no ar ("quitado ou com saldo devedor sujeito à análise" nos vídeos, artes, anúncios, mensagem pronta e quiz) fica como está (Jonas: "não corrija, mantém"). O limite de R$ 100 mil é aplicado no atendimento. AC-010.
 - **12/11/2026 · OQ-01:** o limite de saldo devedor da Altiv é R$ 100 mil (Jonas: "continua sendo até 100 mil"). O material no ar está diferente: OQ-47.
 - **12/11/2026 · OQ-41 (fatos da oferta e horários):** Jonas confirmou crédito a partir de R$ 100 mil líquidos com LTV 60%, só cidades com 50 mil habitantes ou mais, mais de 25 instituições, taxa "a partir de 1% a.m." só na conta dos juros, 15 a 20 dias após a documentação, cartório e avaliação não pagos adiantado e anúncios só para homens de 30 a 64 anos. Horários do site e do Google mantidos como estão. AC-009 em `knowledge/clients/altiv-capital/decisoes.md`. Fica aberto só o tema "outros serviços".

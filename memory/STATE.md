@@ -31,7 +31,7 @@
 - Skills com dado real: `triagem-inbox` (2 casos), `revisao-entrega` (2), `auditoria-meta-ads` (1) e `auditoria-google-ads` (1). Critério de produção: 3 casos reais por Skill.
 - Parser do Google: termos, campanha e grupo validados com export real em 02/11/2026. Relatório de anúncios e cartões da Visão geral fora do parser (OQ-35).
 - Leituras do Abency (Meta, Google, GSC, GBP, GTM): o formato de retorno não foi testado. Em 01/11/2026 a conta estava bloqueada (`trial_expired`, ver INTEGRATIONS). A D-022 prefere o Abency ao CSV, mas isso só vale depois que o plano for reativado.
-- ffmpeg não instalado: comandos de vídeo gerados, não executados (OQ-20).
+- ffmpeg 9.0.2 instalado em 12/11/2026 e testado com vídeo sintético; falta caso real e transcrição local (OQ-20).
 
 ## Sessão 3 encerrada
 Documentação de fechamento concluída: ARCHITECTURE, ROADMAP, INDEX, README (roteiro mínimo de uso), ENVIRONMENT e ponteiro no CLAUDE.md. Nada pendente do lado do Claude antes do piloto.

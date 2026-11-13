@@ -1,6 +1,7 @@
 """Testes do Editor de Vídeo: SRT a partir de roteiro, validação de SRT e plano ffmpeg (dados SINTÉTICOS).
 
-O ffmpeg não está instalado: os comandos são testados como texto, não executados.
+Os comandos são testados como texto. Execução real conferida à mão em 12/11/2026 (ffmpeg 9.0.2): 9:16 e 4:5
+com legenda e loudnorm.
 """
 
 import sys
@@ -78,6 +79,12 @@ class PlanoFfmpeg(unittest.TestCase):
         self.assertIn("scale=1080:1350", cmd)
         self.assertIn("overlay=W-w-48:48", cmd)
         self.assertIn('-map "[v]" -map 0:a?', cmd)
+
+    def test_pasta_de_fontes(self):
+        cmd = video.plano_ffmpeg("a.mp4", "b", "9:16", legenda=r"C:\v\leg.srt", pasta_fontes=r"C:\Fontes")
+        self.assertIn(r"subtitles='C\:/v/leg.srt':fontsdir='C\:/Fontes':force_style=", cmd)
+        sem = video.plano_ffmpeg("a.mp4", "b", "9:16", legenda=r"C:\v\leg.srt", pasta_fontes=None)
+        self.assertNotIn("fontsdir", sem)
 
     def test_formato_invalido(self):
         with self.assertRaises(ValueError):

@@ -17,7 +17,7 @@ Os itens 2 a 5 já existem em beta (D-021). O que falta para cada um é validaç
 2. Relatório semanal (`analista`) para AGSMB, 9Eixos e Alma, com casos reais. Agendamento no Windows só com aprovação.
 3. Rastreamento (`gestor-trafego`, skill `auditoria-rastreamento`): validar em leitura no Abency (GTM) e num site real. Implementação só com aprovação.
 4. Criação (`social-media`, `designer`): validar com peças aprovadas por Jonas. Falta um modelo de arte por cliente.
-5. Vídeo (`editor-video`): execução depende de instalar ffmpeg e transcrição (OQ-20).
+5. Vídeo (`editor-video`): ffmpeg instalado em 12/11/2026; falta a transcrição local (OQ-20).
 6. Planejamento de campanhas por arquivo de importação (Estrategista de Tráfego): não construído (OQ-23).
 7. CRM e Kommo (Analista de CRM): não construído (OQ-23).
 8. Publicação e escrita via API, sempre com aprovação por ação.

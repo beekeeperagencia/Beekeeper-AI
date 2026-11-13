@@ -15,7 +15,7 @@ description: Plano de edição técnica de vídeo de cliente da Beekeeper - decu
 3. **Legenda:** `py -3 scripts/bk.py srt <roteiro.md> --saida <pasta>/<nome>.srt`. Os tempos são estimados (2,5 palavras/s). Depois de ajustar no editor com o vídeo, conferir: `py -3 scripts/bk.py srt-verificar <arquivo.srt>`.
 4. **Revisão do texto:** a legenda é o roteiro; o roteiro já passou no `revisor`. Texto de tela novo passa em `bk.py revisar`.
 5. **Comandos:** `py -3 scripts/bk.py ffmpeg-plano <bruto> --saida-base <pasta>/<nome-seo-cidade> --formatos 9:16 4:5 --legenda <srt> --logo <logo.png>`.
-   - Enquanto o ffmpeg não estiver instalado (OQ-20): entregar os comandos e o SRT ao Breno, ou Jonas executa em outra máquina.
+   - ffmpeg 9.0.2 instalado (12/11/2026). Mostrar os comandos ao Jonas e executar só com o ok dele; saída fora do Git. A legenda usa a fonte do usuário via `fontsdir` automático.
 6. **Checklist de entrega:**
    - [ ] 1080×1920 (9:16) e 1080×1350 (4:5), rosto dentro do quadro
    - [ ] legenda sem erro, sincronizada, sem travessão

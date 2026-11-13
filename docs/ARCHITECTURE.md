@@ -64,7 +64,7 @@ Fora do workspace: `C:\Users\Jonas\Documents\Beekeeper-Privado` (contratos e fin
 | `revisor` | compliance, estilo, isolamento, LGPD, formato antes da entrega | revisao-entrega | não |
 | `social-media` | roteiro de vídeo, carrossel (roteiro), legenda, YouTube, pauta | roteiro-video, carrossel, legenda-post | não (CarrosseiA só leitura) |
 | `designer` | arte HTML → PNG nos formatos Meta, briefing criativo | arte-estatica, briefing-criativo | não |
-| `editor-video` | plano de edição, SRT, comandos ffmpeg (não executa: OQ-20) | edicao-video | não |
+| `editor-video` | plano de edição, SRT, comandos ffmpeg (ffmpeg instalado em 12/11/2026; executa com ok do Jonas) | edicao-video | não |
 | `seo-site` | auditoria factual de página, Search Console, artigo, schema | auditoria-seo-site, artigo-blog | não (WordPress bloqueado) |
 | `gmn` | posts AEO, produtos, avaliações, auditoria do perfil | post-gmn, auditoria-gmn | não (publicação bloqueada) |
 
@@ -75,7 +75,7 @@ Fora do workspace: `C:\Users\Jonas\Documents\Beekeeper-Privado` (contratos e fin
 
 ## Ferramentas reais dos agentes
 - `scripts/bk.py`: 24 comandos locais, sem rede. Leitura de export, heurísticas, rascunho de relatório, revisão, arte, vídeo, SEO, GMN, triagem, cadastro, isolamento.
-- Microsoft Edge headless (já instalado) para HTML → PNG. ffmpeg e transcrição: não instalados.
+- Microsoft Edge headless (já instalado) para HTML → PNG. ffmpeg 9.0.2 instalado em 12/11/2026; transcrição local: não instalada.
 - Pontos de corte e listas que o Claude propôs ficam em `scripts/mapeamentos/` (a validar, OQ-19). Regras de compliance **não** são copiadas: o revisor lê a `compliance-matrix.md`.
 
 ## Permissões (resumo)

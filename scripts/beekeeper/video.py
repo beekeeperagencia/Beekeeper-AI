@@ -1,7 +1,7 @@
 """Editor de Vídeo: legenda SRT, validação de SRT e plano de comandos ffmpeg.
 
-ffmpeg NÃO está instalado (docs/ENVIRONMENT.md); instalar exige aprovação do Jonas. Os comandos são gerados
-como texto para revisão e execução manual; nada aqui executa ffmpeg.
+ffmpeg 9.0.2 instalado em 12/11/2026 (winget, aprovado pelo Jonas; docs/ENVIRONMENT.md). Os comandos são gerados
+como texto para revisão; nada aqui executa ffmpeg. Executar só depois de conferir o plano.
 Tempos de legenda gerados a partir do roteiro são ESTIMADOS (palavras por segundo); o ajuste fino vem da
 transcrição do vídeo real.
 """
@@ -135,9 +135,29 @@ def caminho_filtro(caminho):
     return str(caminho).replace("\\", "/").replace(":", r"\:").replace("'", r"\'")
 
 
+def pasta_fontes_usuario(fonte="Montserrat"):
+    """Pasta de fontes instaladas só para o usuário no Windows, se tiver a fonte pedida.
+
+    O ffmpeg (libass) não enxerga fontes instaladas por usuário: sem `fontsdir`, a legenda sai em fonte
+    padrão (conferido em 12/11/2026 com a Montserrat).
+    """
+    import os
+    from pathlib import Path
+    base = os.environ.get("LOCALAPPDATA")
+    if not base:
+        return None
+    pasta = Path(base) / "Microsoft" / "Windows" / "Fonts"
+    if pasta.is_dir() and any(pasta.glob(f"{fonte.replace(' ', '')}*")):
+        return pasta
+    return None
+
+
 def plano_ffmpeg(entrada, saida_base, formato="9:16", legenda=None, logo=None, loudnorm=True,
-                 fonte="Montserrat", lufs=-14):
-    """Comando ffmpeg (texto) para reenquadrar ao centro, legendar, aplicar logo e normalizar áudio."""
+                 fonte="Montserrat", lufs=-14, pasta_fontes="auto"):
+    """Comando ffmpeg (texto) para reenquadrar ao centro, legendar, aplicar logo e normalizar áudio.
+
+    `pasta_fontes`: "auto" procura a fonte nas fontes do usuário; None não indica pasta; ou um caminho.
+    """
     if formato not in FORMATOS_VIDEO:
         raise ValueError(f"formato '{formato}' desconhecido ({', '.join(FORMATOS_VIDEO)})")
     largura, altura = FORMATOS_VIDEO[formato]
@@ -146,7 +166,10 @@ def plano_ffmpeg(entrada, saida_base, formato="9:16", legenda=None, logo=None, l
     cadeia = [crop, f"scale={largura}:{altura}", "setsar=1"]
     if legenda:
         estilo = f"FontName={fonte},FontSize=14,Outline=2,MarginV=60"
-        cadeia.append(f"subtitles='{caminho_filtro(legenda)}':force_style='{estilo}'")
+        if pasta_fontes == "auto":
+            pasta_fontes = pasta_fontes_usuario(fonte)
+        fontsdir = f":fontsdir='{caminho_filtro(pasta_fontes)}'" if pasta_fontes else ""
+        cadeia.append(f"subtitles='{caminho_filtro(legenda)}'{fontsdir}:force_style='{estilo}'")
     entradas = [f'-i "{entrada}"']
     if logo:
         entradas.append(f'-i "{logo}"')

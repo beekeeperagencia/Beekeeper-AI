@@ -20,8 +20,10 @@
 | Python | 3.14.7 via `py -3` | `python` e `python3` são atalhos quebrados da Microsoft Store |
 | Git | 2.56.0.windows.3 | instalado na Sessão 2 (winget); `core.autocrlf=true` no sistema, neutralizado por `.gitattributes` |
 | VS Code | 1.143.1, `code` no PATH | instalado na Sessão 2 (winget) |
-| Node, npm, gh | não instalados | desnecessários até agora |
-| ffmpeg | não instalado | Editor de Vídeo só gera os comandos; instalar exige aprovação (OQ-20) |
+| Node, npm | Node 26.13.0 (conferido em 12/11/2026) | usado pelos projetos de LP fora do workspace |
+| gh | não instalado | desnecessário até agora |
+| ffmpeg / ffprobe | 9.0.2 full build (Gyan), instalado em 12/11/2026 via winget com aprovação do Jonas | no PATH do usuário (`%LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg_...\bin`); sessões abertas antes precisam do caminho completo. Teste: 9:16 e 4:5 com legenda e loudnorm OK. Fontes do usuário (ex.: Montserrat) só com `fontsdir` |
+| Transcrição local (Whisper) | não instalada | OQ-20 |
 | Microsoft Edge | `C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe` | usado em modo headless pelo designer para HTML → PNG; tamanho exato confirmado nos 3 formatos Meta (30/10/2026) |
 | Pillow | não instalado | desnecessário: arte é renderizada pelo Edge |
 | winget | disponível | |

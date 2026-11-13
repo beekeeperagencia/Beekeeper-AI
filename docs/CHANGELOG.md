@@ -1,5 +1,12 @@
 # Changelog
 
+## 12/11/2026 · ffmpeg instalado e Editor de Vídeo testado de verdade
+- **Instalação:** ffmpeg 9.0.2 full build (Gyan) via winget, com aprovação do Jonas ("Sim, item 2"). Hash verificado pelo winget; no PATH do usuário.
+- **Teste real (vídeo sintético):** os comandos de `bk.py ffmpeg-plano` rodaram sem erro e geraram 9:16 (1080×1920) e 4:5 (1080×1350), H.264 + AAC, com legenda gravada e loudnorm em -14 LUFS.
+- **Defeito achado e corrigido:** a legenda saía em fonte padrão, porque o ffmpeg (libass) não enxerga fontes instaladas só para o usuário (a Montserrat está assim). `video.plano_ffmpeg` ganhou `pasta_fontes` ("auto" procura a fonte em `%LOCALAPPDATA%\Microsoft\Windows\Fonts` e adiciona `fontsdir`). Conferido num quadro: legenda em Montserrat. Teste novo em `tests/test_video.py`.
+- **Atualizados:** agente `editor-video` (executa só com ok do Jonas), Skill `edicao-video`, ENVIRONMENT (ffmpeg, Node 26), ARCHITECTURE, ROADMAP, STATE, OQ-20 (fica só a transcrição local).
+- **Não alterado:** `scripts/bk.py` ainda imprime "ffmpeg não instalado"; o arquivo tem mudanças de outra sessão sem commit (OQ-20).
+
 ## 12/11/2026 · Cérebro dos clientes: cadastros completados com o trabalho do Desktop
 **Pedido do Jonas:** montar o "cérebro" de cada cliente para que toda sessão nova já comece sabendo. Feito numa sessão só, com autorização explícita para passar por todos os clientes. Cada cadastro foi escrito só com a pasta e as sessões do próprio cliente; nenhum dado de um entrou no de outro (concorrentes de proteção veicular inclusive).
 
