@@ -6,6 +6,7 @@
 - `docs/INTEGRATIONS.md`: seção do Canva e alerta de que, no app desktop, os conectores têm outro nome e o bloqueio de escrita do Abency, CarrosseiA e Claude Docs não vale (OQ-48).
 - `knowledge/agency/ferramentas.md`: Canva, ElevenLabs e Meta Ads oficial na tabela.
 - Plugin Marketing: ainda não adicionado.
+- **Trava de escrita no app desktop (OQ-48, aprovada pelo Jonas):** deny e ask do Abency, CarrosseiA e Claude Docs repetidos com os nomes que esses conectores têm no app. Teste: `delete_post` com id falso foi negado. Nova pendência: regras para o Meta Ads oficial e a ElevenLabs (OQ-49).
 
 ## 12/11/2026 · ffmpeg instalado e Editor de Vídeo testado de verdade
 - **Instalação:** ffmpeg 9.0.2 full build (Gyan) via winget, com aprovação do Jonas ("Sim, item 2"). Hash verificado pelo winget; no PATH do usuário.

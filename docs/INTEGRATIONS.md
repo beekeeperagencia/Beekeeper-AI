@@ -37,7 +37,10 @@ Os conectores do Claude.ai da conta do Jonas aparecem automaticamente no Claude 
 
 ## Atenção: nome dos conectores no app desktop (12/11/2026)
 - No terminal (`claude`), os conectores aparecem como `mcp__claude_ai_<Nome>__<ferramenta>`, e é isso que as regras de deny e ask do `.claude/settings.json` cobrem.
-- **No app desktop (aba Code), os mesmos conectores aparecem com outro nome**, `mcp__<id do servidor>__<ferramenta>` (ex.: Abency como `mcp__197f794d-…__create_post`). As regras do Abency, CarrosseiA e Claude Docs **não valem** nessas sessões. Visto na sessão de 12/11/2026, em que as ferramentas de escrita do Abency apareceram disponíveis. Ver OQ-48.
+- **No app desktop (aba Code), os mesmos conectores aparecem com outro nome**, `mcp__<id do servidor>__<ferramenta>` (ex.: Abency como `mcp__197f794d-…__create_post`). As regras do Abency, CarrosseiA e Claude Docs **não valiam** nessas sessões (visto em 12/11/2026).
+- **Corrigido em 12/11/2026** (aprovação do Jonas, OQ-48): deny e ask repetidos com os nomes do app (Abency `mcp__197f794d-3ae9-46ea-b5f8-3ba013bf894d__`, CarrosseiA `mcp__ffb761a1-bfd7-4d7f-992c-029208d853aa__`, Claude Docs `mcp__1a59c906-04da-521d-bda7-7f71b9f9e01c__`, Canva `mcp__a77c1717-67d8-4996-a8e6-1db76b7309ec__`). **Teste:** `delete_post` do Abency com id falso foi negado pela permissão no app desktop, sem chegar ao servidor. **confirmado**
+- **Risco que fica:** o id do servidor pode mudar se o conector for desconectado e conectado de novo. Depois de reconectar qualquer conector, conferir o nome das ferramentas e atualizar o settings.
+- **Fora da trava (sem regra ainda):** conector oficial do Meta Ads (cria e altera campanhas, orçamento e públicos) e ElevenLabs (inclui chamadas em lote e agentes de WhatsApp). Ver OQ-49.
 
 ## Não disponíveis no Claude Code
 | Sistema | Uso | Caminho futuro | Condição |
