@@ -1,6 +1,6 @@
 # Estado da implantação
 
-> Última atualização: 31/10/2026, Sessão 4 (piloto AGSMB, outubro).
+> Última atualização: 02/11/2026, Sessão 5 (Marrom Motors, Google Ads de outubro).
 
 ## Onde estamos
 - **Fase 0 (diagnóstico):** concluída 29/10/2026.
@@ -12,7 +12,7 @@
 - **9 agentes** em `.claude/agents/`: gestor-conhecimento, gestor-trafego, analista, revisor, social-media, designer, editor-video, seo-site, gmn.
 - **19 Skills** em `.claude/skills/`: triagem-inbox, cadastro-cliente, checagem-isolamento, auditoria-meta-ads, auditoria-google-ads, auditoria-rastreamento, relatorio-performance, qualidade-de-leads, revisao-entrega, roteiro-video, carrossel, legenda-post, arte-estatica, briefing-criativo, edicao-video, auditoria-seo-site, artigo-blog, post-gmn, auditoria-gmn.
 - **Ferramenta local:** `py -3 scripts/bk.py <comando>` (biblioteca em `scripts/beekeeper/`, mapeamentos editáveis em `scripts/mapeamentos/`). Lista: `py -3 scripts/bk.py -h`.
-- **Testes:** 174 `unittest` passando (conferido em 01/11/2026), com dados sintéticos em `tests/dados/`.
+- **Testes:** 177 `unittest` passando (conferido em 02/11/2026), com dados sintéticos em `tests/dados/`.
 - **Relatório DEMONSTRAÇÃO:** `reports/demo/2026-10-30_auditoria-meta-DEMONSTRACAO.md` (cliente fictício).
 
 ## Verificado nesta sessão
@@ -28,13 +28,19 @@
 - Comparar o relatório com a decisão que o Jonas já tomou sobre outubro: pendente (passo 2 do piloto).
 
 ## Não verificado
-- Skills com dado real: só `triagem-inbox`, `auditoria-meta-ads` e `revisao-entrega`, 1 caso cada (critério de produção: 3 casos reais por Skill).
-- Mapeamento do Google sem export real (OQ-22, parte Google: sessão da Marrom Motors).
+- Skills com dado real: `triagem-inbox` (2 casos), `revisao-entrega` (2), `auditoria-meta-ads` (1) e `auditoria-google-ads` (1). Critério de produção: 3 casos reais por Skill.
+- Parser do Google: termos, campanha e grupo validados com export real em 02/11/2026. Relatório de anúncios e cartões da Visão geral fora do parser (OQ-35).
 - Leituras do Abency (Meta, Google, GSC, GBP, GTM): o formato de retorno não foi testado. Em 01/11/2026 a conta estava bloqueada (`trial_expired`, ver INTEGRATIONS). A D-022 prefere o Abency ao CSV, mas isso só vale depois que o plano for reativado.
 - ffmpeg não instalado: comandos de vídeo gerados, não executados (OQ-20).
 
 ## Sessão 3 encerrada
 Documentação de fechamento concluída: ARCHITECTURE, ROADMAP, INDEX, README (roteiro mínimo de uso), ENVIRONMENT e ponteiro no CLAUDE.md. Nada pendente do lado do Claude antes do piloto.
+
+## 12/11/2026: cérebro dos clientes
+- Todos os cadastros ativos foram completados com o trabalho que estava no Desktop e nas sessões de cada cliente (ver CHANGELOG). Cliente novo `confidence-imports` (a validar).
+- Cada pasta de trabalho do Desktop tem agora um `CLAUDE.md` que aponta para o cadastro aqui. Sessões abertas nessas pastas leem o cliente sem precisar explicar de novo.
+- Fatos novos entraram como "histórico" ou "a validar". Para virarem `confirmado`, o Jonas responde OQ-37 a OQ-46.
+- Antes do próximo commit: rodar `py -3 scripts/verificar_higiene.py`. Os arquivos da Marrom de 02/11 e os de 12/11 estão sem commit.
 
 ## Próximo passo
 0. **(01/11/2026)** AGSMB: relatório revisto com cerca de 11 dias de veiculação e diagnóstico de estrutura. Aguarda Jonas:
@@ -46,7 +52,7 @@ Documentação de fechamento concluída: ARCHITECTURE, ROADMAP, INDEX, README (r
 1. Jonas revisa `reports/agsmb/2026-10-31_auditoria-meta.md`, confere OQ-25 no Gerenciador e compara com a própria leitura de outubro. As divergências entram em OQ-29 ou nos mapeamentos. Caso aprovado vira `tests/evals/auditoria-meta-ads/`.
 2. Totais do consultor → `reports/agsmb/2026-10-31_funil-outubro_PREENCHER.json` → `bk.py funil`.
 3. Export de setembro (mesmo formato) → auditoria comparativa set x out. Recolocar junto o export de outubro (`agsmb_export-meta_2026-10-31.csv`), retirado do inbox em 31/10/2026.
-4. **Sessão separada da Marrom Motors:** os 14 CSVs do Google no inbox são dela (OQ-27 resolvida). Renomear ou aprovar o padrão com sufixo (OQ-28), depois triagem e validação do parser do Google.
+4. **Marrom Motors (02/11/2026):** triagem, parser e auditoria feitos (`reports/marrom-motors/2026-11-02_auditoria-google.md`). Aguarda Jonas: texto dos anúncios (compliance), OQ-32 (conversão), OQ-33 (programação), OQ-34 (avaliações), OQ-36 (nome de outra empresa), OQ-05 (terceirizados, diesel, domicílio) e as negativas do grupo 1. Próximo: `auditoria-rastreamento` das conversões quando houver print ou acesso.
 
 ## Pendências com Jonas (prioridade)
 1. **Export Meta Ads de setembro da AGSMB até 15/11/2026** (D-008, OQ-08) e totais de outubro do consultor.

@@ -30,7 +30,12 @@
 ## Estrutura de contas
 - Portfólio Meta do próprio consultor, Beekeeper como parceira.
 - Out/2026: novo consultor vai rodar no BM próprio da AGSMB, com chip ligado ao ExeChat [a validar status].
+- Nov/2026 (F-007, F-008): conta de anúncios "CONTA AGSMB 01". Atendimento pelo **EzChat** (etiquetas de origem por anúncio: V1 a V10 para vídeos, I1 a I4 para imagens). LP de contato em contato.agsmb.org.br com Pixel próprio ("Pixel LP contato AGSMB") e Clarity ("AGSMB - LP Colisão"). Relatório diário automático às 8h pelo Chrome, com leitura de reserva pelo conector da Meta.
+- **Teto da conta: R$ 70/dia**, autorizado pelo Jonas em 09/11/2026.
 
 ## Contatos
 - Consultor de proteção veicular (ciclo de agosto): Benjamim Neto.
-- Novo consultor (out/2026): [não disponível].
+- Novo consultor (out/2026): **Paulo** [histórico, 12/11/2026: aparece nos roteiros de vídeo de nov/2026 como rosto dos anúncios; a validar se é o consultor que recebe os leads].
+
+## Pasta de trabalho
+- `Desktop/AGSMB` (fora deste workspace): Criativos (roteiros do Paulo, 56 artes "Colisão", brutos e editados), LP, Relatorios (diários e análise profunda), ORÇAMENTOS, Persona dados.

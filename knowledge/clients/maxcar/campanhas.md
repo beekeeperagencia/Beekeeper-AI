@@ -1,0 +1,48 @@
+# Maxcar: campanhas
+
+> Origem: `reports/maxcar/2026-11-09_estrutura-50-dia-roteiros-artes.md` (leitura do Gerenciador em 09/11/2026, F-006) · Status padrão: histórico · Última revisão: 12/11/2026
+
+## Estrutura nova (montada em 09/11/2026 como rascunho; publicação a validar)
+| Campanha | Conjunto | Anúncios |
+|---|---|---|
+| MAXCAR - CTWA - VIDEOS - R$25 - nov26 | MAXCAR - GO - 25-64 - VIDEOS - nov26 | V1 Prejuízo 20-40 mil · V2 Sem SPC · V3 Burocracia |
+| MAXCAR - CTWA - IMAGENS - R$25 - nov26 | MAXCAR - GO - 25-64 - IMAGENS - nov26 | A1 Perda total · A2 Terceiros · A3 Quanto custa |
+
+- Duplicadas da campanha antiga: mesma página, Instagram e WhatsApp do Wellington; Vendas Advantage+ com destino mensagens; só Goiás; 23 a 64 anos; das 8h às 21h.
+- Cada anúncio com mensagem pré-preenchida própria e etiqueta de origem.
+- Risco aceito pelo Jonas: R$ 25 por campanha dá cerca de 1 conversa por dia em cada (no custo histórico); aprendizado mais lento que um conjunto único.
+- Antes de subir: conferir no celular que cada anúncio abre o WhatsApp do Wellington com a mensagem pronta.
+- Metas: custo por conversa até R$ 21,71 e taxa clique → conversa acima de 14%. Parar e rediscutir com custo acima de R$ 32 por 7 dias depois do aprendizado.
+
+## Histórico consolidado
+| Período | Canal | Investimento | Conversas | Orçamentos | Vendas | Fonte |
+|---|---|---|---|---|---|---|
+| 06/10 a 02/11/2026 | Meta, campanha "MAXCAR - CTWA - Teste Criativos Imagens", R$ 20/dia | R$ 520,98 | 24 (R$ 21,71 cada) | não disponível | não disponível | F-006 |
+| 06 a 22/10/2026 (artes) | idem | R$ 347,53 | 15 (R$ 23,17) | | | F-006 |
+| 23/10 a 02/11/2026 (vídeos) | idem | R$ 173,45 | 9 (R$ 19,27) | | | F-006 |
+
+- Alcance 16.088, frequência 1,46, CPM R$ 22,18, CTR de link 0,72%, CPC R$ 3,10.
+- A campanha antiga está desativada desde 02/11/2026 (motivo não registrado).
+
+## Por anúncio (06/10 a 02/11/2026; amostra pequena, confiança baixa)
+| Anúncio | Investimento | Conversas | Custo por conversa | CTR de link |
+|---|---|---|---|---|
+| Arte 1 "20 mil sobrando hoje" | R$ 260,44 | 10 | R$ 26,04 | 0,66% |
+| Vídeo 1 "Prejuízo de 20 40 mil" | R$ 177,18 | 9 | R$ 19,69 | 0,87% |
+| Vídeo 3 "Sinistro e burocracia" | R$ 27,13 | 2 | R$ 13,57 | 0,36% |
+| Vídeo 2 "Cotação negada" | R$ 22,91 | 0 | não calculável | 0,33% |
+| Arte 3 "Proteção 24h" (R$ 79,90) | R$ 18,25 | 1 | R$ 18,25 | 0,81% |
+| Arte 2 "E se o prejuízo fosse seu?" | R$ 15,07 | 2 | R$ 7,54 | 0,85% |
+
+## Aprendizados do cliente
+- **Volume baixo por verba, não por falha de entrega:** 6 conversas por semana não dão sinal para o algoritmo.
+- **Só 14% de quem clica inicia conversa** (24 de 168). É o maior vazamento visível.
+- A Arte 1 levou metade da verba com o custo mais alto: o algoritmo entregou por alcance barato, não por conversa.
+- O Vídeo 1 é o melhor vídeo; a Meta aponta qualidade e conversão abaixo da média (o gancho prende, mas não leva à conversa).
+- **O preço anunciado não bate com o cotado:** artes antigas com R$ 79,90, R$ 49,90 e "a partir de R$ 2,66 por dia" contra cotações reais de R$ 106 a R$ 209 por mês (ver `oferta.md`). Não voltar com essas artes.
+- Padrões do segmento aplicados (só padrões, autorizados pelo Jonas em 09/11/2026): prova visual de prejuízo vende mais que preço baixo; mensagem pré-preenchida por anúncio; resposta rápida no WhatsApp; funil semanal do consultor.
+
+## Criativos novos (09 e 10/11/2026)
+- 6 artes em feed e stories: perda total, quanto custa, proteção da moto, danos a terceiros (subir primeiro); 13 anos e o que ampara (reposição). Editáveis em HTML em `Desktop/MAXCAR/Artes Meta Ads - nov 2026/_editaveis/`.
+- Roteiros de vídeo: orçamento da funilaria, terceiros, quanto custa de verdade, moto (`reports/maxcar/2026-11-10_roteiros-video.md` e `reports/maxcar/roteiros/`).
+- Textos dos anúncios: `reports/maxcar/2026-11-09_textos-anuncios.md`.

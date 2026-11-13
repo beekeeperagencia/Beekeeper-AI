@@ -1,5 +1,49 @@
 # Changelog
 
+## 12/11/2026 · Cérebro dos clientes: cadastros completados com o trabalho do Desktop
+**Pedido do Jonas:** montar o "cérebro" de cada cliente para que toda sessão nova já comece sabendo. Feito numa sessão só, com autorização explícita para passar por todos os clientes. Cada cadastro foi escrito só com a pasta e as sessões do próprio cliente; nenhum dado de um entrou no de outro (concorrentes de proteção veicular inclusive).
+
+**Fontes lidas:** CLAUDE.md, PENDENCIAS e docs das LPs (Altiv, Dr. Sérgio), planos e relatórios de campanha (Altiv, AGSMB, Maxcar, 9Eixos, Marrom), análises do Perfil do Google e do Google Ads (Marrom, Dr. Sérgio), estudos e artes, pauta de reunião (Center Pet), llms.txt das LPs (Dr. Sérgio, Faktor) e as últimas mensagens das sessões de cada cliente. Tudo registrado em `fontes.md` como "histórico".
+
+**Cadastros:**
+- Novos arquivos `marca`, `oferta`, `campanhas`, `kpis` e `decisoes` onde havia conteúdo real: Altiv (todos), Dr. Sérgio, Marrom, AGSMB, Maxcar, 9Eixos (oferta e decisão), Center Pet, Faktor.
+- `perfil.md` atualizado em Altiv, Dr. Sérgio, Marrom, Center Pet (reescritos, fatos confirmados mantidos sem alteração) e AGSMB, Maxcar, Faktor, Alpha, Dr. Gabriel (acréscimos).
+- Cliente novo `confidence-imports`, com relacionamento "a validar" (OQ-40).
+- `knowledge/agency/marketing-proprio.md`: campanhas da própria Beekeeper. Linha nova em `servicos.md` (LP R$ 497, a validar).
+- `memory/INDEX.md`: arquivos por cliente e pasta de trabalho de cada um.
+
+**Pastas de trabalho ligadas à base:** `CLAUDE.md` curto criado em Desktop/AGSMB, MAXCAR, 9eixos Brasil, Marrom Motors, Center Pet Feliz, Faktor Contabilidade, ALPHA SOLUÇÕES, Gabriel Advogado, confidence-imports-lp e Beekeeper LP Meta Ads, apontando para o cadastro do cliente, a compliance-matrix e o playbook de estilo. Seção nova no fim dos CLAUDE.md já existentes de altiv-lp e Sérgio Almeida/lp.
+
+**Pendências novas:** OQ-37 a OQ-46. As principais: propostas para a compliance-matrix (OQ-37), conflito de elétrica na Marrom (OQ-38), Faktor com tráfego antes de 2027 (OQ-39) e fatos novos da Altiv para confirmar (OQ-41).
+
+**Respostas do Jonas no mesmo dia:** Marrom faz elétrica (OQ-38 parcial; compliance-matrix da Marrom atualizada com essa resposta); Faktor sem tráfego até 2027 (OQ-39); Confidence Imports é prospect (OQ-40). DECISIONS e demais fatos `confirmado` não foram alterados.
+
+## 02/11/2026 · Marrom Motors: triagem do Google Ads, parser validado e auditoria de outubro
+**Isolamento:** sessão só da Marrom. O `agsmb_export-meta_2026-11-01.csv` continua no inbox e não foi aberto.
+
+**Triagem:** 18 CSVs do Google Ads. São 14 cartões da "Visão geral" (atribuídos pelo Jonas, OQ-27) e 4 relatórios que chegaram às 09h13 de 31/10, atribuídos à Marrom pelo nome da campanha no conteúdo. Nada foi renomeado (OQ-28 pendente). Fontes F-003 a F-007 registradas e `campanhas.md` criado.
+
+**Parser do Google validado com export real (OQ-22).** O 1º export real expôs 4 defeitos, todos corrigidos com teste:
+1. "Tipo de corresp." e "Adicionada/excluída" não eram reconhecidos. Sem a correspondência na chave, o mesmo termo em frase e em exata era tratado como duplicata, e uma linha válida era descartada. Agora a chave de duplicata inclui a correspondência.
+2. O export real tem 3 linhas de total, e a conferência de soma era pulada. Agora a conta usa a 1ª linha de total (a das linhas listadas) e avisa quanto ficou em "Outros termos de pesquisa", que o Google não lista (na Marrom foram 186 de 238 cliques).
+3. Termo já "Excluído" virava candidato a negativa. Agora é ignorado.
+4. A linha de total do rascunho saía "não disponível" em custo, cliques e conversões, porque a soma só conhecia os campos do Meta. `metricas.SOMAVEIS` passou a incluir os campos do Google.
+
+Outras mudanças:
+- Tabela do rascunho ordenada por custo.
+- Mapeamento ganhou "Palavra-chave da rede de pesquisa", "Nome da campanha" e "Nome do grupo de anúncios", que são nomes de coluna dos cartões.
+- Teste: `tests/dados/google_SINTETICO_termos_real.csv` e 3 testes novos. Total: 177 testes passando.
+- Fora do parser (OQ-35): o relatório de anúncios e os cartões.
+
+**Auditoria:** `reports/marrom-motors/2026-11-02_auditoria-google.md`. Achados principais:
+- a definição de conversão é desconhecida (67 conversões, 28%) e não há funil;
+- 3 frases de anúncio com risco de compliance;
+- 42% do gasto visível em termos foi para busca pelo nome de outra empresa;
+- 42,5% das impressões caíram fora da programação do cadastro;
+- a campanha está limitada pelo orçamento.
+
+Novas pendências: OQ-32 a OQ-36. OQ-05 foi ampliada (diesel e atendimento a domicílio).
+
 ## 01/11/2026 · AGSMB: mensagens pré-preenchidas por vídeo
 - `reports/agsmb/2026-11-01_mensagens-whatsapp.md` (Gestor de Tráfego): 3 mensagens com palavra-chave por vídeo (simulação / prejuízo / acidente), etiquetas Origem V1/V3/V4/?, instrução ao consultor e passos de configuração. Revisão automática sem erro; aguarda aprovação do Jonas.
 

@@ -10,6 +10,7 @@
 - **OQ-03 · alma-clinic:** quem atende o WhatsApp; responsáveis técnicos atuais por procedimento; carta de serviços vigente.
 - **OQ-04 · dr-sergio-almeida:** registrar formalmente com o cliente o risco CFM da seção "Áreas de Cuidado" no site.
 - **OQ-05 · marrom-motors:** quais serviços são terceirizados.
+  - 02/11/2026: ficou mais urgente. O anúncio "Serviços" diz "Reparo de Câmbio Automático e Manual... Fale com Especialistas" e "Reparos de Motor", e retífica leva 15% da verba. Perguntar junto: a oficina atende diesel (há palavra-chave ativa "mecânica diesel Goiânia") e a domicílio? Ver `reports/marrom-motors/2026-11-02_auditoria-google.md`, seção 8.
 - **OQ-06 · faktor:** Kaique Silva da Faktor e da Gestplan é a mesma pessoa?
 - **OQ-07 · faktor:** GMN de Brasília publicado?
 - **OQ-08 · agsmb:** resultados de setembro e outubro e status da campanha do novo consultor. **Prazo: 15/11/2026** (D-008).
@@ -31,16 +32,46 @@
 - **OQ-21 · limites de plataforma marcados "a validar":** post de GMN 1.500 caracteres, descrição de produto 1.000, resposta a avaliação 4.096, imagem no Meta até 30 MB, legenda de vídeo com 2 linhas de 42 caracteres e até 17 caracteres/s, áudio em -14 LUFS. Conferir na interface vigente e com o Breno (padrão de legenda e áudio).
 - **OQ-22 · exports reais:** um CSV real do Meta e um do Google Ads (qualquer cliente, só para conferir os cabeçalhos) validam os mapeamentos. Hoje os parsers só foram testados com dados sintéticos.
   - 31/10/2026: **Meta validado** com o export da AGSMB (gasto, data final, veiculação e detalhamento por idade ajustados, ver CHANGELOG). **Google pendente:** fica para a sessão da Marrom Motors (isolamento, decisão do Jonas em 31/10/2026).
+  - 02/11/2026: **Google validado** para os relatórios de termos de pesquisa, campanha e grupo de anúncios (export da Marrom). O que foi corrigido está no CHANGELOG. Continuam fora do parser: o relatório de anúncios (sem identificador de anúncio, gera conflito falso) e os cartões da "Visão geral" (período só no nome do arquivo; o de palavras-chave não tem grupo nem conversões). Ver OQ-35.
 - **OQ-23 · agentes do plano que não foram construídos:** o Estrategista de Tráfego (planejamento de campanha por arquivo de importação) e o Analista de CRM (Kommo) ficaram de fora da lista desta sessão. Rastreamento entrou no Gestor de Tráfego e qualidade de leads no Analista. Construir os dois depois ou manter fora?
 - **OQ-24 · Aprova Brasil no Revisor:** o Revisor acusa menção a outro cliente pelos nomes do `memory/INDEX.md`. A Aprova Brasil não tem cadastro (D-014), então uma menção a ela numa peça da AGSMB, Maxcar ou 9Eixos passa sem alerta. Vale ter uma lista curta de "nomes sensíveis sem cadastro", ou isso contraria a D-014?
 
 ### Novas (Sessão 4, piloto AGSMB, 31/10/2026)
 - **OQ-31 · agsmb, export "com 7 anúncios":** o arquivo `agsmb_export-meta_2026-10-completo.csv` (F-005) chegou com o mesmo conteúdo do F-004: 3 anúncios, só o VENDAS. Os exports conhecidos têm 6 combinações (3 vídeos × 2 conjuntos). Qual é o 7º anúncio? O export completo foi salvo com outro nome?
 - **OQ-28 · padrão de nome do inbox:** `<slug>_<tipo>_<AAAA-MM-DD>` não comporta um export em vários arquivos (14 do mesmo cliente, tipo e data). Proposta: aceitar sufixo opcional `<slug>_<tipo>_<AAAA-MM-DD>_<parte>.<ext>` (ex.: `_campanhas`, `_termos`). Aprovar antes de mudar o `triagem`.
+  - 02/11/2026: agora são 18 arquivos da Marrom (14 cartões + 4 relatórios). Os 4 relatórios chegaram às 09h13 de 31/10, depois da conta dos 14, e foram atribuídos à Marrom pelo nome da campanha no conteúdo. Nada foi renomeado; a triagem foi feita com os nomes originais do Google.
 - **OQ-29 · ferramenta, divergências do piloto:** no rascunho do `auditar-meta`, (a) o total de resultados fica "não disponível" quando algum anúncio não tem resultado, mesmo com soma possível; (b) a CTR de link informada pela plataforma não aparece quando falta "Cliques no link"; (c) a janela de atribuição é fixa como "não disponível" mesmo com a coluna no export. O relatório final foi completado à mão. Corrigir no código?
 - **OQ-30 · agsmb, vigência de preço:** o Vídeo 1 se chama "A partir de 2,00". Se o criativo anuncia valor, confirmar a vigência com o cliente (compliance-matrix). O criativo não foi visto.
 
+### Novas (Sessão 5, Marrom Motors, 02/11/2026)
+- **OQ-32 · marrom-motors, o que é "conversão":** a conta registrou 67 conversões em 238 cliques (28%) em outubro, com valor igual à contagem e conversão fracionada em alguns dias. Quais ações de conversão existem, quais são primárias, qual é a contagem (uma ou todas), a janela e o modelo de atribuição? Quantos contatos do Google a oficina recebeu em outubro?
+- **OQ-33 · marrom-motors, programação:** o cadastro diz 6h–13h de segunda a sexta e 6h–12h no sábado. Em outubro, 42,5% das impressões caíram fora dessa faixa, inclusive aos domingos. A programação foi tirada na migração de conta ou mudou de propósito? Qual faixa a oficina atende no WhatsApp?
+- **OQ-34 · marrom-motors, avaliações:** o anúncio diz "+80 avaliações 5 estrelas no Google" e o cadastro diz 70+ (29/10/2026). Qual é o número atual, e a frase está literalmente correta?
+- **OQ-35 · ferramenta, Google além de termos:** suportar o relatório de anúncios (chave por URL/títulos) e os cartões da "Visão geral" (período tirado do nome do arquivo)? Hoje a auditoria usa esses arquivos à mão.
+- **OQ-36 · marrom-motors, busca pelo nome de outra empresa:** 42% do gasto visível em termos foi para quem buscava outra oficina ou retífica pelo nome. Anunciar para essas buscas (é permitido) ou negativar? A decisão muda o grupo 3 de negativas do relatório.
+
+### Novas (12/11/2026, cérebro dos clientes)
+> Levantadas ao completar os cadastros com os arquivos de trabalho do Desktop e as sessões de cada cliente. Cada uma foi lida só na pasta do próprio cliente.
+
+- **OQ-37 · compliance-matrix, propostas de inclusão (exige aprovação do Jonas):** os projetos já aplicam regras que a matriz não tem. Incluir?
+  - `altiv-capital`: lista completa de pode / não pode / obrigatório (hoje em `knowledge/clients/altiv-capital/oferta.md`), inclusive não se dizer correspondente bancário, sem honorários, sem parcelas, "garantir" proibido nos anúncios, "sujeito à análise de crédito" obrigatório.
+  - `dr-sergio-almeida`: "laudo", "atestado", "perícia", "aposentadoria", "afastamento" proibidos; nenhum nome de condição em URL, evento, UTM ou código de origem; sem remarketing nem lista de clientes; e registrar as exceções que o cliente assumiu (texto "Quem é", "especializado" no Perfil do Google, blog com tema no título).
+  - `marrom-motors`: sem "resolva hoje"; retífica e câmbio automático sempre "com parceiro"; número de avaliações só o atual.
+  - `9eixos-brasil`: rodapé com rastreador obrigatório e assistência de 1 atendimento a cada 45 dias; nunca prometer pagamento de parcelas, quitação de financiamento ou lucro cessante.
+  - `maxcar`: preço só com a data da cotação; nunca "a partir de" abaixo do cotado.
+  - `confidence-imports` (seção nova): nada de nota fiscal, garantia, parcelamento, prazo ou menor preço sem confirmação escrita.
+- **OQ-38 · marrom-motors, ar-condicionado e diesel:** elétrica resolvida em 12/11/2026 (faz). Continua aberto: a oficina faz ar-condicionado (o cadastro de 29/10 diz que não)? Atende diesel (há buscas "mecânica diesel goiânia")?
+- **OQ-41 · altiv-capital, fatos novos do cliente a confirmar:** saldo devedor sem limite fixo (Matheus, 11/11; responderia a OQ-01); só cidades com 50 mil habitantes ou mais; taxa "a partir de 1% a.m." só na conta dos juros; crédito mínimo de R$ 100 mil líquidos com LTV 60%; mais de 25 instituições. Também: a Altiv faz financiamento para compra, Pronampe ou garantia de veículo (aparecem em avaliações)? Qual horário vale (site x Google)?
+- **OQ-42 · alpha-solucoes, parceiro:** as tabelas da pasta são "Investcar" (04/09/2026) e o SEED fala em "Belcar". Mesmo parceiro, produto do parceiro ou troca?
+- **OQ-43 · agsmb, novo consultor e valores dos roteiros:** o Paulo é o consultor que recebe os leads? Confirmar antes de gravar: terceiros de R$ 100 mil a R$ 500 mil, guincho 1.000 km, sem SPC/Serasa, mensalidade "a partir de" (R$ 108? R$ 57,40? R$ 2/dia?) e como funciona a participação. Liga com a OQ-30.
+- **OQ-44 · arquivos em pastas temporárias:** o código da LP da Faktor (reforma tributária) e o trabalho das sessões BEEKEEPER 2 - TRÁFEGO e CONFIDENCE IMPORTS estão em pastas temporárias do app, apagadas junto com a sessão. Mover cada uma para uma pasta própria?
+- **OQ-45 · center-pet-feliz, estado atual:** a única fonte nova é a pauta da reunião de 07/04/2026. O site saiu? WhatsApp Business configurado? Quantas avaliações no Google hoje? Quais 3 rações impulsionar? Qual o papel do Ricardo?
+- **OQ-46 · alma-clinic, pasta de trabalho:** nenhuma pasta da Alma foi encontrada no Desktop em 12/11/2026 (sessões antigas citavam "Alma Clinic", "botox" e "despigmentação"). Onde estão os arquivos? A Alma continua ativa?
+
 ## Resolvidas
+- **12/11/2026 · OQ-38 (parte elétrica):** a Marrom faz elétrica (Jonas: "Marrom olha parte elétrica"). Cadastro, oferta, marca, campanhas e compliance-matrix atualizados; MM-005 em `knowledge/clients/marrom-motors/decisoes.md`. Ar-condicionado e diesel seguem abertos na OQ-38.
+- **12/11/2026 · OQ-39:** Faktor continua sem tráfego pago até 2027 (Jonas). A LP da reforma fica no ar sem campanha. FK-001 em `knowledge/clients/faktor/decisoes.md`.
+- **12/11/2026 · OQ-40:** Confidence Imports é prospect, "quase um cliente" (Jonas). Cadastro mantido como prospect; INDEX atualizado.
 - **01/11/2026 · OQ-26:** o gasto em 35% do teto vem de cerca de 11 dias de veiculação (início por volta de 20/10, Jonas), com orçamento cheio. Não houve subentrega. Falta só conferir a coluna "Início" no Gerenciador. A lição virou a H11 do playbook de heurísticas.
 - **01/11/2026 · OQ-25:** a base de outubro (01 a 31/10) é 41 conversas e R$ 548,65, conferida pelo Jonas no Gerenciador. A contagem de 61 foi um erro (Jonas). A base fecha com F-003 + F-004, considerando que o LEADS fez R$ 15,19 e 0 conversas em 31/10 (derivado). A premissa "vazio = zero" é compatível. A H-f (campanhas fora dos exports) foi descartada.
 - **31/10/2026 · OQ-27:** os 14 CSVs do Google Ads no inbox são todos da Marrom Motors (Jonas). O "arquivo da AGSMB" era o export do Meta, lido pelo Claude como se fosse um dos do Google. A AGSMB não roda Google Ads. Pelos cabeçalhos, os arquivos são downloads dos cartões da "Visão geral", não os relatórios de termos, palavras-chave e campanhas que o parser espera: conferir na sessão da Marrom.

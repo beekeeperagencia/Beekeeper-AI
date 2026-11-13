@@ -1,23 +1,30 @@
 # Mapa do conhecimento
 
-> Última revisão: 30/10/2026 (fim da Sessão 3). Atualizar sempre que criar, mover ou arquivar arquivo de conhecimento.
+> Última revisão: 12/11/2026 (cérebro dos clientes: cadastros completados com os arquivos de trabalho do Desktop). Atualizar sempre que criar, mover ou arquivar arquivo de conhecimento.
 
 ## Clientes ativos (fonte: Kanban, snapshot 29/10/2026)
-| Slug | Cliente | Segmento | Arquivos |
-|---|---|---|---|
-| `agsmb` | AGSMB / IGDM | proteção veicular ⚠ concorrente | perfil, campanhas, fontes |
-| `maxcar` | Maxcar | proteção veicular ⚠ concorrente | perfil, fontes |
-| `9eixos-brasil` | 9Eixos Brasil | proteção veicular (pesados) ⚠ concorrente | perfil, campanhas, decisoes, fontes |
-| `dr-gabriel-borges` | Dr. Gabriel Borges | advocacia para associações do segmento ⚠ | perfil, fontes |
-| `altiv-capital` | Altiv Capital Imobiliário | crédito com garantia de imóvel | perfil, campanhas, fontes |
-| `alpha-solucoes` | Alpha Soluções Ltda | consórcio / planos | perfil, fontes |
-| `alma-clinic` | Alma Clinic Aesthetic | estética facial | perfil, campanhas, fontes |
-| `dr-sergio-almeida` | Dr. Sérgio Almeida | saúde mental (médico, sem RQE) | perfil, fontes |
-| `faktor` | Faktor Contabilidade | contabilidade | perfil, fontes |
-| `marrom-motors` | Marrom Motors | oficina mecânica | perfil, fontes |
-| `center-pet-feliz` | Center Pet Feliz | pet shop / clínica | perfil, fontes |
+| Slug | Cliente | Segmento | Arquivos | Pasta de trabalho (fora do workspace) |
+|---|---|---|---|---|
+| `agsmb` | AGSMB / IGDM | proteção veicular ⚠ concorrente | perfil, marca, oferta, campanhas, decisoes, fontes | `Desktop/AGSMB` |
+| `maxcar` | Maxcar | proteção veicular ⚠ concorrente | perfil, marca, oferta, campanhas, decisoes, fontes | `Desktop/MAXCAR` |
+| `9eixos-brasil` | 9Eixos Brasil | proteção veicular (pesados) ⚠ concorrente | perfil, oferta, campanhas, decisoes, fontes | `Desktop/9eixos Brasil`, `Desktop/9eixos-meta-ads` |
+| `dr-gabriel-borges` | Dr. Gabriel Borges | advocacia para associações do segmento ⚠ | perfil, fontes | `Desktop/Gabriel Advogado` |
+| `altiv-capital` | Altiv Capital Imobiliário | crédito com garantia de imóvel | perfil, marca, oferta, campanhas, kpis, decisoes, fontes | `Desktop/altiv-lp`, `Desktop/ALTIV IMOB` |
+| `alpha-solucoes` | Alpha Soluções Ltda | consórcio / planos | perfil, fontes | `Desktop/ALPHA SOLUÇÕES` |
+| `alma-clinic` | Alma Clinic Aesthetic | estética facial | perfil, campanhas, fontes | não localizada em 12/11/2026 |
+| `dr-sergio-almeida` | Dr. Sérgio Almeida | saúde mental (médico, sem RQE) | perfil, marca, oferta, campanhas, decisoes, fontes | `Desktop/Sérgio Almeida` |
+| `faktor` | Faktor Contabilidade | contabilidade | perfil, marca, oferta, fontes | `Desktop/Faktor Contabilidade` (código da LP em pasta temporária, OQ-44) |
+| `marrom-motors` | Marrom Motors | oficina mecânica | perfil, marca, oferta, campanhas, decisoes, fontes | `Desktop/Marrom Motors` |
+| `center-pet-feliz` | Center Pet Feliz | pet shop / clínica | perfil, marca, oferta, decisoes, fontes | `Desktop/Center Pet Feliz` |
 
 ⚠ = grupo de isolamento reforçado (CLAUDE.md).
+
+## Prospects
+| Slug | Cliente | Segmento | Arquivos | Pasta de trabalho |
+|---|---|---|---|---|
+| `confidence-imports` | Confidence Imports | loja de celulares e eletrônicos ("quase um cliente", 12/11/2026) | perfil, marca, oferta, fontes | `Desktop/confidence-imports-lp`, `Desktop/confidence-imports-lp-DOCS` |
+
+Cada pasta de trabalho tem um `CLAUDE.md` curto que aponta para o cadastro do cliente aqui (criado em 12/11/2026).
 
 ## Arquivo (somente referência)
 - `knowledge/archive/quadros-goiania.md`: ex-cliente, fonte de lições.
@@ -26,6 +33,7 @@
 
 ## Agência
 - `knowledge/agency/servicos.md`, `equipe.md`, `ferramentas.md`, `identidade.md`, `glossario.md`.
+- `knowledge/agency/marketing-proprio.md`: campanhas da própria Beekeeper (gestão de tráfego, LP R$ 497). Pasta: `Desktop/Beekeeper LP Meta Ads`.
 - `knowledge/agency/compliance-matrix.md`: consultar antes de qualquer copy ou criativo.
 
 ## Playbooks

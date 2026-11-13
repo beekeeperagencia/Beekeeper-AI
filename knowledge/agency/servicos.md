@@ -19,6 +19,7 @@
 ## Oferta pública
 - Gestão de Meta Ads a partir de R$ 1.000/mês, incluindo criativos, sistemas e acompanhamento.
 - Produto de vídeo com Breno: 1 diária de gravação + 8 vídeos editados/mês, R$ 2.500. Breno produz; Jonas faz comercial e tráfego. Venda para fora da carteira atual.
+- Landing page a R$ 497 (estudo de 10/11/2026) [a validar]. Campanhas da própria agência: `marketing-proprio.md`.
 
 ## Contrato padrão
 - Cláusulas LGPD, mínimo de 90 dias, multa de 20% sobre parcelas restantes em rescisão antecipada.

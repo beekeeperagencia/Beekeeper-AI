@@ -21,6 +21,11 @@
 - Reposicionamento pedido: público C-B com menor crédito (R$ 69 mil). Ideia de influenciador local. Jonas avaliando Google Ads.
 - Resultados: não disponível.
 
+## Pasta de trabalho
+- `Desktop/ALPHA SOLUÇÕES` (fora deste workspace): apresentação institucional da CNP (jun/2025), tabelas "Investcar" de carro e moto (04/09/2026), comprovante de CNPJ, logo, criativos, fotos e um "Alpha CRM.html".
+- O nome do parceiro nas tabelas é "Investcar", e o SEED fala em "Belcar" [a validar: mesmo parceiro, produto do parceiro ou troca de parceiro?]. Seja qual for, o nome do parceiro não aparece em criativos (compliance-matrix).
+- Há imagens geradas por IA (Gemini) na pasta; não usar como foto real de cliente ou de produto.
+
 ## Contatos
 - Johnathan (principal) e Wesley.
 

@@ -2,6 +2,13 @@
 
 > Formato: `templates/decisao.md`. Mais recente no topo.
 
+### 9E-003 · 12/11/2026 · V2 mantido até 15/11 e Advantage+ recusado
+- **Contexto:** em 10 a 12/11 o V2 "Benefícios" gastou R$ 37,58 sem conversa, enquanto o V5 fez 2 conversas a R$ 17,87.
+- **Decisão:** manter o V2 até 15/11/2026 (ou 16/11 de manhã, com a lista do Lúcio) e decidir com mais dados; recusar público Advantage+ (traz quem não é caminhoneiro).
+- **Quem decidiu:** Jonas.
+- **Critério de revisão:** 15 ou 16/11/2026.
+- **Origem:** sessão 9EIXOS BRASIL (F-004). Status histórico.
+
 ### 9E-002 · 30/10/2026 · Migração dos ativos de Meta Ads para o BM do cliente
 - **Contexto:** ativos no BM "Beekeeper Agencia" expõem a agência a cobrança indevida (L-11) e ocupam um BM no limite da Meta.
 - **Decisão:** risco aceito por ora; migrar com plano (D-020). Execução é ação externa: depende do Jonas e do cliente.

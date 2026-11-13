@@ -43,5 +43,5 @@
 - Sem tráfego pago até 2027 [confirmado 29/10/2026].
 
 ## marrom-motors
-- Não oferecer serviços que a oficina não faz (não faz elétrica nem ar-condicionado).
+- Não oferecer serviços que a oficina não faz: ar-condicionado [a validar] e diesel [a validar]. Elétrica **faz** [confirmado 12/11/2026, Jonas; substitui o "não faz elétrica" de 29/10/2026].
 - Não apresentar serviço terceirizado como executado internamente [a validar quais são].
