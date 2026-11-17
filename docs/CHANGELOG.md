@@ -1,5 +1,10 @@
 # Changelog
 
+## 17/11/2026 · Aprova Brasil: roteiros v2 (prova real de prejuízo)
+- Jonas pediu o mesmo gancho de prova real de prejuízo usado no segmento (AB-003). Novos 6 roteiros: orçamento de colisão, terceiros (R$ 200 mil, Platinum), incêndio em caso de colisão, guincho e assistência 24h (1.000 km; guincho em colisão sem limite de km 2x/ano), associado real e pergunta no posto. Valores só das propostas da Aprova (F-001); os níveis de R$ 100 mil a R$ 500 mil não constam nas propostas.
+- Checagem de cópia literal: 7,3% de sequências de 7 palavras em comum na 1ª redação, reescrita até 0,1% (um trecho de instrução de cena). `bk.py revisar`: 0 erro.
+- Word para a gravação: `Desktop/Aprova Brasil/Roteiros/Aprova_6-roteiros-prova-de-prejuizo_gravacao-18-11.docx`. A v1 virou `RESERVA_Aprova_6-roteiros-beneficios.docx`.
+
 ## 17/11/2026 · Aprova Brasil: 6 roteiros para a gravação de 18/11
 - `reports/aprova-brasil/conteudo/2026-11-17_roteiros-gravacao-6-videos.md`: 6 roteiros (carro reserva, sem análise de perfil, aplicativo, moto, tour da sede, vidros), 3 ganchos e versão de 15 s cada, ordem de gravação e checklist. `bk.py revisar --tipo roteiro`: 0 erro nos 6.
 - Versão para o cliente sem notas internas: `Desktop/Aprova Brasil/Roteiros/Aprova_6-roteiros_gravacao-18-11.docx`.
