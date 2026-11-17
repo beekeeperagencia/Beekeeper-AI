@@ -40,6 +40,7 @@ Cada pasta de trabalho tem um `CLAUDE.md` curto que aponta para o cadastro do cl
 ## Playbooks
 - `knowledge/playbooks/estilo-conteudo.md`: regras de escrita, GMN, roteiros, carrossel, formatos.
 - `knowledge/playbooks/heuristicas-auditoria.md`: heurísticas de auditoria de mídia.
+- `knowledge/playbooks/roteiro-protecao-veicular.md`: formato de roteiro de vídeo que vende proteção veicular (anonimizado, a validar: OQ-58).
 
 ## Memória
 - `memory/STATE.md`: estado da implantação e próximo passo.

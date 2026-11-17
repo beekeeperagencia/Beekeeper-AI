@@ -1,5 +1,10 @@
 # Changelog
 
+## 17/11/2026 · Aprova Brasil: 6 roteiros para a gravação de 18/11
+- `reports/aprova-brasil/conteudo/2026-11-17_roteiros-gravacao-6-videos.md`: 6 roteiros (carro reserva, sem análise de perfil, aplicativo, moto, tour da sede, vidros), 3 ganchos e versão de 15 s cada, ordem de gravação e checklist. `bk.py revisar --tipo roteiro`: 0 erro nos 6.
+- Versão para o cliente sem notas internas: `Desktop/Aprova Brasil/Roteiros/Aprova_6-roteiros_gravacao-18-11.docx`.
+- **Isolamento (pedido explícito do Jonas, 17/11/2026):** para pegar "a mesma pegada" dos roteiros do segmento, esta tarefa leu os roteiros de vídeo da AGSMB (`Desktop/AGSMB/Criativos`) e da Maxcar (`Desktop/MAXCAR/Roteiros videos - nov 2026`, `reports/maxcar`). Da 9Eixos não havia roteiro em texto. Uso restrito ao formato, registrado no playbook anonimizado `roteiro-protecao-veicular.md` (OQ-58). Checagem de cópia por sequências de 5 palavras: 0,9% em comum, só termos genéricos. Chuva, moto como renda, carro parado e o modelo de mensagem pronta coincidiam na 1ª versão e foram trocados.
+
 ## 16/11/2026 · Cadastro da Aprova Brasil
 - Cliente novo `aprova-brasil` (Jonas: "Sim, criar cadastro"), criado com `bk.py cadastro-novo`: perfil, marca, oferta, decisoes (AB-001, AB-002) e fontes (F-001 a F-006). Fatos como "histórico", vindos do site, do Instagram, do Google, das propostas em PDF e do SEED.
 - D-023 supera a D-014 (sem alterar o texto dela). INDEX atualizado.

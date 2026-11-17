@@ -74,6 +74,7 @@
 - **OQ-54 · aprova-brasil, "pioneira" x "segunda do estado":** o PDF diz "A pioneira do Estado de Goiás"; no SEED a empresa foi apresentada como "a segunda do estado". A LP usa o slogan do cliente no título de "Quem somos". Manter?
 - **OQ-55 · aprova-brasil, números:** o site traz 3.112 e 4.300 associados, 2.712 e 4.000 veículos reparados, 175 indenizados e 717 trocas de periféricos. Quais valem? A LP não usa nenhum até confirmar.
 - **OQ-57 · aprova-brasil, área de atendimento:** quais cidades entram na segmentação do Meta Ads (Goiânia e quais da região metropolitana)? O tráfego anterior trouxe lead de fora da região (SEED). Também falta verba e data de início (plano estratégico de 16/11/2026).
+- **OQ-58 · playbook de roteiro de proteção veicular:** `knowledge/playbooks/roteiro-protecao-veicular.md` foi criado em 17/11/2026 a partir do formato dos roteiros do segmento, anonimizado. Pela regra do CLAUDE.md, playbook vindo de cliente precisa de aprovação do Jonas. Aprovar como está, ajustar ou apagar?
 - **OQ-56 · aprova-brasil, WhatsApp e funil:** a LP usa o (62) 3295-9069 (site e Google); a bio e as propostas usam o (62) 98176-5938. Qual recebe os leads e quem atende? Contrato, escopo, verba e acessos (BM, Pixel, qual das duas contas Google Ads está ativa): não disponível.
 
 
