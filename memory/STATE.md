@@ -45,6 +45,7 @@ Documentação de fechamento concluída: ARCHITECTURE, ROADMAP, INDEX, README (r
 ## 16/11/2026: Aprova Brasil
 - Cliente novo `aprova-brasil` com cadastro (D-023). LP institucional pronta e não publicada, em `Desktop/Aprova Brasil/LP` (pasta com `CLAUDE.md` apontando para o cadastro). Mensagem de onboarding para o Edson em rascunho: `reports/aprova-brasil/2026-11-16_mensagem-onboarding.md`.
 - Grupo de concorrentes e compliance-matrix atualizados (OQ-51, 16/11/2026). Aguarda Jonas: OQ-52 a OQ-56 (razão social, Susep, slogan, números, WhatsApp).
+- Pacote de início em `reports/aprova-brasil/` (rascunhos): auditoria do site, plano de 90 dias (medição antes de mídia), estrutura e textos de Meta Ads, 3 roteiros, 1 carrossel e 4 posts de GMN. Aguarda Jonas: aprovar o plano, verba e cidades (OQ-57), enviar a mensagem ao Edson.
 - Trabalho da Aprova de 16/11 commitado à parte. Os arquivos de 02/11, 12/11 e 13/11 de outros clientes seguem sem commit.
 
 ## Próximo passo

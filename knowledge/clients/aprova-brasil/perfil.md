@@ -6,6 +6,7 @@
 ## Relacionamento e escopo
 - Era prospect sem cadastro (D-014, 30/10/2026). Virou cliente em 16/11/2026 e o cadastro foi criado com aprovação do Jonas (AB-001).
 - Primeiro passo pedido pelo Jonas: LP institucional (16/11/2026). Feita, aguardando validação (ver `decisoes.md`). Pasta de trabalho: `Desktop/Aprova Brasil` (LP em `LP/`).
+- Entregas de 16/11/2026 em `reports/aprova-brasil/` (todas rascunho, aguardando o Jonas): auditoria do site, plano estratégico de 90 dias, estrutura e textos de Meta Ads, 3 roteiros de vídeo, 1 carrossel (`conteudo/`) e 4 posts de GMN (`gmn/`). KPIs propostos em `kpis.md`.
 - Pedidos de informação e acesso enviados como rascunho em `reports/aprova-brasil/2026-11-16_mensagem-onboarding.md` (envio pelo Jonas).
 - Contrato, início, duração e escopo no Kanban: não disponível.
 - Proposta anterior do Jonas (SEED, F-005): começar só com Meta Ads, com apoio em rebranding, prova social e retenção. [a validar: se é o escopo fechado]

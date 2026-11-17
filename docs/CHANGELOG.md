@@ -6,6 +6,7 @@
 - OQ-51 aplicada com aprovação do Jonas: `aprova-brasil` no grupo de concorrentes do CLAUDE.md e na seção de proteção veicular da compliance-matrix. OQ-24 resolvida junto. `tests/test_revisor.py` atualizado com o slug novo; 178 testes passando. Abertas: OQ-52 a OQ-56.
 - LP institucional (F-006) movida para `Desktop/Aprova Brasil/LP`, com `CLAUDE.md` na pasta apontando para o cadastro. Ajustes após `bk.py seo-pagina` e `bk.py rastreamento`: meta description com 150 caracteres, `<noscript>` do GTM (comentado) e `text=` nos 11 links de WhatsApp.
 - Rascunho de mensagem de onboarding para o Edson: `reports/aprova-brasil/2026-11-16_mensagem-onboarding.md` (envio pelo Jonas).
+- Pacote de início da Aprova (rascunhos, todos com `bk.py revisar` sem erro): auditoria do site atual (`seo-pagina` e `rastreamento`), plano estratégico de 90 dias, `kpis.md`, estrutura e 6 textos de Meta Ads, 3 roteiros de vídeo, 1 carrossel e 4 posts de GMN (validados com `gmn-post`). OQ-57 aberta (cidades, verba e início).
 
 ## 12/11/2026 · Canva conectado
 - Conector oficial do Canva conectado pelo Jonas. Teste de leitura: 10 designs e 1 kit de marca.
