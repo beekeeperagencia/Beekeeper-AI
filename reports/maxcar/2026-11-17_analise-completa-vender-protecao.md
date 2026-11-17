@@ -137,6 +137,15 @@ Público: só Goiás, 23 a 64 anos, Advantage+, das 8h às 21h. Destino: WhatsAp
 - Se o custo cair para perto de R$ 12 sem o Status do WhatsApp, são cerca de 4 por dia.
 - Venda: depende do atendimento (seção 6). Primeira leitura de vendas com 2 semanas de funil do Wellington.
 
+### 8.5 Feito em 17/11/2026 (depois do "certo" do Jonas)
+- **Vídeos reeditados com ffmpeg** (Remotion não foi necessário). Arquivos em `Desktop/MAXCAR/Vídeos/Editados - nov 2026/`, script em `inbox/maxcar-video-edit/editar.sh`.
+  - Faixa fixa "Mande a placa no WhatsApp / e veja quanto fica o seu carro" a partir de 2 s (cores e fonte da marca). No V1 fica embaixo, para não cobrir o gancho "Prejuízo de R$ 20.000,00?"; no V2 e no V3, no topo.
+  - **Cortada a frase "cobertura completa"**: no V1 ("Temos cobertura completa pro seu veículo", 2 s) e no V3 ("e a cobertura é completa", 2 s). O V3 deixa de depender de confirmação do Wellington.
+  - Áudio: passa-alta 80 Hz e loudnorm em 2 passadas. Os originais tinham pico acima de 0 dBTP (risco de estourar); agora -14 LUFS e pico -1,5 dBTP. Ruído de fundo já era baixo (-45 a -60 dB), sem redução de ruído.
+  - 1080×1920, H.264, 30 fps. Durações: V1 20,7 s, V2 32,2 s, V3 21,1 s.
+- **Trocados no rascunho da campanha VÍDEOS** (V1, V2 e V3), com texto, título e mensagem pronta mantidos e os aprimoramentos de IA desligados. O Meta tinha incluído sozinho o V1 antigo como "mídia relacionada" no V3: removido.
+- Ainda não feito: exclusão do Status do WhatsApp (8.2, item 1) e publicação.
+
 ## 9. Decisões e dados pendentes com o Jonas
 1. Aprovar a exclusão do Status do WhatsApp (8.2, item 1).
 2. Aprovar a reedição do Vídeo 1 com o pedido na tela desde o começo (8.2, item 2).
