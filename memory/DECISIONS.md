@@ -2,6 +2,13 @@
 
 > Log cronológico. Mais recente no topo. Formato: `templates/decisao.md`. Alterar entradas existentes exige aprovação do Jonas.
 
+### D-023 · 16/11/2026 · Aprova Brasil vira cliente e ganha cadastro (supera a D-014)
+- **Contexto:** a D-014 deixava a Aprova Brasil sem cadastro enquanto era prospect. Em 16/11/2026 o Jonas trouxe a Aprova como "Novo cliente" e pediu a LP institucional.
+- **Decisão:** cadastro criado em `knowledge/clients/aprova-brasil/` e linha no INDEX. A D-014 fica superada, sem alteração do texto original.
+- **Isolamento e compliance:** `aprova-brasil` incluída no grupo de concorrentes do CLAUDE.md e na seção de proteção veicular da compliance-matrix no mesmo dia (OQ-51, aprovada pelo Jonas: "Sim, aplicar OQ-51").
+- **Quem decidiu:** Jonas ("Sim, criar cadastro", 16/11/2026). Registro feito pelo Claude.
+- **Critério de revisão:** contrato e escopo confirmados no Kanban.
+
 ### D-022 · 01/11/2026 · Meta Ads: Abency (leitura) antes do CSV
 - **Contexto:** o export CSV do Meta da AGSMB veio sem colunas importantes (campanha, frequência, cliques no link), cobrindo só até 30/10, e com a premissa "vazio = zero" (OQ-25). Jonas autorizou ler a AGSMB pelo Abency (`meta_ads_overview`, `meta_ads_campaigns`, `meta_ads_structure`, `meta_ads_timeseries`, `meta_ads_compare`), só a brand dela e sem escrita.
 - **Decisão:** daqui em diante, dados de Meta Ads vêm de preferência do Abency em modo leitura. O CSV do Gerenciador vira alternativa.

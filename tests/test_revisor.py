@@ -40,7 +40,7 @@ class MatrizReal(unittest.TestCase):
 
     def test_protecao_veicular(self):
         s = self.secao_de("maxcar")
-        self.assertEqual(set(s.slugs), {"agsmb", "maxcar", "9eixos-brasil", "dr-gabriel-borges"})
+        self.assertEqual(set(s.slugs), {"agsmb", "maxcar", "9eixos-brasil", "aprova-brasil", "dr-gabriel-borges"})
         self.assertEqual(set(s.proibidos), {"seguro", "apólice", "seguradora"})
 
     def test_estetica(self):

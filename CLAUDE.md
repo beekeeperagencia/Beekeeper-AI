@@ -27,7 +27,7 @@ Todo fato carrega um status: `confirmado`, `histórico`, `a validar` ou `não di
 - Uma tarefa = um cliente. Leia somente: `knowledge/clients/<slug>/`, `reports/<slug>/`, `knowledge/playbooks/`, `knowledge/agency/` (inclui a compliance-matrix).
 - Nunca abra pasta, relatório ou arquivo de inbox de outro cliente na mesma tarefa. Se a tarefa envolver dois clientes, pare e pergunte.
 - `memory/LESSONS.md` cita clientes e números: não use em tarefa de cliente. Use só o que já foi promovido a playbook.
-- **Concorrentes diretos em proteção veicular:** `agsmb`, `maxcar`, `9eixos-brasil`. Aprova Brasil (prospect concorrente) não tem cadastro por decisão do Jonas. `dr-gabriel-borges` atende associações do segmento: mesmo cuidado. Nenhum dado, número, criativo ou roteiro de um aparece no trabalho de outro.
+- **Concorrentes diretos em proteção veicular:** `agsmb`, `maxcar`, `9eixos-brasil`, `aprova-brasil` (cliente desde 16/11/2026, D-023). `dr-gabriel-borges` atende associações do segmento: mesmo cuidado. Nenhum dado, número, criativo ou roteiro de um aparece no trabalho de outro.
 - Aprendizado só vira playbook genérico de forma anonimizada e com aprovação do Jonas.
 - `knowledge/archive/` guarda ex-clientes e projetos pontuais: só referência, nunca listados como ativos.
 

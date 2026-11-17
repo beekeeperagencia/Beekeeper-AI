@@ -35,7 +35,6 @@
   - 31/10/2026: **Meta validado** com o export da AGSMB (gasto, data final, veiculação e detalhamento por idade ajustados, ver CHANGELOG). **Google pendente:** fica para a sessão da Marrom Motors (isolamento, decisão do Jonas em 31/10/2026).
   - 02/11/2026: **Google validado** para os relatórios de termos de pesquisa, campanha e grupo de anúncios (export da Marrom). O que foi corrigido está no CHANGELOG. Continuam fora do parser: o relatório de anúncios (sem identificador de anúncio, gera conflito falso) e os cartões da "Visão geral" (período só no nome do arquivo; o de palavras-chave não tem grupo nem conversões). Ver OQ-35.
 - **OQ-23 · agentes do plano que não foram construídos:** o Estrategista de Tráfego (planejamento de campanha por arquivo de importação) e o Analista de CRM (Kommo) ficaram de fora da lista desta sessão. Rastreamento entrou no Gestor de Tráfego e qualidade de leads no Analista. Construir os dois depois ou manter fora?
-- **OQ-24 · Aprova Brasil no Revisor:** o Revisor acusa menção a outro cliente pelos nomes do `memory/INDEX.md`. A Aprova Brasil não tem cadastro (D-014), então uma menção a ela numa peça da AGSMB, Maxcar ou 9Eixos passa sem alerta. Vale ter uma lista curta de "nomes sensíveis sem cadastro", ou isso contraria a D-014?
 
 ### Novas (Sessão 4, piloto AGSMB, 31/10/2026)
 - **OQ-31 · agsmb, export "com 7 anúncios":** o arquivo `agsmb_export-meta_2026-10-completo.csv` (F-005) chegou com o mesmo conteúdo do F-004: 3 anúncios, só o VENDAS. Os exports conhecidos têm 6 combinações (3 vídeos × 2 conjuntos). Qual é o 7º anúncio? O export completo foi salvo com outro nome?
@@ -69,8 +68,17 @@
 - **OQ-45 · center-pet-feliz, estado atual:** a única fonte nova é a pauta da reunião de 07/04/2026. O site saiu? WhatsApp Business configurado? Quantas avaliações no Google hoje? Quais 3 rações impulsionar? Qual o papel do Ricardo?
 - **OQ-46 · alma-clinic, pasta de trabalho:** nenhuma pasta da Alma foi encontrada no Desktop em 12/11/2026 (sessões antigas citavam "Alma Clinic", "botox" e "despigmentação"). Onde estão os arquivos? A Alma continua ativa?
 
+### aprova-brasil (16/11/2026)
+- **OQ-52 · aprova-brasil, razão social:** o título do site diz "Associação de Pecúlio e Socorro Mútuo aos Proprietários de Veículos Automotores"; o rodapé diz "Associação de Proteção Patrimonial aos Proprietários de Veículos Automotores". Qual é a atual no CNPJ 14.146.449/0001-77?
+- **OQ-53 · aprova-brasil, Susep:** o blog afirma que a associação é cadastrada na Susep. A LP repete isso na seção Legalidade e no FAQ. Pedir número ou comprovante antes de publicar.
+- **OQ-54 · aprova-brasil, "pioneira" x "segunda do estado":** o PDF diz "A pioneira do Estado de Goiás"; no SEED a empresa foi apresentada como "a segunda do estado". A LP usa o slogan do cliente no título de "Quem somos". Manter?
+- **OQ-55 · aprova-brasil, números:** o site traz 3.112 e 4.300 associados, 2.712 e 4.000 veículos reparados, 175 indenizados e 717 trocas de periféricos. Quais valem? A LP não usa nenhum até confirmar.
+- **OQ-56 · aprova-brasil, WhatsApp e funil:** a LP usa o (62) 3295-9069 (site e Google); a bio e as propostas usam o (62) 98176-5938. Qual recebe os leads e quem atende? Contrato, escopo, verba e acessos (BM, Pixel, qual das duas contas Google Ads está ativa): não disponível.
+
 
 ## Resolvidas
+- **16/11/2026 · OQ-51:** `aprova-brasil` entrou na lista de concorrentes diretos do CLAUDE.md (a frase "não tem cadastro" saiu) e no título da seção de proteção veicular da compliance-matrix (Jonas: "Sim, aplicar OQ-51"). O `grupo_concorrentes()` lê os slugs dessa linha do CLAUDE.md, então a checagem de isolamento já trata a Aprova como concorrente.
+- **16/11/2026 · OQ-24:** resolvida pela D-023 e pela OQ-51. A Aprova Brasil tem cadastro e está no INDEX, então o Revisor passa a acusar menção a ela em peça de outro cliente.
 - **12/11/2026 · OQ-50:** travas dos conectores aplicadas na configuração de usuário (`C:\Users\Jonas\.claude\settings.json`), com o ok do Jonas ("continua", depois da recomendação). Valem agora em todas as pastas, inclusive nas de cliente. 110 regras de bloqueio e 344 de confirmação; as outras configurações do usuário foram mantidas. A fonte é `docs/permissoes/travas-conectores.json`: ao mudar uma trava, mudar lá e reaplicar nos dois lugares.
 - **12/11/2026 · OQ-49:** travas do Meta Ads oficial e da ElevenLabs aplicadas no `.claude/settings.json` do Beekeeper-AI (Jonas: "faz o melhor que tem que ser feito p agência"). Testadas. Detalhes em `docs/INTEGRATIONS.md`. Valer fora do Beekeeper-AI: OQ-50.
 - **12/11/2026 · OQ-48:** trava de escrita estendida ao app desktop (Jonas: "Sim, aplique a trava"). Deny e ask do Abency, CarrosseiA e Claude Docs repetidos com os nomes de id; teste com `delete_post` falso negado pela permissão. Detalhes em `docs/INTEGRATIONS.md`.

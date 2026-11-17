@@ -1,6 +1,6 @@
 # Matriz de compliance
 
-> Origem: briefing v2 (seção 3) e SEED (29/10/2026) · Status padrão: histórico · Última revisão: 29/10/2026
+> Origem: briefing v2 (seção 3) e SEED (29/10/2026) · Status padrão: histórico · Última revisão: 16/11/2026 (aprova-brasil incluída na seção de proteção veicular, OQ-51)
 > Fonte única de regras de compliance por cliente. Consultar antes de qualquer copy, roteiro, criativo ou recomendação.
 > Alterar este arquivo exige aprovação do Jonas.
 
@@ -18,7 +18,7 @@
 - Consultório: não identificar pelo nome do espaço; usar "Consultório".
 - **Risco registrado:** o cliente decidiu listar áreas de cuidado como serviços no site, contra a orientação do CFM (ver OPEN_QUESTIONS).
 
-## Proteção veicular: agsmb, maxcar, 9eixos-brasil, dr-gabriel-borges
+## Proteção veicular: agsmb, maxcar, 9eixos-brasil, aprova-brasil, dr-gabriel-borges
 - Produto é proteção patrimonial mutualista/associativa. Nunca "seguro", "apólice", "seguradora" para descrever o produto.
 - Benefícios e valores dependem de vigência.
 - Marco regulatório citado historicamente: LC 213/2025 e Resolução CNSP 491/2026 [a validar com fonte vigente].

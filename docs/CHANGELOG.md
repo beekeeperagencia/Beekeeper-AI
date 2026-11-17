@@ -1,5 +1,12 @@
 # Changelog
 
+## 16/11/2026 · Cadastro da Aprova Brasil
+- Cliente novo `aprova-brasil` (Jonas: "Sim, criar cadastro"), criado com `bk.py cadastro-novo`: perfil, marca, oferta, decisoes (AB-001, AB-002) e fontes (F-001 a F-006). Fatos como "histórico", vindos do site, do Instagram, do Google, das propostas em PDF e do SEED.
+- D-023 supera a D-014 (sem alterar o texto dela). INDEX atualizado.
+- OQ-51 aplicada com aprovação do Jonas: `aprova-brasil` no grupo de concorrentes do CLAUDE.md e na seção de proteção veicular da compliance-matrix. OQ-24 resolvida junto. `tests/test_revisor.py` atualizado com o slug novo; 178 testes passando. Abertas: OQ-52 a OQ-56.
+- LP institucional (F-006) movida para `Desktop/Aprova Brasil/LP`, com `CLAUDE.md` na pasta apontando para o cadastro. Ajustes após `bk.py seo-pagina` e `bk.py rastreamento`: meta description com 150 caracteres, `<noscript>` do GTM (comentado) e `text=` nos 11 links de WhatsApp.
+- Rascunho de mensagem de onboarding para o Edson: `reports/aprova-brasil/2026-11-16_mensagem-onboarding.md` (envio pelo Jonas).
+
 ## 12/11/2026 · Canva conectado
 - Conector oficial do Canva conectado pelo Jonas. Teste de leitura: 10 designs e 1 kit de marca.
 - `.claude/settings.json`: ferramentas do Canva que criam, alteram, exportam ou comentam ficam em "ask", com os nomes do terminal e do app desktop. Leitura liberada.

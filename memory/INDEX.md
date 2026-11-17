@@ -1,6 +1,6 @@
 # Mapa do conhecimento
 
-> Última revisão: 12/11/2026 (cérebro dos clientes: cadastros completados com os arquivos de trabalho do Desktop). Atualizar sempre que criar, mover ou arquivar arquivo de conhecimento.
+> Última revisão: 16/11/2026 (cadastro novo: `aprova-brasil`). Atualizar sempre que criar, mover ou arquivar arquivo de conhecimento.
 
 ## Clientes ativos (fonte: Kanban, snapshot 29/10/2026)
 | Slug | Cliente | Segmento | Arquivos | Pasta de trabalho (fora do workspace) |
@@ -16,6 +16,7 @@
 | `faktor` | Faktor Contabilidade | contabilidade | perfil, marca, oferta, fontes | `Desktop/Faktor Contabilidade` (código da LP em pasta temporária, OQ-44) |
 | `marrom-motors` | Marrom Motors | oficina mecânica | perfil, marca, oferta, campanhas, decisoes, fontes | `Desktop/Marrom Motors` |
 | `center-pet-feliz` | Center Pet Feliz | pet shop / clínica | perfil, marca, oferta, decisoes, fontes | `Desktop/Center Pet Feliz` |
+| `aprova-brasil` | Aprova Brasil | proteção veicular ⚠ concorrente | perfil, marca, oferta, decisoes, fontes | `Desktop/Aprova Brasil` |
 
 ⚠ = grupo de isolamento reforçado (CLAUDE.md).
 

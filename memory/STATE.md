@@ -42,6 +42,11 @@ Documentação de fechamento concluída: ARCHITECTURE, ROADMAP, INDEX, README (r
 - Fatos novos entraram como "histórico" ou "a validar". Para virarem `confirmado`, o Jonas responde OQ-37 a OQ-46.
 - Antes do próximo commit: rodar `py -3 scripts/verificar_higiene.py`. Os arquivos da Marrom de 02/11 e os de 12/11 estão sem commit.
 
+## 16/11/2026: Aprova Brasil
+- Cliente novo `aprova-brasil` com cadastro (D-023). LP institucional pronta e não publicada, em `Desktop/Aprova Brasil/LP` (pasta com `CLAUDE.md` apontando para o cadastro). Mensagem de onboarding para o Edson em rascunho: `reports/aprova-brasil/2026-11-16_mensagem-onboarding.md`.
+- Grupo de concorrentes e compliance-matrix atualizados (OQ-51, 16/11/2026). Aguarda Jonas: OQ-52 a OQ-56 (razão social, Susep, slogan, números, WhatsApp).
+- Trabalho da Aprova de 16/11 commitado à parte. Os arquivos de 02/11, 12/11 e 13/11 de outros clientes seguem sem commit.
+
 ## Próximo passo
 0. **(01/11/2026)** AGSMB: relatório revisto com cerca de 11 dias de veiculação e diagnóstico de estrutura. Aguarda Jonas:
    - conferir a coluna "Início";
@@ -56,7 +61,7 @@ Documentação de fechamento concluída: ARCHITECTURE, ROADMAP, INDEX, README (r
 
 ## Pendências com Jonas (prioridade)
 1. **Export Meta Ads de setembro da AGSMB até 15/11/2026** (D-008, OQ-08) e totais de outubro do consultor.
-2. OQ-25 a OQ-30 (piloto) e OQ-19 a OQ-24 (limiares, ffmpeg, limites de plataforma, exports reais, agentes fora da lista, Aprova Brasil no Revisor).
+2. OQ-25 a OQ-30 (piloto) e OQ-19 a OQ-23 (limiares, ffmpeg, limites de plataforma, exports reais, agentes fora da lista).
 3. Aplicar canal `stable` do Claude Code (D-007).
 4. Migração do BM da 9Eixos (OQ-18).
 5. Demais OPEN_QUESTIONS (OQ-01 a OQ-09, OQ-14, OQ-15).
