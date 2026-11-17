@@ -42,6 +42,21 @@
 - **O preço anunciado não bate com o cotado:** artes antigas com R$ 79,90, R$ 49,90 e "a partir de R$ 2,66 por dia" contra cotações reais de R$ 106 a R$ 209 por mês (ver `oferta.md`). Não voltar com essas artes.
 - Padrões do segmento aplicados (só padrões, autorizados pelo Jonas em 09/11/2026): prova visual de prejuízo vende mais que preço baixo; mensagem pré-preenchida por anúncio; resposta rápida no WhatsApp; funil semanal do consultor.
 
+## Posicionamentos (06/10 a 02/11/2026, lido em 17/11/2026, F-007; amostra pequena)
+| Posicionamento | Investimento | % da verba | Conversas | Custo por conversa |
+|---|---|---|---|---|
+| Status do WhatsApp | R$ 266,04 | 51% | 8 | R$ 33,26 |
+| Feed do Instagram | R$ 84,99 | 16% | 1 | R$ 84,99 |
+| Stories do Instagram | R$ 63,73 | 12% | 11 | R$ 5,79 |
+| Reels do Instagram | R$ 44,40 | 9% | 1 | R$ 44,40 |
+| Feed do Facebook | R$ 40,09 | 8% | 2 | R$ 20,05 |
+
+- O Vídeo 1 fez 8 conversas a R$ 4,12 nos Stories do Instagram e R$ 89,31 sem conversa no Status do WhatsApp.
+- Clique → conversa: 33% nos Stories do Instagram, 9% no Status do WhatsApp (cálculo do Claude).
+- Retenção do Vídeo 1 (23 s): 12% veem 25%, 4% veem metade, 2% veem até o fim. O pedido de WhatsApp precisa ir para o começo.
+- Análise e plano: `reports/maxcar/2026-11-17_analise-completa-vender-protecao.md` (aguarda Jonas).
+- Situação em 17/11/2026: conta sem anúncio desde 02/11; as 2 campanhas de 09/11 seguem em rascunho.
+
 ## Criativos novos (09 e 10/11/2026)
 - 6 artes em feed e stories: perda total, quanto custa, proteção da moto, danos a terceiros (subir primeiro); 13 anos e o que ampara (reposição). Editáveis em HTML em `Desktop/MAXCAR/Artes Meta Ads - nov 2026/_editaveis/`.
 - Roteiros de vídeo: orçamento da funilaria, terceiros, quanto custa de verdade, moto (`reports/maxcar/2026-11-10_roteiros-video.md` e `reports/maxcar/roteiros/`).

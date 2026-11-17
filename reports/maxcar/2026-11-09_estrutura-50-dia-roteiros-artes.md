@@ -143,7 +143,23 @@ MAXCAR_Conversas-WhatsApp_GO-DF_2026-11
 
 Etiquetas do Wellington: Novo Lead, Orçamento Enviado, Aguardando Vistoria, Fechado, Perdido, Carro, Moto, a origem acima e **motivo de perda** (preço, sem retorno, já tem proteção, outro). O motivo "preço" mede direto a hipótese H-b.
 
+### Estrutura montada no Gerenciador (09/11/2026, rascunho, não publicada)
+Decisão do Jonas: separar imagens e vídeos em 2 campanhas, R$ 25/dia cada. Foco só em carro (moto só junto com carro).
+
+| Campanha | Conjunto | Anúncios (mensagem pré-preenchida própria em cada um) |
+|---|---|---|
+| MAXCAR - CTWA - VIDEOS - R$25 - nov26 | MAXCAR - GO - 25-64 - VIDEOS - nov26 | V1 Prejuízo 20-40 mil · V2 Sem SPC · V3 Burocracia |
+| MAXCAR - CTWA - IMAGENS - R$25 - nov26 | MAXCAR - GO - 25-64 - IMAGENS - nov26 | A1 Perda total · A2 Terceiros · A3 Quanto custa |
+
+- Ambas duplicadas da campanha antiga (mesma página, Instagram e WhatsApp do Wellington, Vendas Advantage+ com destino mensagens, só Goiás, 23 a 64 anos, das 8h às 21h).
+- Textos antigos com "a partir de R$ 99,90/mês", "R$ 3,33 ao dia" e "R$ 79,90" substituídos. Textos em `reports/maxcar/2026-11-09_textos-anuncios.md`.
+- Boas-vindas igual em todos: "Oi! Aqui é o Wellington, da MAXCAR. Me manda a placa do seu veículo que eu faço sua cotação."
+- Risco aceito pelo Jonas: R$ 25 por campanha dá cerca de 1 conversa por dia em cada uma (no custo histórico), aprendizado mais lento que um conjunto único.
+- O V3 (vídeo antigo) diz na fala "a cobertura é completa": conferir com o Wellington.
+
 ## 6. Roteiros (4 vídeos do escopo)
+> **Versão atual em `reports/maxcar/2026-11-10_roteiros-video.md`** (e um arquivo por roteiro em `reports/maxcar/roteiros/`, revisados pelo `bk.py revisar --tipo roteiro`). Em 10/11/2026 o V4 de moto abaixo foi substituído por "E se quem bater em você não tiver proteção?", porque o foco é só carro.
+
 Falados pelo Wellington, em primeira pessoa, 35 a 45 segundos, vertical 9:16, legenda na tela o tempo todo. Estrutura: gancho, desenvolvimento, ponto central, pré-conclusão, fechamento. Valores entre colchetes dependem de documento real ou de vigência.
 
 ### V1 · Orçamento da funilaria (prova visual de prejuízo)
