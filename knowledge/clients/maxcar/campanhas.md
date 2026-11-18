@@ -57,6 +57,11 @@
 - Análise e plano: `reports/maxcar/2026-11-17_analise-completa-vender-protecao.md` (aguarda Jonas).
 - Situação em 17/11/2026: conta sem anúncio desde 02/11; as 2 campanhas de 09/11 seguem em rascunho.
 
+## Subida de 17/11/2026 (não está veiculando)
+- VIDEOS R$ 30/dia (V1, V2, V3) publicada e desativada no mesmo dia; IMAGENS R$ 20/dia (IMG1 a IMG4) com conjunto e anúncios em rascunho. Gasto R$ 0,00. [confirmado 17/11/2026, lido no Gerenciador]
+- Bloqueios: "Erro no pagamento" na conta, e falta verificação de anunciante da própria Maxcar (o rascunho de VÍDEOS veio com a verificação de outro cliente, concorrente; trocar antes de ligar).
+- Detalhe e checklist para ligar: `reports/maxcar/2026-11-17_subida-campanhas.md`.
+
 ## Criativos novos (09 e 10/11/2026)
 - 6 artes em feed e stories: perda total, quanto custa, proteção da moto, danos a terceiros (subir primeiro); 13 anos e o que ampara (reposição). Editáveis em HTML em `Desktop/MAXCAR/Artes Meta Ads - nov 2026/_editaveis/`.
 - Roteiros de vídeo: orçamento da funilaria, terceiros, quanto custa de verdade, moto (`reports/maxcar/2026-11-10_roteiros-video.md` e `reports/maxcar/roteiros/`).

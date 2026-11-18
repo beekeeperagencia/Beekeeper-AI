@@ -1,0 +1,40 @@
+# Maxcar · subida das campanhas (17/11/2026)
+
+> Pedido do Jonas (17/11/2026): "pode startar a campanha, vídeos 30,00 imagens 20".
+> Resultado: **nada está veiculando.** VÍDEOS foi publicada e desligada por mim no mesmo minuto; IMAGENS ficou em rascunho. Dois bloqueios dependem do Jonas e do cliente.
+
+## O que ficou montado (conta Maxcar Wellington, 1438096694959943)
+| Campanha | Verba | Status em 17/11/2026 | Anúncios |
+|---|---|---|---|
+| MAXCAR - CTWA - VIDEOS - R$30 - nov26 | R$ 30/dia | Publicada e **desativada** (gasto R$ 0,00) | V1 Prejuízo 20-40 mil, V2 Sem SPC, V3 Burocracia |
+| MAXCAR - CTWA - IMAGENS - R$20 - nov26 | R$ 20/dia | Campanha publicada sem conjunto; conjunto e 4 anúncios em **rascunho** | IMG1 Batida, IMG2 Terceiros, IMG3 Não pague sozinho, IMG4 Nome sujo |
+
+- Conjuntos: Goiás, 23 a 64 anos, Advantage+, destino WhatsApp +55 62 8210-0356, mensagem pronta e modelo próprio por anúncio.
+- Textos das imagens: `2026-11-17_textos-anuncios-imagens.md`. Artes: `2026-11-17_4-artes-venda.md`.
+
+## Correções feitas antes de publicar
+- **Mídia antiga com preço nas imagens:** o posicionamento "Resultados da pesquisa do Facebook" dos 4 anúncios de imagem ainda usava artes antigas, com R$ 99,90, R$ 3,33 por dia e R$ 15.000. Troquei pela arte nova correspondente em cada anúncio.
+- **Vídeos no feed do Instagram:** os vídeos são 9:16 e a Meta exige 4:5 a 1,91:1 no feed. Gerei versões 4:5 (vídeo inteiro sobre fundo desfocado, script `inbox/maxcar-video-edit/feed45.sh`) e subi como "Retrato" em cada vídeo. A revisão da Meta continuou mostrando o aviso, mas a prévia já usa o 4:5 e a publicação passou.
+
+## Bloqueio 1: anunciante verificado (Transparência dos anúncios) · prioridade alta
+- **Evidência:** o conjunto de VÍDEOS foi publicado com "Anunciante e pagador" preenchido com a verificação de **outro cliente da agência, concorrente direto da Maxcar**. O campo veio preenchido no rascunho e não foi conferido antes de publicar. No conjunto de IMAGENS o campo estava vazio, e as únicas opções no menu são verificações de dois concorrentes diretos.
+- **Impacto:** o nome do anunciante aparece em público na Biblioteca de Anúncios da Meta. Os anúncios não entregaram (gasto R$ 0,00, "Erro no pagamento"), mas o registro pode ficar na biblioteca.
+- **Contenção feita:** campanha VÍDEOS desativada e publicada às 17/11/2026. Nenhum concorrente foi selecionado em IMAGENS.
+- **Correção (Jonas):** criar a verificação da própria Maxcar em "Nova verificação" (dados da associação Maxcar), trocar o anunciante e o pagador nos 2 conjuntos e só então ligar. Verificar na Biblioteca de Anúncios se os 3 vídeos aparecem com o nome errado.
+- **Risco sistêmico:** a mesma lista de verificações aparece para todas as contas do Business da agência. Toda campanha nova de proteção veicular precisa conferir esse campo antes de publicar.
+
+## Bloqueio 2: erro no pagamento · prioridade alta
+- **Evidência:** os 3 anúncios de vídeo e a campanha IMAGENS ficaram com status "Erro no pagamento" logo após publicar.
+- **Correção (Jonas ou Wellington):** regularizar a forma de pagamento em Cobrança e pagamentos da conta. Não acessei nem alterei pagamento.
+
+## Pendências menores
+- O editor do conjunto avisa: "É necessário ter uma conta do WhatsApp Business" (#2923012). A revisão final não bloqueou, mas vale confirmar com o Wellington que o número está no app WhatsApp Business conectado à Página.
+- Status do WhatsApp segue incluído (51% da verba antiga a R$ 33,26 por conversa). A exclusão só existe em "Controles da conta" (configuração da conta): depende de autorização explícita do Jonas.
+- Os vídeos V2 e V3 (gravação original do cliente) têm legenda queimada que cita o produto tradicional do mercado (termos da lista proibida da compliance-matrix) como comparação. A peça não descreve a Maxcar com esses termos, mas vale a leitura do Jonas.
+
+## Para ligar (checklist)
+1. Pagamento regularizado.
+2. Verificação da Maxcar criada; anunciante e pagador trocados nos 2 conjuntos.
+3. Ligar VÍDEOS (R$ 30) e publicar IMAGENS (R$ 20).
+4. Testar no celular a mensagem pronta de 1 anúncio de cada campanha.
+5. 7 dias sem mexer. Meta: até R$ 21,71 por conversa, mirando R$ 15.
