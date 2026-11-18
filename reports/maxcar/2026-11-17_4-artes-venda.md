@@ -11,7 +11,7 @@
 
 | # | Arte | Chamada | Título | Bloco "Na MAXCAR" | Fonte | Mensagem pronta |
 |---|---|---|---|---|---|---|
-| V01 | Batida | Carro sem proteção veicular? | Bateu o carro e a oficina te passa a conta. Você tem esse dinheiro? | Na proteção veicular da MAXCAR, a batida com outro veículo é amparada e o grupo divide o prejuízo do conserto. | site | Oi! Vi a arte da batida e quero cotar meu carro. |
+| V01 | Batida | Carro sem proteção veicular? | Bateu o carro e a oficina te passa a conta. Você tem esse dinheiro? | Na proteção veicular da MAXCAR, você tem proteção para você e para o terceiro. | **Jonas, 17/11/2026** (no site, terceiros é "quando incluído no plano") [a validar] | Oi! Vi a arte da batida e quero cotar meu carro. |
 | V02 | Terceiros | Bateu no carro de outra pessoa? | Você bateu no carro da frente. O conserto dele é seu. | Com o benefício de terceiros no seu plano de proteção veicular, a MAXCAR também ampara o conserto do carro do outro. | site | Olá! Vi a arte do carro da frente e quero cotar com terceiros. |
 | V03 | Não pague sozinho | Batida, roubo ou perda total | Aconteceu com o seu carro? Não pague o prejuízo sozinho. | Mais de 18 mil associados já foram amparados pela proteção veicular da MAXCAR, desde 2013 em Goiânia. | **Jonas, 17/11/2026** (o site diz "mais de 18 mil pessoas cadastradas") [a validar] | Oi! Vi a arte da MAXCAR e quero uma cotação. |
 | V04 | Nome sujo | Nome sujo? | Negaram proteção para o seu carro por causa do nome? Na MAXCAR não tem consulta. | Proteção veicular sem consulta ao SPC e ao Serasa na adesão. Mande a placa e veja o valor. | site | Oi! Vi que não tem consulta ao SPC e quero cotar. |
