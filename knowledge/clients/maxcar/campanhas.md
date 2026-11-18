@@ -60,6 +60,7 @@
 ## Subida de 17/11/2026 (não está veiculando)
 - VIDEOS R$ 30/dia (V1, V2, V3) publicada e desativada no mesmo dia; IMAGENS R$ 20/dia (IMG1 a IMG4) com conjunto e anúncios em rascunho. Gasto R$ 0,00. [confirmado 17/11/2026, lido no Gerenciador]
 - Bloqueios: "Erro no pagamento" na conta, e falta verificação de anunciante da própria Maxcar (o rascunho de VÍDEOS veio com a verificação de outro cliente, concorrente; trocar antes de ligar).
+- 18/11/2026: IMAGENS publicada com anunciante Welinton Pereira da Silva (verificação individual em análise), anúncios em processamento. VÍDEOS desligada até a verificação ser aprovada. [confirmado 18/11/2026, lido no Gerenciador]
 - Detalhe e checklist para ligar: `reports/maxcar/2026-11-17_subida-campanhas.md`.
 
 ## Criativos novos (09 e 10/11/2026)

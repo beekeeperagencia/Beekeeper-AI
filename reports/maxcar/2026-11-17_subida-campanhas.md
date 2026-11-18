@@ -38,3 +38,9 @@
 3. Ligar VÍDEOS (R$ 30) e publicar IMAGENS (R$ 20).
 4. Testar no celular a mensagem pronta de 1 anúncio de cada campanha.
 5. 7 dias sem mexer. Meta: até R$ 21,71 por conversa, mirando R$ 15.
+
+## Atualização 18/11/2026
+- Jonas regularizou o pagamento e fez a verificação individual do consultor (anunciante e pagador: Welinton Pereira da Silva, status "Em análise" na Meta). O anunciante é o consultor da Maxcar, dono da Página e do WhatsApp.
+- **IMAGENS publicada** (R$ 20/dia): conjunto e IMG1 a IMG4 com status "Em processamento", gasto R$ 0,00 no momento da checagem. Anunciante conferido no conjunto antes de publicar.
+- **VÍDEOS segue desligada** (R$ 30/dia): a verificação do Welinton só aparece no menu de outros conjuntos depois de aprovada. O anunciante concorrente foi removido do conjunto em rascunho (edição não publicada); falta selecionar o Welinton, publicar e ligar.
+- Próximo passo: quando a verificação sair de "Em análise", selecionar o Welinton no conjunto de VÍDEOS, publicar e ligar a campanha.
