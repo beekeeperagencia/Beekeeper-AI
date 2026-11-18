@@ -44,3 +44,10 @@
 - **IMAGENS publicada** (R$ 20/dia): conjunto e IMG1 a IMG4 com status "Em processamento", gasto R$ 0,00 no momento da checagem. Anunciante conferido no conjunto antes de publicar.
 - **VÍDEOS segue desligada** (R$ 30/dia): a verificação do Welinton só aparece no menu de outros conjuntos depois de aprovada. O anunciante concorrente foi removido do conjunto em rascunho (edição não publicada); falta selecionar o Welinton, publicar e ligar.
 - Próximo passo: quando a verificação sair de "Em análise", selecionar o Welinton no conjunto de VÍDEOS, publicar e ligar a campanha.
+
+## Atualização 18/11/2026 (tarde): as duas campanhas ligadas
+- Jonas pediu para ligar. O Welinton passou a aparecer no menu de anunciante (ainda "Em análise") e foi selecionado no conjunto de VÍDEOS; o anunciante concorrente saiu de vez.
+- **VÍDEOS** (R$ 30/dia): campanha ligada e conjunto republicado com anunciante e pagador Welinton Pereira da Silva. Entre ligar a campanha e publicar a troca do conjunto passaram cerca de 2 minutos, com os anúncios ainda em processamento e gasto R$ 0,00.
+- **IMAGENS** (R$ 20/dia): ligada, anunciante Welinton.
+- Status nas duas: "Veiculação parcial" com aviso "Verificação em análise". A Meta informa que a entrega completa acontece depois que a verificação for concluída.
+- Próximo: conferir em 24 a 48 h se a verificação foi aprovada e se as campanhas saíram de "Veiculação parcial"; testar no celular a mensagem pronta de 1 anúncio de cada campanha; 7 dias sem mexer.
