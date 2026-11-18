@@ -1,5 +1,10 @@
 # Changelog
 
+## 18/11/2026 · Aprova Brasil: roteiro para aplicativo e táxi; exportação da LP
+- Fato novo do Jonas: uso em aplicativo e táxi incluído no plano sem taxa adicional (`oferta.md`, a validar com a Aprova).
+- Roteiro com 3 ganchos, versão de 15 s, mensagens prontas e texto de anúncio: `reports/aprova-brasil/conteudo/2026-11-18_roteiro-aplicativo-e-taxi.md` e Word/PDF em `Desktop/Aprova Brasil/Roteiros/`. Sem marca de aplicativo. Conferência frase a frase: 0 igual a concorrentes; `bk.py revisar`: 0 erro.
+- LP: exportação em HTML de arquivo único e apresentação em PDF/PNG refeita para celular em `Desktop/Aprova Brasil/LP/`. Corrigido no CSS o `.wrap` do celular que zerava o espaço da faixa final e do rodapé.
+
 ## 17/11/2026 · Aprova Brasil: 5 roteiros curtos
 - A partir de 2 roteiros curtos que o Jonas colou como referência de desempenho no segmento: `reports/aprova-brasil/conteudo/2026-11-17_roteiros-curtos-5-videos.md` (prejuízo de 20 mil/100 mil, carro que ia virar dívida com preço por dia, assistência 24h, carro reserva, terceiros até R$ 200 mil). Falas próprias: conferência frase a frase com 0 frase igual (um gancho idêntico foi trocado). Preço por dia de referência: cotação do Celta 2008 (R$ 156,70/mês), a confirmar.
 - Word e PDF em `Desktop/Aprova Brasil/Roteiros/`.

@@ -23,6 +23,10 @@
 
 Mensalidade "média" varia com o rateio. Em peça, só "a partir de" e com confirmação de vigência.
 
+## Uso em aplicativo e táxi
+- Uso do carro em aplicativo de transporte e como táxi pode ser incluído no plano, **sem taxa adicional** [Jonas, 18/11/2026; a validar com a Aprova se vale para todos os planos de carro e se o carro reserva pode ser usado para rodar].
+- Em peça: não citar marca de aplicativo (Uber, 99 etc.).
+
 ## Diferenciais declarados (todos a validar)
 - Sem análise do perfil do condutor: qualquer motorista habilitado.
 - Indenização com base em 100% da Tabela FIPE.
