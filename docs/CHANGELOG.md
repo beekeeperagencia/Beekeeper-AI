@@ -1,5 +1,9 @@
 # Changelog
 
+## 17/11/2026 · Aprova Brasil: 5 roteiros curtos
+- A partir de 2 roteiros curtos que o Jonas colou como referência de desempenho no segmento: `reports/aprova-brasil/conteudo/2026-11-17_roteiros-curtos-5-videos.md` (prejuízo de 20 mil/100 mil, carro que ia virar dívida com preço por dia, assistência 24h, carro reserva, terceiros até R$ 200 mil). Falas próprias: conferência frase a frase com 0 frase igual (um gancho idêntico foi trocado). Preço por dia de referência: cotação do Celta 2008 (R$ 156,70/mês), a confirmar.
+- Word e PDF em `Desktop/Aprova Brasil/Roteiros/`.
+
 ## 17/11/2026 · Aprova Brasil: roteiros v2 (prova real de prejuízo)
 - Jonas pediu o mesmo gancho de prova real de prejuízo usado no segmento (AB-003). Novos 6 roteiros: orçamento de colisão, terceiros (R$ 200 mil, Platinum), incêndio em caso de colisão, guincho e assistência 24h (1.000 km; guincho em colisão sem limite de km 2x/ano), associado real e pergunta no posto. Valores só das propostas da Aprova (F-001); os níveis de R$ 100 mil a R$ 500 mil não constam nas propostas.
 - Checagem de cópia literal: 7,3% de sequências de 7 palavras em comum na 1ª redação, reescrita até 0,1% (um trecho de instrução de cena). `bk.py revisar`: 0 erro.
