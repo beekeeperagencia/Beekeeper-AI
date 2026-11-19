@@ -56,3 +56,8 @@
 - As 2 campanhas e os 7 anúncios estão ligados e aprovados ("Ativo"), mas sem entrega: gasto R$ 0,00.
 - Motivo, lido no Gerenciador: "Falha na verificação" / "Nova verificação necessária: não foi possível verificar as informações fornecidas anteriormente". O anunciante Welinton Pereira da Silva está com "Ação necessária" nos dois conjuntos.
 - Correção: o Welinton refaz a verificação individual (documento e, se pedir, selfie), conferindo se o nome no documento bate exatamente com o informado. Depois de aprovada, a entrega começa sozinha; não precisa religar nada.
+
+## Atualização 19/11/2026 (tarde): nova verificação enviada
+- Jonas e o Wellington enviaram nova verificação individual (CNH-e em PDF). Status "Em análise". A anterior segue como "Falha na verificação"; o país já era Brasil, então não era essa a causa.
+- Troquei o anunciante e pagador nos 2 conjuntos para a verificação nova (Em análise) e publiquei. Nenhuma edição pendente; as duas campanhas seguem ligadas em "Veiculação parcial", gasto R$ 0,00.
+- Se a nova também falhar, plano B em ordem: (1) suporte da Meta pelo chat da Central de Ajuda para Empresas, pedindo o motivo; (2) verificação feita pelo perfil pessoal real do Wellington, com selfie dele; (3) verificação de organização com os dados da associação Maxcar, se ela autorizar.
