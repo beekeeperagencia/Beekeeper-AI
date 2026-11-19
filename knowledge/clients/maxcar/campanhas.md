@@ -62,6 +62,7 @@
 - Bloqueios: "Erro no pagamento" na conta, e falta verificação de anunciante da própria Maxcar (o rascunho de VÍDEOS veio com a verificação de outro cliente, concorrente; trocar antes de ligar).
 - 18/11/2026: IMAGENS publicada com anunciante Welinton Pereira da Silva (verificação individual em análise), anúncios em processamento. VÍDEOS desligada até a verificação ser aprovada. [confirmado 18/11/2026, lido no Gerenciador]
 - 18/11/2026 (tarde): VÍDEOS e IMAGENS ligadas com anunciante Welinton (verificação em análise, "Veiculação parcial"). [confirmado 18/11/2026, lido no Gerenciador]
+- 19/11/2026: verificação do Welinton falhou ("Ação necessária"); anúncios aprovados e ligados, mas sem entrega (R$ 0,00). [confirmado 19/11/2026, lido no Gerenciador]
 - Detalhe e checklist para ligar: `reports/maxcar/2026-11-17_subida-campanhas.md`.
 
 ## Criativos novos (09 e 10/11/2026)

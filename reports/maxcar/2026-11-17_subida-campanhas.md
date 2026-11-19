@@ -51,3 +51,8 @@
 - **IMAGENS** (R$ 20/dia): ligada, anunciante Welinton.
 - Status nas duas: "Veiculação parcial" com aviso "Verificação em análise". A Meta informa que a entrega completa acontece depois que a verificação for concluída.
 - Próximo: conferir em 24 a 48 h se a verificação foi aprovada e se as campanhas saíram de "Veiculação parcial"; testar no celular a mensagem pronta de 1 anúncio de cada campanha; 7 dias sem mexer.
+
+## Atualização 19/11/2026: verificação do anunciante falhou
+- As 2 campanhas e os 7 anúncios estão ligados e aprovados ("Ativo"), mas sem entrega: gasto R$ 0,00.
+- Motivo, lido no Gerenciador: "Falha na verificação" / "Nova verificação necessária: não foi possível verificar as informações fornecidas anteriormente". O anunciante Welinton Pereira da Silva está com "Ação necessária" nos dois conjuntos.
+- Correção: o Welinton refaz a verificação individual (documento e, se pedir, selfie), conferindo se o nome no documento bate exatamente com o informado. Depois de aprovada, a entrega começa sozinha; não precisa religar nada.
