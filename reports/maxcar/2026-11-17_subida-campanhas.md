@@ -61,3 +61,9 @@
 - Jonas e o Wellington enviaram nova verificação individual (CNH-e em PDF). Status "Em análise". A anterior segue como "Falha na verificação"; o país já era Brasil, então não era essa a causa.
 - Troquei o anunciante e pagador nos 2 conjuntos para a verificação nova (Em análise) e publiquei. Nenhuma edição pendente; as duas campanhas seguem ligadas em "Veiculação parcial", gasto R$ 0,00.
 - Se a nova também falhar, plano B em ordem: (1) suporte da Meta pelo chat da Central de Ajuda para Empresas, pedindo o motivo; (2) verificação feita pelo perfil pessoal real do Wellington, com selfie dele; (3) verificação de organização com os dados da associação Maxcar, se ela autorizar.
+
+## Atualização 22/11/2026: segunda verificação também falhou; resposta do suporte
+- As duas verificações individuais do Welinton estão "Falha na verificação" (mesma mensagem genérica). Campanhas ligadas, sem entrega.
+- Suporte da Meta (assistente de IA da Central de Suporte, conta Maxcar – Wellington selecionada), resposta em 22/11/2026: a recusa veio de "um problema de segurança detectado na imagem" do documento; a falha foi marcada como definitiva ("não repetível automaticamente"); e há "uma restrição em sua conta pessoal desde 31 de outubro de 2026" (perfil do Jonas, de onde as duas verificações foram enviadas). [a validar: resposta de assistente automático]
+- Pedido de transferência para especialista: o assistente respondeu "Não consigo ajudar com isso". Nenhum caso aberto.
+- Caminho: verificação feita pelo próprio Wellington, logado no perfil dele (já tem acesso total ao portfólio), com foto da CNH física tirada na hora, não PDF nem imagem; selfie dele. Em paralelo, Jonas confere a restrição do perfil pessoal em Qualidade da conta.
