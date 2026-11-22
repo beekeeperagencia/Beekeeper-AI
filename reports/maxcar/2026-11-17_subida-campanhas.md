@@ -64,6 +64,6 @@
 
 ## Atualização 22/11/2026: segunda verificação também falhou; resposta do suporte
 - As duas verificações individuais do Welinton estão "Falha na verificação" (mesma mensagem genérica). Campanhas ligadas, sem entrega.
-- Suporte da Meta (assistente de IA da Central de Suporte, conta Maxcar – Wellington selecionada), resposta em 22/11/2026: a recusa veio de "um problema de segurança detectado na imagem" do documento; a falha foi marcada como definitiva ("não repetível automaticamente"); e há "uma restrição em sua conta pessoal desde 31 de outubro de 2026" (perfil do Jonas, de onde as duas verificações foram enviadas). [a validar: resposta de assistente automático]
+- Suporte da Meta (assistente de IA da Central de Suporte, conta Maxcar Wellington selecionada), resposta em 22/11/2026: a recusa veio de "um problema de segurança detectado na imagem" do documento; a falha foi marcada como definitiva ("não repetível automaticamente"); e há "uma restrição em sua conta pessoal desde 31 de outubro de 2026" (perfil do Jonas, de onde as duas verificações foram enviadas). [a validar: resposta de assistente automático]
 - Pedido de transferência para especialista: o assistente respondeu "Não consigo ajudar com isso". Nenhum caso aberto.
 - Caminho: verificação feita pelo próprio Wellington, logado no perfil dele (já tem acesso total ao portfólio), com foto da CNH física tirada na hora, não PDF nem imagem; selfie dele. Em paralelo, Jonas confere a restrição do perfil pessoal em Qualidade da conta.
