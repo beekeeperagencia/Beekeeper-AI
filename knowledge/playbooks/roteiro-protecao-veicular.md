@@ -27,6 +27,27 @@ Usar a família; a execução (cena, objeto, frase, número) precisa ser própri
 - Sempre WhatsApp. Mensagem pré-preenchida diferente por vídeo, com uma palavra-chave que vira etiqueta de origem no atendimento.
 - O roteiro lista o que confirmar com o cliente antes de gravar. Item não confirmado sai da fala.
 
+## Padrões de campanha que vendem no segmento (25/11/2026)
+> Origem: leitura das campanhas de um cliente do segmento em nov/2026, a pedido do Jonas (25/11/2026). Anonimizado: só formato, estrutura e medição. Nenhum número, frase, cena ou criativo. · Status: a validar (aguarda aprovação do Jonas)
+
+**No vídeo**
+- **Tarja de WhatsApp na tela do primeiro ao último frame** (informado pelo Jonas): quase ninguém assiste até o fim, então o pedido de contato não pode esperar o fechamento.
+- **Texto chamativo escrito na tela logo no início**, reforçando o gancho falado. Quem assiste sem som entende a dor em 1 segundo.
+- O gancho segura; o que cai com o tempo é o clique. Criativo novo é o que reabre o público, não aumentar verba.
+- **Prova visual de prejuízo** foi o conceito que mais gerou venda.
+- **Um benefício concreto por vídeo** (algo que o associado usa na prática) gerou orçamento barato. Benefício só entra com confirmação do cliente.
+
+**Na estrutura**
+- Uma campanha principal estável, que não é editada sem o Jonas, e um **conjunto de teste** separado, com verba pequena, para criativos novos.
+- Quando um criativo puxa quase toda a verba, os que vendem ficam sem entrega. Separar quem vende em conjunto próprio.
+- Quando o criativo forte enfraquece, a entrega escorre para posicionamentos que não convertem. Olhar posicionamento toda semana.
+- Regra de pausa do teste definida antes de subir (gasto mínimo, zero conversa e CTR de link baixo). Nunca pausar o criativo que mais vende só pelo custo por conversa.
+
+**Na medição**
+- **Mensagem pronta diferente por anúncio**, com palavra-chave única. Mensagem genérica derruba a taxa clique → mensagem.
+- O consultor etiqueta a origem e a etapa (conversa, orçamento, vistoria, venda) e a decisão sai do **cruzamento anúncio × CRM**: custo por orçamento e por venda, não por conversa.
+- Venda enviada de volta ao Meta como evento offline ajuda a leitura. Otimizar de verdade pela venda depende de integração com o ID do clique.
+
 ## Compliance
 - Nunca descrever o produto com os termos proibidos da compliance-matrix. Negar ("não é ...") só se o Jonas aprovar para o cliente.
 - Benefício e valor só com vigência confirmada. Mensalidade sempre "a partir de".
