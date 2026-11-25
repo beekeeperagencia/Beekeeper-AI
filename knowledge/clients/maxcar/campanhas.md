@@ -64,6 +64,7 @@
 - 18/11/2026 (tarde): VÍDEOS e IMAGENS ligadas com anunciante Welinton (verificação em análise, "Veiculação parcial"). [confirmado 18/11/2026, lido no Gerenciador]
 - 19/11/2026: verificação do Welinton falhou ("Ação necessária"); anúncios aprovados e ligados, mas sem entrega (R$ 0,00). [confirmado 19/11/2026, lido no Gerenciador]
 - 19/11/2026 (tarde): nova verificação enviada (Em análise) e já aplicada nos 2 conjuntos. [confirmado 19/11/2026, lido no Gerenciador]
+- 25/11/2026: verificação do Wellington aprovada (feita pelo perfil dele) e aplicada nos 2 conjuntos; VÍDEOS e IMAGENS "Ativo". [confirmado 25/11/2026, lido no Gerenciador]
 - Detalhe e checklist para ligar: `reports/maxcar/2026-11-17_subida-campanhas.md`.
 
 ## Criativos novos (09 e 10/11/2026)

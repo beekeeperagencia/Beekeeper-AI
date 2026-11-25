@@ -67,3 +67,9 @@
 - Suporte da Meta (assistente de IA da Central de Suporte, conta Maxcar Wellington selecionada), resposta em 22/11/2026: a recusa veio de "um problema de segurança detectado na imagem" do documento; a falha foi marcada como definitiva ("não repetível automaticamente"); e há "uma restrição em sua conta pessoal desde 31 de outubro de 2026" (perfil do Jonas, de onde as duas verificações foram enviadas). [a validar: resposta de assistente automático]
 - Pedido de transferência para especialista: o assistente respondeu "Não consigo ajudar com isso". Nenhum caso aberto.
 - Caminho: verificação feita pelo próprio Wellington, logado no perfil dele (já tem acesso total ao portfólio), com foto da CNH física tirada na hora, não PDF nem imagem; selfie dele. Em paralelo, Jonas confere a restrição do perfil pessoal em Qualidade da conta.
+
+## Atualização 25/11/2026: verificação aprovada, campanhas no ar
+- O Wellington fez a verificação individual pelo próprio perfil, com foto da CNH física e selfie. No menu de anunciante apareceu "Wellington Pereira da Silva" com status "Concluído".
+- Selecionei essa verificação como anunciante e pagador nos 2 conjuntos e publiquei. Status dos conjuntos: "Ativo" (saíram de "Veiculação parcial"). Nenhuma edição pendente. [confirmado 25/11/2026, lido no Gerenciador]
+- Lição: a verificação individual precisa ser enviada pela própria pessoa, do perfil dela, com foto do documento físico tirada na hora. Envio por terceiro ou com PDF/imagem falhou duas vezes.
+- Próximo: conferir entrega e primeiras conversas em 24 h; testar a mensagem pronta no celular; 7 dias sem mexer.
