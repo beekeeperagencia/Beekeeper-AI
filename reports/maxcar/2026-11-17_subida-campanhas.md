@@ -73,3 +73,12 @@
 - Selecionei essa verificação como anunciante e pagador nos 2 conjuntos e publiquei. Status dos conjuntos: "Ativo" (saíram de "Veiculação parcial"). Nenhuma edição pendente. [confirmado 25/11/2026, lido no Gerenciador]
 - Lição: a verificação individual precisa ser enviada pela própria pessoa, do perfil dela, com foto do documento físico tirada na hora. Envio por terceiro ou com PDF/imagem falhou duas vezes.
 - Próximo: conferir entrega e primeiras conversas em 24 h; testar a mensagem pronta no celular; 7 dias sem mexer.
+
+## Atualização 25/11/2026: vídeos v2 no ar (padrão do segmento)
+- Os 3 vídeos foram reeditados a partir dos originais (script `inbox/maxcar-video-edit/editar2.sh`):
+  - **Tarja "Mande a placa no WhatsApp"**, nas cores da Maxcar (azul #0336E0, borda branca, ícone de conversa verde), do primeiro ao último frame.
+  - **Gancho escrito no topo** nos 3 primeiros segundos.
+  - Posição de cada camada mapeada quadro a quadro para não cobrir legenda nem cabeça: V1 com tarja em y 1044 a 1152, V2 em 1194 a 1302, V3 em 1114 a 1222, gancho de 280 a 505.
+- Ganchos: V1 "Bateu o carro sem proteção veicular? O conserto sai todo do seu bolso."; V2 "Negaram proteção pro seu carro por causa do nome? Na MAXCAR não tem consulta ao SPC."; V3 "Bateu o carro e ninguém resolve? Proteção veicular sem burocracia." O revisor alertou para "sem burocracia" (a frase é dita pela própria consultora no vídeo). [a validar com o Jonas]
+- Trocados nos anúncios V1, V2 e V3: 9:16 como mídia principal e 4:5 no "Retrato" (feed), aprimoramentos e mídias de IA da Meta desligados. Publicado; status "Em processamento" (nova análise da Meta).
+- Arquivos: `inbox/maxcar-video-edit/v2/` e cópia em `Desktop/MAXCAR/Vídeos/Editados - nov 2026/v2 - tarja e gancho - 25nov/`.
