@@ -91,3 +91,12 @@
 - A programação 8h às 21h saiu: a Meta recusou "divisão do dia" com orçamento diário na campanha nova. Rodam 24 h.
 - Campanhas de Vendas ("MAXCAR - CTWA - VIDEOS - R$30 - nov26" e "MAXCAR - CTWA - IMAGENS - R$20 - nov26") pausadas no mesmo momento. Gasto delas no dia: cerca de R$ 16.
 - Status ao fim: 2 campanhas de Leads ativas, 7 anúncios "Ativo / em análise" (IN_PROCESS). [confirmado 25/11/2026, lido pelo conector Meta Ads]
+
+## Atualização 25/11/2026: horário das 8h às 21h com R$ 50/dia (MX-005)
+- Pedido do Jonas: limitar horário e manter R$ 50/dia. A Meta só aceita horário com orçamento total, e o tipo de orçamento não muda em campanha publicada. Por isso foram criadas 2 campanhas novas pelo conector oficial da Meta:
+  - "MAXCAR - CTWA - LEADS - VIDEOS - R$900 ate 25dez - 8h21h": orçamento total de R$ 900 até 25/12/2026 (cerca de R$ 30/dia), V1, V2 e V3 v2.
+  - "MAXCAR - CTWA - LEADS - IMAGENS - R$600 ate 25dez - 8h21h": orçamento total de R$ 600 até 25/12/2026 (cerca de R$ 20/dia), IMG1 a IMG4.
+  - Em ambas: objetivo Leads, destino WhatsApp, Goiás, 23 a 64, Advantage+, anunciante e pagador Wellington, programação das 8h às 21h todos os dias (fuso da conta).
+- As novas foram publicadas e conferidas antes de pausar as de orçamento diário, para não ficar sem anúncio no ar.
+- Status ao fim: só as 2 campanhas de 8h às 21h ativas, 7 anúncios ativos; as 2 de orçamento diário pausadas. [confirmado 25/11/2026, lido pelo conector Meta Ads]
+- Atenção: o gasto diário varia um pouco em torno de R$ 50, porque a Meta distribui o total no período. Em 25/12 as campanhas param sozinhas; estender a data antes disso se o resultado for bom.
