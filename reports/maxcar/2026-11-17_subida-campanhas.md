@@ -82,3 +82,12 @@
 - Ganchos: V1 "Bateu o carro sem proteção veicular? O conserto sai todo do seu bolso."; V2 "Negaram proteção pro seu carro por causa do nome? Na MAXCAR não tem consulta ao SPC."; V3 "Bateu o carro e ninguém resolve? Proteção veicular sem burocracia." O revisor alertou para "sem burocracia" (a frase é dita pela própria consultora no vídeo). [a validar com o Jonas]
 - Trocados nos anúncios V1, V2 e V3: 9:16 como mídia principal e 4:5 no "Retrato" (feed), aprimoramentos e mídias de IA da Meta desligados. Publicado; status "Em processamento" (nova análise da Meta).
 - Arquivos: `inbox/maxcar-video-edit/v2/` e cópia em `Desktop/MAXCAR/Vídeos/Editados - nov 2026/v2 - tarja e gancho - 25nov/`.
+
+## Atualização 25/11/2026: troca para objetivo Leads (MX-004)
+- Novas, criadas pelo conector oficial da Meta (o Chrome estava desconectado):
+  - "MAXCAR - CTWA - LEADS - VIDEOS - R$30 - nov26": V1, V2 e V3 com os vídeos v2.
+  - "MAXCAR - CTWA - LEADS - IMAGENS - R$20 - nov26": IMG1 a IMG4.
+  - Em ambas: objetivo Leads, destino WhatsApp, otimização por conversas, Goiás, 23 a 64, Advantage+ público e posicionamentos, anunciante e pagador Wellington (verificação VERIFIED). Mesmos criativos e mensagens prontas.
+- A programação 8h às 21h saiu: a Meta recusou "divisão do dia" com orçamento diário na campanha nova. Rodam 24 h.
+- Campanhas de Vendas ("MAXCAR - CTWA - VIDEOS - R$30 - nov26" e "MAXCAR - CTWA - IMAGENS - R$20 - nov26") pausadas no mesmo momento. Gasto delas no dia: cerca de R$ 16.
+- Status ao fim: 2 campanhas de Leads ativas, 7 anúncios "Ativo / em análise" (IN_PROCESS). [confirmado 25/11/2026, lido pelo conector Meta Ads]

@@ -3,6 +3,12 @@
 > Formato: `templates/decisao.md`. Mais recente no topo.
 > Origem: relatório de 09/11/2026 (F-006). Registradas em 12/11/2026; status histórico até o Jonas confirmar.
 
+### MX-004 · 25/11/2026 · Campanhas trocadas de Vendas para Leads
+- **Decisão:** as 2 campanhas passam a usar o objetivo **Leads**, com destino WhatsApp e otimização por conversas. Como o objetivo de campanha publicada não muda, foram criadas "MAXCAR - CTWA - LEADS - VIDEOS - R$30 - nov26" e "MAXCAR - CTWA - LEADS - IMAGENS - R$20 - nov26", com os mesmos 7 anúncios, público (Goiás, 23 a 64, Advantage+) e anunciante (Wellington). As 2 de Vendas foram pausadas.
+- **Motivo:** padrão do segmento (MX-001): a campanha de Leads com destino WhatsApp é a que trouxe venda; a de Vendas foi pausada por custo alto. Custo da troca: as campanhas tinham ligado no mesmo dia (cerca de R$ 16 gastos).
+- **Efeito colateral:** a Meta não aceita programação de horário com orçamento diário em campanha nova. Os anúncios rodam o dia todo; a faixa das 8h às 21h saiu.
+- **Quem decidiu:** Jonas ("vamos mudar as campanhas para LEADS, urgente!", 25/11/2026).
+
 ### MX-003 · 09/11/2026 · Duas campanhas (imagens e vídeos) de R$ 25/dia, foco em carro
 - **Decisão:** separar imagens e vídeos em 2 campanhas de R$ 25/dia cada; moto só junto com carro.
 - **Alternativa considerada:** um conjunto único de R$ 50/dia (proposta do Claude), com aprendizado mais rápido.
