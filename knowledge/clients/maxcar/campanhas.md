@@ -68,6 +68,7 @@
 - 25/11/2026: vídeos v2 no ar (tarja de WhatsApp do 1º ao último frame nas cores da marca + gancho escrito nos 3 primeiros segundos), 9:16 e 4:5. [confirmado 25/11/2026, lido no Gerenciador]
 - 25/11/2026: campanhas trocadas para objetivo Leads (MX-004): LEADS VÍDEOS R$ 30 e LEADS IMAGENS R$ 20 ativas, as de Vendas pausadas; programação de horário removida. [confirmado 25/11/2026, lido pelo conector Meta Ads]
 - 25/11/2026: horário das 8h às 21h de volta (MX-005): LEADS VÍDEOS R$ 900 e LEADS IMAGENS R$ 600 de orçamento total até 25/12/2026 (R$ 50/dia), 7 anúncios ativos; as de orçamento diário pausadas. [confirmado 25/11/2026, lido pelo conector Meta Ads]
+- 30/11/2026: análise de lead caro e sem orçamento (R$ 41,40 por conversa desde 17/11, 4 de 5 leads sem resposta, nenhum orçamento); mudanças aguardam o Jonas: `reports/maxcar/2026-11-30_analise-lead-caro-sem-orcamento.md`.
 - Detalhe e checklist para ligar: `reports/maxcar/2026-11-17_subida-campanhas.md`.
 
 ## Criativos novos (09 e 10/11/2026)
