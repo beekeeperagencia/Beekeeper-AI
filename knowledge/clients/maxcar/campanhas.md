@@ -76,3 +76,4 @@
 - 6 artes em feed e stories: perda total, quanto custa, proteção da moto, danos a terceiros (subir primeiro); 13 anos e o que ampara (reposição). Editáveis em HTML em `Desktop/MAXCAR/Artes Meta Ads - nov 2026/_editaveis/`.
 - Roteiros de vídeo: orçamento da funilaria, terceiros, quanto custa de verdade, moto (`reports/maxcar/2026-11-10_roteiros-video.md` e `reports/maxcar/roteiros/`).
 - Textos dos anúncios: `reports/maxcar/2026-11-09_textos-anuncios.md`.
+- Roteiros de gravação v2 (30/11/2026, revisados em 01/12): funilaria, quanto custa, carro reserva, quem bate sem proteção, carro com mais de 10 anos, com 3 ganchos e versão de 15 s cada. Aguardam o Jonas e 8 confirmações do Wellington: `reports/maxcar/conteudo/2026-11-30_roteiros-gravacao-v2.md`. Sobem depois de 07/12 num conjunto de teste separado (MX-006).
