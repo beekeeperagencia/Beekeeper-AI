@@ -169,3 +169,20 @@ Os criativos chamam menos clique que os de anunciantes parecidos. É sinal de pr
 - 30% das conversas com orçamento enviado.
 - Pelo menos 1 vistoria.
 - Se o custo cair e o orçamento continuar zero, o problema é atendimento ou oferta, não mídia. Aí o próximo dinheiro vai para o teste de formulário, não para mais verba.
+
+## 8. O que o cliente do segmento com orçamento diário faz diferente (padrões, 30/11/2026)
+> Origem: leitura da base de um cliente do segmento, feita por agente separado, a pedido do Jonas (30/11/2026, decisão MX-001). Só padrão: nenhum nome, número, oferta específica, texto ou criativo veio para cá. Não houve leitura ao vivo da conta dele. · Status: a validar
+
+| Padrão que gera orçamento todo dia | Maxcar hoje |
+|---|---|
+| Anúncio leva direto ao WhatsApp, com mensagem pronta por anúncio que já pede cotação | Tem |
+| Produto cotável só com o veículo, sem análise de perfil; primeira resposta pede um dado só | Tem (sem SPC, boas-vindas pede a placa) |
+| Consultor responde em poucos minutos e manda o valor para todo mundo que mandou o carro; "orçamento enviado" etiquetado na hora | **Não tem.** Tempo de resposta não disponível, 4 de 5 sem resposta, sem etiquetas |
+| Uma campanha principal estável, nunca recriada, gastando a verba cheia todo dia; criativo novo só num conjunto de teste separado | **Não tem.** Criada 3 vezes em 8 dias, verba dividida |
+| Vídeo com porta-voz desde o primeiro frame, tarja de WhatsApp o tempo todo, prova de prejuízo ou um benefício por vídeo | Parcial: tarja e gancho sim; benefício por vídeo e porta-voz consultor não |
+| Arte estática quase não gera conversa | Confirmado aqui: imagens sem conversa desde 27/11 |
+| Entrada barata para pedir cotação (adesão baixa ou zero, condição com prazo, "a partir de" alinhado à tabela real) | Filiação de R$ 250 a R$ 600 nas cotações de outubro; sem condição com prazo |
+
+**Conclusão:** a diferença está em 2 itens que não são mídia (resposta em minutos com valor enviado e entrada barata) e em 1 de gestão (parar de recriar campanha). Copiar a mídia sem os 2 primeiros não traz orçamento diário.
+
+**Cuidado:** no cliente do segmento, orçamento diário não virou venda diária; a etapa orçamento → venda caiu enquanto os orçamentos subiam, e preço anunciado abaixo do real inflou orçamento sem venda. Medir a Maxcar até a venda, não até o orçamento.
