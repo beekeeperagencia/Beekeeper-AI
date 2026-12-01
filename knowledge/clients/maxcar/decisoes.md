@@ -3,6 +3,12 @@
 > Formato: `templates/decisao.md`. Mais recente no topo.
 > Origem: relatório de 09/11/2026 (F-006). Registradas em 12/11/2026; status histórico até o Jonas confirmar.
 
+### MX-006 · 30/11/2026 · Uma campanha principal: imagens pausadas, verba nos vídeos
+- **Decisão:** a campanha de vídeos vira a principal ("MAXCAR - CTWA - LEADS - PRINCIPAL - R$1378 ate 25dez - 8h21h"), com orçamento total de R$ 900 para R$ 1.378 até 25/12/2026 (cerca de R$ 47/dia; o total do período fica em R$ 1.500 somando os R$ 122,04 já gastos nas imagens). Entrou a IMG4 (Sem SPC) no conjunto; V2 pausado; Status do WhatsApp e Audience Network tirados (só Facebook e Instagram). A campanha de IMAGENS foi pausada. Horário das 8h às 21h e anunciante (Wellington) mantidos.
+- **Motivo:** custo por conversa de R$ 41,81 (25 a 30/11), imagens sem conversa desde 27/11 e verba dividida em 2 conjuntos com pouco sinal. Análise em `reports/maxcar/2026-11-30_analise-lead-caro-sem-orcamento.md`.
+- **Regra a seguir:** 7 dias sem mexer (até 07/12/2026). Criativo novo entra num conjunto de teste separado, sem recriar a campanha principal.
+- **Quem decidiu:** Jonas ("pode fazer", 30/11/2026).
+
 ### MX-005 · 25/11/2026 · Horário das 8h às 21h com orçamento total (R$ 50/dia)
 - **Decisão:** a veiculação volta a ficar limitada às 8h às 21h, todos os dias. Como a Meta só aceita horário com orçamento total, e o tipo de orçamento não muda em campanha publicada, foram criadas "MAXCAR - CTWA - LEADS - VIDEOS - R$900 ate 25dez - 8h21h" e "MAXCAR - CTWA - LEADS - IMAGENS - R$600 ate 25dez - 8h21h": orçamento total de R$ 900 e R$ 600 até 25/12/2026 (cerca de R$ 30 + R$ 20 por dia, R$ 50/dia no total), com os mesmos 7 anúncios, público, objetivo Leads e anunciante (Wellington). As 2 de orçamento diário (MX-004) foram pausadas depois que as novas ficaram ativas.
 - **Motivo:** o Jonas pediu para limitar o horário e manter R$ 50/dia. Fora do horário o consultor não responde, e a conversa esfria.
