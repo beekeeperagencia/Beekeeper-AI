@@ -33,9 +33,10 @@ No dia a dia, use a nuvem. Use o Remote Control quando precisar de arquivo que s
 - Financeiro e contratos da agência não ficam nesta base, de propósito.
 
 ## Como o seu trabalho volta para o Jonas
-- Na nuvem, o que você mudar nos arquivos vai para uma **branch** no GitHub (uma versão paralela). O Jonas confere e junta na base principal.
-- No fim do dia, em cada conversa que mexeu em algo, cole o prompt "Fim do dia" de `docs/prompts-por-cliente.md`. Assim o histórico do cliente fica em dia para a próxima pessoa.
-- Entregas (textos, roteiros, relatórios) ficam em `reports/<cliente>/`.
+- No fim do dia, em cada conversa que mexeu em algo, cole o prompt "Fim do dia" de `docs/prompts-por-cliente.md`. O Claude atualiza o histórico do cliente e envia ao GitHub.
+- O notebook do Jonas tem um mensageiro automático que roda a cada 2 horas, das 8h às 20h. Ele junta o que você enviou na base dele e manda para o GitHub o que mudou lá. Você não precisa fazer nada além do "Fim do dia".
+- Se o notebook estiver desligado, as suas mudanças esperam no GitHub e entram quando ele ligar.
+- Entregas (textos, roteiros, relatórios) ficam em `reports/<cliente>/`. As imagens dos relatórios ficam só no notebook.
 
 ## O que o iPad não faz
 - Abrir os arquivos do Desktop do notebook: sites, vídeos em 4K, Remotion, Whisper. Para isso, use o Remote Control ou peça ao Jonas.

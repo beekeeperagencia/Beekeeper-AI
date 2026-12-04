@@ -213,3 +213,9 @@ Acumulado por vídeo no LEADS (até 11/11): Vídeo 4 R$ 450,53 e 22 conversas (R
   - Atualiza todo dia às 8h pela tarefa agendada `agsmb-relatorio-diario-ezchat`. Só lê o EzChat, nunca envia nada. Só roda com o app Claude aberto e o computador ligado.
   - Coletor: `Desktop\AGSMB\Relatorios\EzChat\coletor-relatorio.js`. Dados em `Relatorios\EzChat\dados\`. Log em `Relatorios\EzChat\relatorio-log.md`.
   - Primeira foto (03/12, 23h33): 91 abertas no Ads (Sely 73, Alessandra 7, fila 5, Weslanny 4, Paulo 1, Leandro 1). 79 sem resposta, 5 com atraso de 30 min. No dia 03/12: 13 conversas, 5 finalizadas.
+- 04/12/2026 (histórico, pedido do Jonas): o canal WhatsApp "Agsmb Ads - 62 9436-7198" no EzChat (Canais > WhatsApp > Meta Oficial) estava sem imagem de perfil. Foi colocada a logo da AGSMB em quadrado branco de 640x640 (arquivo `Desktop\AGSMB\Relatorios\EzChat\perfil-whatsapp-ads.png`). Só esse canal foi alterado; os outros dois números não foram tocados.
+- 04/12/2026 (histórico, pedido do Jonas): **etiquetas da Sely devolvidas no EzChat.** Das 77 conversas abertas dela no Ads, 71 estavam sem etiqueta de etapa, só com "Atraso 1H+".
+  - **Causa:** quando o cliente volta, por exemplo pela retomada em massa de 03/12 ou porque escreveu de novo, o EzChat abre uma conversa nova. A etiqueta fica na conversa antiga, já finalizada.
+  - **Correção (feita pela API do próprio EzChat, só nas conversas da Sely):** cada conversa recebeu a etapa que o cliente tinha antes. Quem estava Perdido e voltou ficou na última etapa ativa, e quem não tinha histórico ficou como Novo Lead. As etiquetas de atraso foram mantidas.
+  - **Resultado:** 71 conversas. 35 ficaram com Orçamento Enviado, 29 com Novo Lead, 5 com Fechado e 2 com Aguardando Vistoria. Conferido: 0 conversas abertas da Sely sem etapa.
+  - **Atenção:** o problema volta a cada nova conversa de cliente antigo. A atendente precisa etiquetar de novo ao puxar, ou a correção precisa ser repetida.

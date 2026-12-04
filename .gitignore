@@ -34,3 +34,12 @@ desktop.ini
 
 # Bibliotecas instaladas (reinstalar com npm install na pasta do script)
 node_modules/
+
+# Imagens de relatório: ficam só no notebook (o GitHub guarda todas as versões; texto vai)
+reports/**/*.png
+reports/**/*.jpg
+reports/**/*.jpeg
+reports/**/*.webp
+
+# Aviso do mensageiro de sincronia (local)
+SINCRONIA-AVISO.txt

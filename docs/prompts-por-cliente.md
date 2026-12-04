@@ -155,5 +155,5 @@ Nada externo (posts, anúncios, mensagens) sem aprovação do Jonas.
 
 ## Fim do dia (em cada conversa de cliente que mexeu em algo)
 ```
-Antes de eu fechar: atualize knowledge/clients/<slug>/historico-conversas.md com o que fizemos hoje (data, entregas, decisões, pendências), sem senha, token ou nome de lead. Depois faça o commit com uma mensagem curta em português.
+Antes de eu fechar: atualize knowledge/clients/<slug>/historico-conversas.md com o que fizemos hoje (data, entregas, decisões, pendências), sem senha, token ou nome de lead. Depois faça o commit com uma mensagem curta em português e envie (push) para o GitHub.
 ```

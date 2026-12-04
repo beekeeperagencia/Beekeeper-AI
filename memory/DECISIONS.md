@@ -8,6 +8,7 @@
   - Continua fora do GitHub, pelo `.gitignore`: `inbox/`, `logs/`, `node_modules/`, segredos e `.claude/settings.local.json`. Financeiro e contratos seguem em `Beekeeper-Privado`, fora do workspace.
   - No notebook, o hook `guarda_shell` continua bloqueando `git push` do Claude (D-003): o envio daqui segue manual ou com aprovação explícita do Jonas.
   - Na nuvem os hooks chamam `py -3`, que não existe lá, e por isso não rodam. Decisão pendente: deixar assim ou adaptar os hooks e liberar push só de branch.
+  - 04/12: o Jonas aprovou o mensageiro automático (`scripts/sincronizar/sincronizar.ps1`, Agendador do Windows): ele faz o envio da `main`, não o Claude.
 - **Quem decidiu:** Jonas (criou o repositório e mandou o endereço, 04/12/2026). Registro feito pelo Claude.
 - **Critério de revisão:** se a Letícia ganhar conta própria (plano Team), dar acesso ao repositório pelo GitHub dela e revisar quem pode juntar na `main`.
 

@@ -34,6 +34,20 @@ Padrão visto nas artes: fundo azul-marinho, amarelo para o que importa, branco 
 - Arte de aviso (Semana Santa): fundo azul, cartão amarelo e branco com linhas em pílula, logo em retângulo azul.
 - Reels de 23/11/2026: 1080x1920 (9:16), narração, legenda queimada, só imagens reais dos vídeos 4K de maio.
 
+## Modelo de arte atual (padrão do Jonas, enviado em 04/12/2026)
+> Origem: Jonas, no chat de 04/12/2026: "esses são os últimos modelos de arte que criei para Center Pet, lembre-se desses layouts". É o padrão para as próximas artes de feed (produto e conteúdo educativo). As duas artes (escova dental descartável e vermífugo para cães) foram enviadas no chat; o Jonas pediu para não guardar os arquivos em pasta, então o modelo fica só descrito aqui.
+
+- Formato: feed 4:5 (1080x1350).
+- Fundo: foto real da loja (prateleiras), desfocada. Em primeiro plano, mão segurando o produto real, nítido e grande, ocupando o centro e a parte de baixo da arte (escova dental descartável Animalíssimo; vermífugo Totalis mini, Biovet).
+- Bloco do título, canto superior esquerdo: forma curva em azul-marinho/royal que desce do topo. Título enorme em sans geométrica pesada (estilo Montserrat ExtraBold), quebrado em linhas branco + amarelo ("Você cuida dos dentes / do seu pet?"; "Vermífugo / para cães"). Abaixo do título, um traço amarelo curvo, tipo pincelada, como sublinhado.
+- Subtítulo: branco, 4 a 5 linhas curtas, tom educativo (por que usar, cuidado com o pet). Sem preço.
+- Logo, canto superior direito: "CENTER PetFeliz" sobre onda azul (Pet branco, Feliz na caixa amarela). Na arte do vermífugo, com @CENTER.PETFELIZGO e ícones das redes.
+- Rodapé: pílula amarela de cantos bem arredondados, ícone de pin de localização azul-marinho, divisória vertical e texto azul-marinho em negrito. Duas versões:
+  - Curta: "Visite nossa loja • Goiânia - GO • (62) 9 9639-4443".
+  - Completa: endereço "Av. Laurício Pedro Rasmussen Qd. 06, Lt. 15 • Setor Morais" + ícone do WhatsApp e (62) 99639-4443.
+- Borda inferior: curva azul com linha amarela.
+- Regra de uso: um produto por arte, foto real (nada de banco ou IA), título em pergunta ou nome do produto, texto sem travessão e sem exclamação em excesso, telefone e endereço sempre iguais ao NAP do cadastro.
+
 ## Fotos boas para usar (todas reais)
 - Banco do site: `Desktop/Center Pet Feliz/site/public/img/` (webp e jpg, alt já escritos): loja e corredor (`loja-pet-shop-setor-morais-goiania`, `corredor-pet-shop-setor-morais-goiania`), banho de shih tzu (chuveiro, escova, topete, laços, pelo separado, depois do banho), cachorro de pelo preto no banho, ração a granel, rações, petiscos a granel, higiene, brinquedos, coleiras e guias, caixa de transporte, areia, farmácia veterinária.
 - Fotos prontas em 4:3 para o Perfil do Google: `site/docs/gmn-fotos/` (20 fotos) e `site/docs/gmn-perfil-fotos/` (8 fotos).

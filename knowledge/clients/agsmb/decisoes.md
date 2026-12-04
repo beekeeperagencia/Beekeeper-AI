@@ -3,6 +3,15 @@
 > Formato: `templates/decisao.md`. Mais recente no topo.
 > Origem: prompt do relatório das 8h e relatórios de nov/2026 (F-007, F-008). Registradas em 12/11/2026; status histórico até o Jonas confirmar.
 
+### AG-013 · 04/12/2026 · Vídeo 4 ganha conjunto próprio em 10/12; remarketing fica para depois
+- **Decisão:** em 10/12 (3 dias depois da Rodada 2), criar um conjunto novo só com o Vídeo 4, com R$ 7/dia, na campanha TESTE 4 IMAGENS. O conjunto usa o mesmo público GO/DF 25-64 e um anúncio novo com o criativo do Vídeo 4. A verba sai do TESTE IMG (de R$ 25 para R$ 18). O total continua R$ 70 e a divisão fica em 69/31.
+  - O LEADS não é tocado: o Vídeo 4 original segue lá, sem edição.
+  - O remarketing (CRM 180d + quem mandou mensagem + quem viu os vídeos) fica para cerca de 21/12, decidido com os dados de etiquetas do EzChat.
+  - Lookalike também fica para depois: só quando houver pelo menos 100 associados fechados para usar como base.
+- **Motivo:** nos 7 dias até 03/12, o Meta deu só R$ 7,50 ao Vídeo 4 dentro do LEADS (o IG03 levou R$ 118), e o Vídeo 4 é o anúncio que mais vendeu (4 vendas). Quem já tem orçamento é retomado de graça pela mensagem de retomada do EzChat, por isso pagar remarketing agora rende pouco. O gargalo é o fechamento (30% em outubro, 5% em novembro), não o custo da conversa.
+- **Leitura:** 17/12, por orçamentos e vendas (etiquetas do EzChat), não por custo da conversa.
+- **Quem decidiu:** Jonas ("Sim, troca", 04/12).
+
 ### AG-012 · 30/11/2026 · Vídeo 1 (R$ 2,00 por dia) trocado pelo Reel de R$ 79,90 na LEADS
 - **Decisão:** na LEADS, o Vídeo 1 foi pausado (anúncio 120251292486260239, não apagado) e entrou o Reel "planos a partir de R$ 79,90" do @associacaogoiana (27/11) como publicação existente.
   - Anúncio IG03: 120252129986000239.

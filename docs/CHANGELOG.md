@@ -1,5 +1,10 @@
 # Changelog
 
+## 04/12/2026 · Mensageiro automático com o GitHub
+- `scripts/sincronizar/sincronizar.ps1`, no Agendador de Tarefas do Windows a cada 2 h (8h às 20h), sem usar o Claude: commit do notebook, junta a main e as branches da nuvem, verificação de higiene e envio. Em conflito ou problema, para sem apagar nada e grava `SINCRONIA-AVISO.txt`. Registro em `logs/sincronia.log`.
+- Imagens de `reports/` saem do GitHub (ficam só no notebook) para o repositório não crescer.
+- Prompt "Fim do dia" agora envia ao GitHub. Aprovado pelo Jonas em 04/12/2026.
+
 ## 03/12/2026 · Base pronta para trabalhar fora do notebook (iPad da Letícia)
 - `historico-conversas.md` em 13 clientes e na Beekeeper: resumo das conversas do Jonas no Claude Code até 03/12 (linha do tempo, decisões, reprovações, rotinas, pendências), sem senha, token, nome de lead ou valor cobrado pela agência. Projetos sem cadastro: `knowledge/clients/beekeeper/projetos-avulsos.md`.
 - `knowledge/agency/preferencias-jonas.md`: preferências de trabalho que estavam só na memória do Claude Code do notebook.
