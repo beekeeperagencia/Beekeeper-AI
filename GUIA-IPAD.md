@@ -18,7 +18,9 @@ Comece por:
 | Pastas do Desktop (sites, vídeos, Remotion) | não | sim |
 | Histórico completo das conversas | resumido nos `historico-conversas.md` | completo |
 
-No dia a dia, use a nuvem. Use o Remote Control quando precisar de arquivo que só existe no notebook (vídeo, site, arte em Remotion).
+No dia a dia, use a nuvem: as suas conversas por cliente ficam guardadas na conta e não somem quando o notebook fecha.
+
+Use o Remote Control só quando precisar de arquivo que só existe no notebook (vídeo, site, arte em Remotion). Ele desliga toda vez que o app do notebook fecha: peça ao Jonas para ligar o botão Remote Control só na conversa que você precisa.
 
 ## Primeira vez no iPad
 1. Abra o app Claude, entre na conta e vá na aba **Code**.
