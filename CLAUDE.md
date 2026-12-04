@@ -48,7 +48,7 @@ Decisão relevante segue FPCL: Fale → Planeje → Confronte → Libere. Opera�
 ## Ferramentas reais
 - Python: sempre `py -3` (`python` e `python3` são atalhos quebrados da Microsoft Store). Biblioteca padrão; testes com `unittest`.
 - Arquivos em UTF-8 sem BOM; no Python, `open(..., encoding="utf-8")`.
-- Git local, sem remoto.
+- Git com remoto privado no GitHub (`beekeeperagencia/Beekeeper-AI`, D-025). `main` é a oficial; trabalho da nuvem volta como branch.
 - MCPs do Claude.ai (Abency, CarrosseiA, Claude Docs): leitura liberada, escrita bloqueada em `.claude/settings.json`. Pesquisa de keywords e geogrid pedem confirmação (consomem cota). Ver `docs/INTEGRATIONS.md`.
 
 ## Memória

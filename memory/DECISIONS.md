@@ -2,6 +2,15 @@
 
 > Log cronológico. Mais recente no topo. Formato: `templates/decisao.md`. Alterar entradas existentes exige aprovação do Jonas.
 
+### D-025 · 04/12/2026 · Remoto privado no GitHub para trabalhar fora do notebook (supera em parte a D-002 e a D-003)
+- **Contexto:** o Jonas comprou um iPad para a Letícia trabalhar nos clientes pela mesma conta Claude. Sessões do Claude Code na nuvem só enxergam repositórios do GitHub; o notebook nem sempre fica ligado para o Remote Control.
+- **Decisão:** a base ganha o remoto privado `github.com/beekeeperagencia/Beekeeper-AI`. A `main` é a versão oficial. O que for feito na nuvem volta como branch, e o Jonas confere antes de juntar na `main`.
+  - Continua fora do GitHub, pelo `.gitignore`: `inbox/`, `logs/`, `node_modules/`, segredos e `.claude/settings.local.json`. Financeiro e contratos seguem em `Beekeeper-Privado`, fora do workspace.
+  - No notebook, o hook `guarda_shell` continua bloqueando `git push` do Claude (D-003): o envio daqui segue manual ou com aprovação explícita do Jonas.
+  - Na nuvem os hooks chamam `py -3`, que não existe lá, e por isso não rodam. Decisão pendente: deixar assim ou adaptar os hooks e liberar push só de branch.
+- **Quem decidiu:** Jonas (criou o repositório e mandou o endereço, 04/12/2026). Registro feito pelo Claude.
+- **Critério de revisão:** se a Letícia ganhar conta própria (plano Team), dar acesso ao repositório pelo GitHub dela e revisar quem pode juntar na `main`.
+
 ### D-024 · 30/11/2026 · Exceção de isolamento: padrão de anúncio da AGSMB usado como referência para a Aprova
 - **Contexto:** o Jonas pediu para "buscar imagens que deram certo na AGSMB e trazer de criativo para a Aprova Brasil". AGSMB e Aprova são concorrentes diretos (CLAUDE.md, regra dura). O Claude parou e perguntou. O Jonas mandou o link da conta da AGSMB, autorizando a leitura.
 - **Decisão:** exceção pontual, com escopo limitado.
