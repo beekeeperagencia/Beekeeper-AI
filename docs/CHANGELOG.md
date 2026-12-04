@@ -1,5 +1,19 @@
 # Changelog
 
+## 03/12/2026 · Base pronta para trabalhar fora do notebook (iPad da Letícia)
+- `historico-conversas.md` em 13 clientes e na Beekeeper: resumo das conversas do Jonas no Claude Code até 03/12 (linha do tempo, decisões, reprovações, rotinas, pendências), sem senha, token, nome de lead ou valor cobrado pela agência. Projetos sem cadastro: `knowledge/clients/beekeeper/projetos-avulsos.md`.
+- `knowledge/agency/preferencias-jonas.md`: preferências de trabalho que estavam só na memória do Claude Code do notebook.
+- `GUIA-IPAD.md` e `docs/prompts-por-cliente.md` (prompt de abertura por cliente, cadastro de cliente novo e fim do dia).
+- `.gitignore`: `node_modules/`. Commit junto das alterações pendentes de outras conversas (agentes novos, fichas, relatórios), que estavam sem commit.
+- Subir para um GitHub privado contraria a D-002 (Git só local) e a D-003 (push bloqueado): aguarda decisão do Jonas.
+
+## 27/11/2026 · Equipe de agentes por cliente (começando pela Marrom Motors)
+- Pedido do Jonas: um agente (boneco) por função, trabalhando para cada cliente. Para a Marrom: tráfego Meta e Google, designer, copy, SEO + AEO + GEO, social media, revisor e tendências.
+- Agentes novos (beta, não testados): `copy` (roteiros e texto de anúncio), `tendencias` (Google Trends, TikTok, YouTube) e `analista-busca` (GMN, site, blog e citação nas IAs, unindo `seo-site` e `gmn`).
+- `social-media` deixou o roteiro para o `copy` e passou a cuidar de calendário e agendamento, com aprovação post a post. `designer` passou a fazer carrossel em HTML.
+- Ficha da equipe: `knowledge/clients/marrom-motors/equipe-agentes.md`.
+- Arquivar `seo-site` e `gmn` aguarda ok do Jonas. Abency com teste vencido em 27/11/2026: os agentes ficam sem leitura de Google Ads, GMN e Search Console até decidir.
+
 ## 18/11/2026 · Aprova Brasil: roteiro para aplicativo e táxi; exportação da LP
 - Fato novo do Jonas: uso em aplicativo e táxi incluído no plano sem taxa adicional (`oferta.md`, a validar com a Aprova).
 - Roteiro com 3 ganchos, versão de 15 s, mensagens prontas e texto de anúncio: `reports/aprova-brasil/conteudo/2026-11-18_roteiro-aplicativo-e-taxi.md` e Word/PDF em `Desktop/Aprova Brasil/Roteiros/`. Sem marca de aplicativo. Conferência frase a frase: 0 igual a concorrentes; `bk.py revisar`: 0 erro.

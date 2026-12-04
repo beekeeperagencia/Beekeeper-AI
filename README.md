@@ -2,6 +2,9 @@
 
 Centro operacional de inteligência da Beekeeper Agência de Marketing, rodando no Claude Code. Conhecimento em Markdown, scripts em Python (biblioteca padrão), Git local.
 
+## Fora do notebook (iPad, nuvem)
+Veja `GUIA-IPAD.md` e os prompts de abertura por cliente em `docs/prompts-por-cliente.md`.
+
 ## Iniciar
 ```powershell
 cd C:\Users\Jonas\Documents\Beekeeper-AI

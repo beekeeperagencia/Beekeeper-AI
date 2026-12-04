@@ -1,6 +1,6 @@
 # Mapa do conhecimento
 
-> Última revisão: 16/11/2026 (cadastro novo: `aprova-brasil`). Atualizar sempre que criar, mover ou arquivar arquivo de conhecimento.
+> Última revisão: 03/12/2026 (`historico-conversas.md` em cada cliente, `preferencias-jonas.md`, guia do iPad). Antes: 28/11/2026 (cadastro novo: `vanessa-machado`). Atualizar sempre que criar, mover ou arquivar arquivo de conhecimento.
 
 ## Clientes ativos (fonte: Kanban, snapshot 29/10/2026)
 | Slug | Cliente | Segmento | Arquivos | Pasta de trabalho (fora do workspace) |
@@ -16,9 +16,12 @@
 | `faktor` | Faktor Contabilidade | contabilidade | perfil, marca, oferta, fontes | `Desktop/Faktor Contabilidade` (código da LP em pasta temporária, OQ-44) |
 | `marrom-motors` | Marrom Motors | oficina mecânica | perfil, marca, oferta, campanhas, decisoes, fontes | `Desktop/Marrom Motors` |
 | `center-pet-feliz` | Center Pet Feliz | pet shop / clínica | perfil, marca, oferta, decisoes, fontes | `Desktop/Center Pet Feliz` |
-| `aprova-brasil` | Aprova Brasil | proteção veicular ⚠ concorrente | perfil, marca, oferta, decisoes, fontes | `Desktop/Aprova Brasil` |
+| `aprova-brasil` | Aprova Brasil | proteção veicular ⚠ concorrente | perfil, marca, oferta, decisoes, fontes, guia-interno-2026-11 (fonte oficial do cliente) | `Desktop/Aprova Brasil` |
+| `vanessa-machado` | Vanessa Machado (corretora, AEVO Imobiliária) | imóveis / corretora autônoma (nova em 28/11/2026, fora do snapshot do Kanban) | perfil, marca, oferta, fontes | `Desktop/Vanessa Machado Imoveis` |
 
 ⚠ = grupo de isolamento reforçado (CLAUDE.md).
+
+Todo cliente com conversa no Claude Code tem `historico-conversas.md` (resumo das conversas do Jonas até 03/12/2026: linha do tempo, decisões, reprovações, pendências). Projetos sem cadastro (Qualité, Livraria João Paulo II, Empresa Meta, SESMT-GO, H Auto Peças): `knowledge/clients/beekeeper/projetos-avulsos.md`.
 
 ## Prospects
 | Slug | Cliente | Segmento | Arquivos | Pasta de trabalho |
@@ -36,6 +39,8 @@ Cada pasta de trabalho tem um `CLAUDE.md` curto que aponta para o cadastro do cl
 - `knowledge/agency/servicos.md`, `equipe.md`, `ferramentas.md`, `identidade.md`, `glossario.md`.
 - `knowledge/agency/marketing-proprio.md`: campanhas da própria Beekeeper (gestão de tráfego, LP R$ 497). Pasta: `Desktop/Beekeeper LP Meta Ads`.
 - `knowledge/agency/compliance-matrix.md`: consultar antes de qualquer copy ou criativo.
+- `knowledge/agency/preferencias-jonas.md`: o que o Jonas aprova e reprova (vale para todos os clientes).
+- `GUIA-IPAD.md` e `docs/prompts-por-cliente.md`: trabalhar fora do notebook (iPad, nuvem) e prompt de abertura por cliente.
 
 ## Playbooks
 - `knowledge/playbooks/estilo-conteudo.md`: regras de escrita, GMN, roteiros, carrossel, formatos.

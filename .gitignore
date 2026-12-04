@@ -31,3 +31,6 @@ __pycache__/
 Thumbs.db
 desktop.ini
 .vscode/
+
+# Bibliotecas instaladas (reinstalar com npm install na pasta do script)
+node_modules/
