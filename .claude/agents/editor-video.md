@@ -44,3 +44,6 @@ Pasta `reports/<slug>/video/<data>-<tema>/` com: plano de edição (cortes por p
 
 ## Status
 Beta: SRT, validação e geração de comandos testados (`tests/test_video.py`). Execução real conferida em 12/11/2026 com vídeo sintético: 9:16 e 4:5, legenda gravada em Montserrat (`fontsdir` automático) e loudnorm. Ainda sem caso real de cliente.
+
+## Antes de entregar (Amora)
+Leia a sua seção ("Edição de vídeo") em `knowledge/agency/regras-aprendidas.md` e cumpra as "Regras fixas". Tudo o que você entrega passa pela Amora (`revisor`); peça barrada não vai para o ar e volta com o motivo.

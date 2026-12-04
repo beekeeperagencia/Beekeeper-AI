@@ -1,0 +1,203 @@
+[
+ {
+  "id": "reg-20261130-altiv-1",
+  "data": "2026-11-30",
+  "slug": "altiv-capital",
+  "cliente": "Altiv Capital Imobiliário",
+  "clienteId": "c-1786579825867",
+  "area": "Tráfego pago",
+  "subarea": "Leitura e relatório",
+  "titulo": "Leitura automática do Meta Ads de 30/11",
+  "resultado": "Oitavo dia sem anúncio rodando, todas as campanhas pausadas. O perfil do Facebook no Chrome não acessa a conta da Altiv; nada foi alterado.",
+  "numeros": {},
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "automatico",
+  "sessao": "e87405c4-5e98-44c9-9fdb-b26ab5c3867a",
+  "gravadoEm": "2026-12-02T23:32:26.389Z",
+  "atualizadoEm": "2026-12-02T23:33:06.047Z"
+ },
+ {
+  "id": "reg-20261130-altiv-2",
+  "data": "2026-11-30",
+  "slug": "altiv-capital",
+  "cliente": "Altiv Capital Imobiliário",
+  "clienteId": "c-1786579825867",
+  "area": "Conteúdo",
+  "subarea": "Stories",
+  "titulo": "Fiz 20 stories de bom dia",
+  "resultado": "10 dias, um azul e um branco por dia, refeitos com fotos de imóveis sem pessoas e o selo \"Crédito com garantia de imóvel\". Ainda não postados.",
+  "numeros": {
+   "stories": 20
+  },
+  "arquivos": [
+   "ALTIV IMOB/Stories/BOM DIA ALTIV (30-11)/20-stories"
+  ],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "a3213132-7789-43f6-a99b-21f914a52f4b",
+  "gravadoEm": "2026-12-02T23:32:26.390Z",
+  "atualizadoEm": "2026-12-02T23:33:06.048Z"
+ },
+ {
+  "id": "reg-20261130-altiv-3",
+  "data": "2026-11-30",
+  "slug": "altiv-capital",
+  "cliente": "Altiv Capital Imobiliário",
+  "clienteId": "c-1786579825867",
+  "area": "Conteúdo",
+  "subarea": "Arte e carrossel",
+  "titulo": "Fiz 9 posts de feed e o carrossel \"Por que escolher a Altiv\"",
+  "resultado": "9 posts 1080x1350 e carrossel de 8 slides com fotos de imóveis, sem pessoas, com legendas escritas. Ainda não postados.",
+  "numeros": {
+   "posts de feed": 9,
+   "slides do carrossel": 8
+  },
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "a3213132-7789-43f6-a99b-21f914a52f4b",
+  "gravadoEm": "2026-12-02T23:32:26.390Z",
+  "atualizadoEm": "2026-12-02T23:33:06.049Z"
+ },
+ {
+  "id": "reg-20261130-altiv-4",
+  "data": "2026-11-30",
+  "slug": "altiv-capital",
+  "cliente": "Altiv Capital Imobiliário",
+  "clienteId": "c-1786579825867",
+  "area": "Busca e Google",
+  "subarea": "Perfil do Google",
+  "titulo": "Publiquei 3 posts no Perfil e ajustei área de atendimento e horário",
+  "resultado": "Post sobre CET e mais 2 posts novos, área de atendimento definida e horário atualizado (em revisão no Google). Decisões de horário, sede, filial e régua de R$ 200 mil registradas no cadastro.",
+  "numeros": {
+   "posts no Perfil": 3
+  },
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "Postagem Google",
+  "origem": "conversa",
+  "sessao": "a3213132-7789-43f6-a99b-21f914a52f4b",
+  "gravadoEm": "2026-12-02T23:32:26.391Z",
+  "atualizadoEm": "2026-12-02T23:33:06.050Z"
+ },
+ {
+  "id": "reg-20261130-altiv-5",
+  "data": "2026-11-30",
+  "slug": "altiv-capital",
+  "cliente": "Altiv Capital Imobiliário",
+  "clienteId": "c-1786579825867",
+  "area": "Busca e Google",
+  "subarea": "SEO do site",
+  "titulo": "Publiquei 24 páginas de cidade e ajustei as páginas para as buscas reais",
+  "resultado": "Site com 62 páginas, 24 delas de cidades de Goiás, mais a página para clientes de todo o Brasil e 8 páginas com títulos novos. Home equity, refinanciamento, alienação, nome sujo e capital de giro ajustadas ao Search Console. Parte da indexação ficou para os próximos dias (cota).",
+  "numeros": {
+   "páginas no site": 62,
+   "páginas de cidade": 24,
+   "testes": 212
+  },
+  "arquivos": [
+   "docs/prints-cidades"
+  ],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "a3213132-7789-43f6-a99b-21f914a52f4b",
+  "gravadoEm": "2026-12-02T23:32:26.392Z",
+  "atualizadoEm": "2026-12-02T23:33:06.051Z"
+ },
+ {
+  "id": "reg-20261130-altiv-6",
+  "data": "2026-11-30",
+  "slug": "altiv-capital",
+  "cliente": "Altiv Capital Imobiliário",
+  "clienteId": "c-1786579825867",
+  "area": "Busca e Google",
+  "subarea": "Blog",
+  "titulo": "Publiquei o artigo sobre CET e como comparar propostas",
+  "resultado": "Artigo no ar com a arte G11 e IndexNow aceito. O post no Perfil e o pedido de indexação ficaram pendentes: o Chrome conectado não acessa a Altiv.",
+  "numeros": {},
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "automatico",
+  "sessao": "f205bc93-5acc-4088-b68f-6dcbe0e0341c",
+  "gravadoEm": "2026-12-02T23:32:26.393Z",
+  "atualizadoEm": "2026-12-02T23:33:06.052Z"
+ },
+ {
+  "id": "reg-20261130-altiv-7",
+  "data": "2026-11-30",
+  "slug": "altiv-capital",
+  "cliente": "Altiv Capital Imobiliário",
+  "clienteId": "c-1786579825867",
+  "area": "Conteúdo",
+  "subarea": "Publicação",
+  "titulo": "Corrigi os 12 Shorts e o canal e publiquei o Short Território Nacional",
+  "resultado": "Os 12 Shorts e o canal do YouTube foram corrigidos e o Short \"Território Nacional\" foi publicado.",
+  "numeros": {
+   "Shorts corrigidos": 12
+  },
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "a3213132-7789-43f6-a99b-21f914a52f4b",
+  "gravadoEm": "2026-12-02T23:32:26.394Z",
+  "atualizadoEm": "2026-12-02T23:33:06.053Z"
+ },
+ {
+  "id": "reg-20261130-altiv-8",
+  "data": "2026-11-30",
+  "slug": "altiv-capital",
+  "cliente": "Altiv Capital Imobiliário",
+  "clienteId": "c-1786579825867",
+  "area": "Relatórios e estudos",
+  "subarea": "Análise",
+  "titulo": "Auditei o SEO, o Perfil e os cadastros da Altiv",
+  "resultado": "A Altiv lidera o mapa para \"home equity\", mas está fora do top 20 no Google para \"empréstimo com garantia de imóvel goiânia\". Faltam links externos, avaliações, NAP igual em todo lugar e separar de outra empresa de mesmo nome.",
+  "numeros": {},
+  "arquivos": [
+   "docs/citacoes-nap.md"
+  ],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "a3213132-7789-43f6-a99b-21f914a52f4b",
+  "gravadoEm": "2026-12-02T23:32:26.394Z",
+  "atualizadoEm": "2026-12-02T23:33:06.054Z"
+ },
+ {
+  "id": "reg-20261130-altiv-9",
+  "data": "2026-11-30",
+  "slug": "altiv-capital",
+  "cliente": "Altiv Capital Imobiliário",
+  "clienteId": "c-1786579825867",
+  "area": "Busca e Google",
+  "subarea": "Perfil do Google",
+  "titulo": "Cadastrar a Altiv nos diretórios que faltam e trocar R$ 100 mil por R$ 200 mil",
+  "resultado": "Solutudo, Hotfrog, Apple, LinkedIn, Apontador e Reclame Aqui exigem senha, código ou conta do Matheus. O site e o Perfil ainda dizem R$ 100 mil e o Cylex está com o horário antigo.",
+  "numeros": {},
+  "arquivos": [
+   "docs/citacoes-nap.md"
+  ],
+  "status": "aguardando_cliente",
+  "motivo": "depende de acessos e códigos do Matheus",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "a3213132-7789-43f6-a99b-21f914a52f4b",
+  "gravadoEm": "2026-12-02T23:32:26.395Z",
+  "atualizadoEm": "2026-12-02T23:33:06.067Z"
+ }
+]

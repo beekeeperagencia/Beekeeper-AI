@@ -1,0 +1,23 @@
+[
+ {
+  "id": "reg-20261202-9eixos-1",
+  "data": "2026-12-02",
+  "slug": "9eixos-brasil",
+  "cliente": "9eixos Brasil",
+  "clienteId": "c-1788994413577",
+  "area": "Tráfego pago",
+  "subarea": "Rastreamento e CRM",
+  "titulo": "Registrei a proposta da Umbler como em avaliação",
+  "resultado": "Só resolve os leads se a Umbler enviar ao Meta quais conversas viraram orçamento e venda, o que não está confirmado. A mensalidade não foi informada.",
+  "numeros": {},
+  "arquivos": [
+   "decisoes.md"
+  ],
+  "status": "pendente_jonas",
+  "motivo": "confirmar a integração com o Meta e o preço",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "4b0997ce-67b6-400e-ae84-53e73aff04cd",
+  "gravadoEm": "2026-12-02T23:32:26.901Z"
+ }
+]

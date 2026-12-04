@@ -1,0 +1,12 @@
+{"cliente":"Essenza Doces","slug":"essenza-doces","data":"2026-12-02",
+"subtitulo":"A campanha de Natal ficou pronta: posts, stories de bom dia e o vídeo de venda com a Erika.",
+"logo":"C:/Users/Jonas/Desktop/Essenza Doces/logos/logo-creme-transparente.png",
+"tema":{"fundo":"#1E2F23","fundo2":"#2D4633","destaque":"#C08A4E","texto":"#F0EFDD","fonte":"Cormorant Garamond"},
+"kpis":[{"numero":"21","rotulo":"stories de bom dia de Natal, 3 por dia"},{"numero":"15","rotulo":"posts de feed de Natal"},{"numero":"35,7 s","rotulo":"vídeo de venda de Natal"}],
+"blocos":[
+ {"icone":"arte","titulo":"Campanha de Natal","itens":[{"destaque":"Posts e stories de Natal","texto":" com as fotos das tortas tratadas e centralizadas"},{"destaque":"Carrossel da Torta Sonho de Valsa","texto":", com 7 slides mostrando cada detalhe"},{"destaque":"Sonho de Valsa, Maracujá e Pêssego","texto":" ganharam artes próprias, alternando vermelho e verde"}],
+  "imagens":[{"arquivo":"C:/Users/Jonas/Desktop/Essenza Doces/artes/natal-campanha/feed/01-sua-ceia-mais-doce.png","legenda":"Sua ceia mais doce"},{"arquivo":"C:/Users/Jonas/Desktop/Essenza Doces/artes/natal-campanha/feed/02-sonho-de-valsa.png","legenda":"Sonho de Valsa"}]},
+ {"icone":"redes","titulo":"Stories","itens":[{"destaque":"21 stories de bom dia","texto":", três por dia, com as tortas e a Erika no centro do quadro"}]},
+ {"icone":"video","titulo":"Vídeo","itens":[{"destaque":"Vídeo de venda de Natal","texto":" com a fala da Erika, legendas, trilha natalina e chamada para o link na bio"},{"destaque":"Vídeos das tortas de limão e maracujá","texto":" recortados para a torta ficar sempre no centro"}],
+  "imagens":[{"arquivo":"C:/Users/Jonas/Documents/Beekeeper-AI/reports/essenza-doces/resumo-dia/2026-12-02-video.png","legenda":"Vídeo de venda de Natal"}]}],
+"proximos":["Erika conferir as descrições das tortas antes de postar","Confirmar o WhatsApp das inscrições da oficina de 06/12"]}

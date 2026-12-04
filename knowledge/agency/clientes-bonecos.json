@@ -1,0 +1,292 @@
+{
+  "_como": "Quem atende quem (decisão do Jonas, 01/12/2026). Todo boneco atende todos os clientes, mas só no que o cliente contratou. Amora (revisão) e Creuza (registro) atendem todos. Ficha de cada cliente em knowledge/clients/<slug>/ (termos-tendencias.md para o Rossi, identidade-visual.md para a Nami, perguntas-ia.md para a Dandara, equipe-agentes.md com o resumo).",
+  "clientes": [
+    {
+      "slug": "agsmb",
+      "nome": "AGSMB",
+      "segmento": "Proteção veicular",
+      "brad": "meta",
+      "conteudo": "anuncios",
+      "simba": false,
+      "dandara": false,
+      "pasta": "C:\\Users\\Jonas\\Desktop\\AGSMB",
+      "pauta": {
+        "video": 4,
+        "arte": 4,
+        "carrossel": 0,
+        "gmn": 0,
+        "blog": 0,
+        "anuncio": 4
+      },
+      "pesquisa": "protecao-veicular"
+    },
+    {
+      "slug": "aprova-brasil",
+      "nome": "Aprova Brasil",
+      "segmento": "Proteção veicular",
+      "brad": "meta",
+      "conteudo": "anuncios",
+      "simba": false,
+      "dandara": false,
+      "pasta": "C:UsersJonasDesktopAprova Brasil",
+      "pauta": {
+        "video": 4,
+        "arte": 4,
+        "carrossel": 0,
+        "gmn": 0,
+        "blog": 0,
+        "anuncio": 4
+      },
+      "pasta_sessao": "scratch-2026-11-16-4ae462 (conversa APROVA BRASIL)",
+      "pesquisa": "protecao-veicular"
+    },
+    {
+      "slug": "altiv-capital",
+      "nome": "Altiv Capital",
+      "segmento": "Crédito com garantia de imóvel",
+      "brad": "meta",
+      "conteudo": "completo",
+      "simba": true,
+      "dandara": true,
+      "pasta": "C:\\Users\\Jonas\\Desktop\\altiv-lp",
+      "pauta": {
+        "video": 4,
+        "arte": 4,
+        "carrossel": 4,
+        "gmn": 4,
+        "blog": 4,
+        "anuncio": 4
+      },
+      "simba_mes": {
+        "videos": 4,
+        "artes": 6,
+        "youtube": 4
+      },
+      "simba_ideal": {
+        "videos": 8,
+        "artes": 8,
+        "obs": "2 Reels e 2 artes por semana"
+      },
+      "pesquisa": "altiv-capital"
+    },
+    {
+      "slug": "essenza-doces",
+      "nome": "Essenza Doces",
+      "segmento": "Confeitaria",
+      "brad": false,
+      "conteudo": "completo",
+      "simba": true,
+      "dandara": true,
+      "pasta": "C:\\Users\\Jonas\\Desktop\\Essenza Doces",
+      "pauta": {
+        "video": 4,
+        "arte": 4,
+        "carrossel": 4,
+        "gmn": 4,
+        "blog": 0,
+        "anuncio": 0
+      },
+      "simba_mes": {
+        "videos": 8,
+        "artes": 8,
+        "youtube": 8,
+        "obs": "2 Reels e 2 artes por semana (Jonas, 01/12/2026)"
+      },
+      "simba_ideal": {
+        "videos": 8,
+        "artes": 8,
+        "obs": "2 Reels e 2 artes por semana"
+      },
+      "pesquisa": "essenza-doces"
+    },
+    {
+      "slug": "9eixos-brasil",
+      "nome": "9eixos Brasil",
+      "segmento": "Proteção veicular (caminhões)",
+      "brad": "meta",
+      "conteudo": "anuncios",
+      "simba": false,
+      "dandara": false,
+      "pasta": "C:\\Users\\Jonas\\Desktop\\9eixos Brasil",
+      "pauta": {
+        "video": 4,
+        "arte": 4,
+        "carrossel": 0,
+        "gmn": 0,
+        "blog": 0,
+        "anuncio": 4
+      },
+      "pesquisa": "protecao-veicular"
+    },
+    {
+      "slug": "marrom-motors",
+      "nome": "Marrom Motors",
+      "segmento": "Oficina mecânica",
+      "brad": "google",
+      "conteudo": "completo",
+      "simba": true,
+      "dandara": true,
+      "pasta": "C:\\Users\\Jonas\\Desktop\\Marrom Motors",
+      "pauta": {
+        "video": 4,
+        "arte": 4,
+        "carrossel": 4,
+        "gmn": 4,
+        "blog": 4,
+        "anuncio": 4
+      },
+      "simba_mes": {
+        "videos": 4,
+        "artes": 8,
+        "youtube": 4
+      },
+      "simba_ideal": {
+        "videos": 8,
+        "artes": 8,
+        "obs": "2 Reels e 2 artes por semana"
+      },
+      "pesquisa": "marrom-motors"
+    },
+    {
+      "slug": "maxcar",
+      "nome": "Maxcar (Weligton)",
+      "segmento": "Proteção veicular",
+      "brad": "meta",
+      "conteudo": "anuncios",
+      "simba": false,
+      "dandara": false,
+      "pasta": "",
+      "pauta": {
+        "video": 4,
+        "arte": 4,
+        "carrossel": 0,
+        "gmn": 0,
+        "blog": 0,
+        "anuncio": 4
+      },
+      "pesquisa": "protecao-veicular"
+    },
+    {
+      "slug": "faktor",
+      "nome": "Faktor Contabilidade",
+      "segmento": "Contabilidade",
+      "brad": false,
+      "brad_obs": "sem tráfego pago por enquanto; Dandara e Rossi mantêm palavras-chave monitoradas (palavras-chave-futuras.md) para começar quando o Jonas quiser",
+      "conteudo": "completo",
+      "simba": true,
+      "dandara": true,
+      "pasta": "C:\\Users\\Jonas\\Desktop\\Faktor Contabilidade",
+      "pauta": {
+        "video": 4,
+        "arte": 4,
+        "carrossel": 4,
+        "gmn": 4,
+        "blog": 2,
+        "anuncio": 0
+      },
+      "simba_mes": {
+        "videos": 4,
+        "artes": 6,
+        "youtube": 4
+      },
+      "simba_ideal": {
+        "videos": 8,
+        "artes": 8,
+        "obs": "2 Reels e 2 artes por semana"
+      },
+      "pesquisa": "faktor"
+    },
+    {
+      "slug": "dr-sergio-almeida",
+      "nome": "Dr. Sérgio Almeida",
+      "segmento": "Médico, saúde mental",
+      "brad": "google",
+      "conteudo": "completo",
+      "simba": true,
+      "dandara": true,
+      "pasta": "C:\\Users\\Jonas\\Desktop\\Sérgio Almeida",
+      "pauta": {
+        "video": 4,
+        "arte": 4,
+        "carrossel": 4,
+        "gmn": 4,
+        "blog": 4,
+        "anuncio": 4
+      },
+      "simba_mes": {
+        "videos": 4,
+        "artes": 6,
+        "youtube": 4
+      },
+      "simba_ideal": {
+        "videos": 8,
+        "artes": 8,
+        "obs": "2 Reels e 2 artes por semana"
+      },
+      "pesquisa": "dr-sergio-almeida"
+    },
+    {
+      "slug": "center-pet-feliz",
+      "nome": "Center Pet Feliz",
+      "segmento": "Pet shop e veterinária",
+      "brad": false,
+      "conteudo": "completo",
+      "simba": true,
+      "dandara": true,
+      "pasta": "C:\\Users\\Jonas\\Desktop\\Center Pet Feliz",
+      "pauta": {
+        "video": 4,
+        "arte": 4,
+        "carrossel": 4,
+        "gmn": 4,
+        "blog": 0,
+        "anuncio": 0
+      },
+      "simba_mes": {
+        "videos": 4,
+        "artes": 8,
+        "youtube": 4
+      },
+      "simba_ideal": {
+        "videos": 8,
+        "artes": 8,
+        "obs": "2 Reels e 2 artes por semana"
+      },
+      "pesquisa": "center-pet-feliz"
+    },
+    {
+      "slug": "beekeeper",
+      "nome": "Beekeeper (agência)",
+      "segmento": "Agência de marketing",
+      "brad": false,
+      "conteudo": "completo",
+      "simba": true,
+      "dandara": false,
+      "pasta": "C:\\Users\\Jonas\\Desktop\\Beekeeper LP Meta Ads",
+      "pauta": {
+        "video": 4,
+        "arte": 4,
+        "carrossel": 4,
+        "gmn": 0,
+        "blog": 0,
+        "anuncio": 0
+      },
+      "simba_mes": {
+        "videos": 8,
+        "artes": 8,
+        "youtube": 8,
+        "obs": "interno: segue o ideal"
+      },
+      "simba_ideal": {
+        "videos": 8,
+        "artes": 8,
+        "obs": "2 Reels e 2 artes por semana"
+      },
+      "pesquisa": "beekeeper"
+    }
+  ],
+  "_pauta": "Ideias por semana que o Rossi traz e a Chiara escreve, por tipo. Clientes só de anúncio: vídeo e arte são criativos de anúncio, não vão para as redes. Simba publica 2 Reels e 2 artes por semana dos clientes com simba=true.",
+  "_simba": "Decisão do Jonas (01/12/2026): o Simba publica o que cada contrato prevê por mês (leticia_mes, tirado do Kanban de cada ficha). O certo seria 2 Reels e 2 artes por semana (leticia_ideal): é a meta para propor aos clientes na renovação. Os vídeos do mês também vão para o YouTube Shorts e contam como os posts de YouTube do contrato.",
+  "_videos_prontos": "Vídeos editados pela Letícia (pessoa, edita os vídeos): C:UsersJonasDesktopVideos prontos<slug> (AAAA-MM-DD_tema.mp4). Em breve ela trabalha num iPad: o plano é uma pasta sincronizada (Google Drive ou iCloud) que aponte para o mesmo lugar.",
+  "_pesquisa": "Rossi pesquisa tendências uma vez por segmento (campo pesquisa) e cria as ideias separadas por cliente. Pesquisa de segmento é só dado público (Trends, buscas, perguntas); nada de dado de cliente entra nela."
+}

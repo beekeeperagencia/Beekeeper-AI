@@ -15,3 +15,9 @@
 ## Serviços recorrentes
 - Contabilidade, BPO financeiro (finanças) e advisory (gestão). Preços: não disponível.
 - Material de apoio: apresentação de produtos e apresentação comercial em `Desktop/Faktor Contabilidade`.
+
+## Serviços por frente [histórico, 24/11/2026, origem: `Desktop/Faktor Contabilidade/Apresentação Comercial` (apresentação comercial 2026, página "Nossos Serviços")]
+- **Faktor Contabilidade:** abertura, alteração e encerramento de empresas; escrita fiscal e apuração de tributos; departamento pessoal; planejamento tributário; recuperação tributária; regularização fiscal e cadastral; suporte contábil, fiscal e trabalhista.
+- **Faktor Finance:** BPO financeiro; DRE gerencial; fluxo de caixa projetado; indicadores financeiros; dashboards gerenciais; formação de preço; planejamento financeiro e orçamentário.
+- **Faktor Advisory:** controladoria; CFO as a Service; planejamento estratégico; consultoria empresarial; mapeamento e melhoria de processos; estruturação administrativa; Business Intelligence (BI); estudos de viabilidade econômica; preparação para financiamentos e captação de crédito.
+- Site: cada serviço ganhou página própria em 24/11/2026 (22 páginas de serviço). Preços: não disponível.

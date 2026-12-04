@@ -1,0 +1,137 @@
+[
+ {
+  "id": "reg-20261201-essenza-1",
+  "data": "2026-12-01",
+  "slug": "essenza-doces",
+  "cliente": "Essenza Doces",
+  "clienteId": "cmwv15hqjxj370",
+  "area": "Conteúdo",
+  "subarea": "Texto e roteiro",
+  "titulo": "Troquei \"chantilly\" por \"nata\" em todo o material",
+  "resultado": "Site, blog, cardápio em PDF, vídeo da TV e artes da banoffee. O link de apresentação do site ainda mostra a versão anterior.",
+  "numeros": {},
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "6d176695-8ebe-4f8d-ad81-effd83367a42",
+  "gravadoEm": "2026-12-02T23:32:26.680Z"
+ },
+ {
+  "id": "reg-20261201-essenza-2",
+  "data": "2026-12-01",
+  "slug": "essenza-doces",
+  "cliente": "Essenza Doces",
+  "clienteId": "cmwv15hqjxj370",
+  "area": "Busca e Google",
+  "subarea": "Perfil do Google",
+  "titulo": "Publicar os 3 posts de Natal no Perfil",
+  "resultado": "Textos e imagens prontos em artes/gmn-natal.",
+  "numeros": {},
+  "arquivos": [
+   "artes/gmn-natal"
+  ],
+  "status": "travado",
+  "motivo": "nenhum Chrome conectado está logado na conta da Erika",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "6d176695-8ebe-4f8d-ad81-effd83367a42",
+  "gravadoEm": "2026-12-02T23:32:26.682Z"
+ },
+ {
+  "id": "reg-20261201-essenza-3",
+  "data": "2026-12-01",
+  "slug": "essenza-doces",
+  "cliente": "Essenza Doces",
+  "clienteId": "cmwv15hqjxj370",
+  "area": "Conteúdo",
+  "subarea": "Arte e carrossel",
+  "titulo": "Fiz o convite da oficina \"Cartões de Natal\" (06/12)",
+  "resultado": "Feed e stories em duas opções de foto (fachada e salão). O WhatsApp das inscrições precisa de confirmação.",
+  "numeros": {},
+  "arquivos": [
+   "artes/eventos/cartoes-de-natal"
+  ],
+  "status": "em_revisao",
+  "motivo": "confirmar o canal de inscrição",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "6d176695-8ebe-4f8d-ad81-effd83367a42",
+  "gravadoEm": "2026-12-02T23:32:26.683Z"
+ },
+ {
+  "id": "reg-20261202-essenza-1",
+  "data": "2026-12-02",
+  "slug": "essenza-doces",
+  "cliente": "Essenza Doces",
+  "clienteId": "cmwv15hqjxj370",
+  "area": "Conteúdo",
+  "subarea": "Arte e carrossel",
+  "titulo": "Fiz a campanha de Natal: posts de feed e carrossel",
+  "resultado": "Peças sem preço com as fotos tratadas e centralizadas: campanha com capa e uma peça por torta, carrossel da Sonho de Valsa (7 slides), 25 peças de Natal e 15 posts e 15 stories no visual do bom dia, mais Sonho de Valsa, Maracujá e Pêssego (16 a 18). As descrições das tortas precisam da conferência da Erika.",
+  "numeros": {
+   "carrossel Sonho de Valsa": "7 slides",
+   "posts e stories de campanha": "15 + 15"
+  },
+  "arquivos": [
+   "artes/campanha-natal",
+   "artes/carrosseis/sonho-de-valsa",
+   "artes/natal",
+   "artes/natal-campanha"
+  ],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "6d176695-8ebe-4f8d-ad81-effd83367a42",
+  "gravadoEm": "2026-12-02T23:32:26.893Z"
+ },
+ {
+  "id": "reg-20261202-essenza-2",
+  "data": "2026-12-02",
+  "slug": "essenza-doces",
+  "cliente": "Essenza Doces",
+  "clienteId": "cmwv15hqjxj370",
+  "area": "Conteúdo",
+  "subarea": "Stories",
+  "titulo": "Fiz 21 stories de bom dia de Natal",
+  "resultado": "3 por dia, com as fotos editadas e centralizadas e sem preço, separados por pasta de dia.",
+  "numeros": {
+   "stories": 21
+  },
+  "arquivos": [
+   "artes/bom-dia-natal"
+  ],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "6d176695-8ebe-4f8d-ad81-effd83367a42",
+  "gravadoEm": "2026-12-02T23:32:26.894Z"
+ },
+ {
+  "id": "reg-20261202-essenza-3",
+  "data": "2026-12-02",
+  "slug": "essenza-doces",
+  "cliente": "Essenza Doces",
+  "clienteId": "cmwv15hqjxj370",
+  "area": "Conteúdo",
+  "subarea": "Vídeo",
+  "titulo": "Editei o vídeo de venda de Natal e recortei os vídeos das tortas",
+  "resultado": "Vídeo de 35,7 s em 4K e 1080p, com voz limpa até o \"link na bio\", legendas animadas, trilha de caixinha de música e encerramento de Natal. Vídeos de limão e maracujá recortados em volta da torta, cores convertidas do HDR.",
+  "numeros": {
+   "duração": "35,7 s"
+  },
+  "arquivos": [
+   "artes/reels/essenza-reels/out",
+   "Natal/Vídeos/Vídeo 4/editados"
+  ],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "6d176695-8ebe-4f8d-ad81-effd83367a42",
+  "gravadoEm": "2026-12-02T23:32:26.895Z"
+ }
+]

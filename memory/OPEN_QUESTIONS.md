@@ -42,6 +42,7 @@
   - 02/11/2026: agora são 18 arquivos da Marrom (14 cartões + 4 relatórios). Os 4 relatórios chegaram às 09h13 de 31/10, depois da conta dos 14, e foram atribuídos à Marrom pelo nome da campanha no conteúdo. Nada foi renomeado; a triagem foi feita com os nomes originais do Google.
 - **OQ-29 · ferramenta, divergências do piloto:** no rascunho do `auditar-meta`, (a) o total de resultados fica "não disponível" quando algum anúncio não tem resultado, mesmo com soma possível; (b) a CTR de link informada pela plataforma não aparece quando falta "Cliques no link"; (c) a janela de atribuição é fixa como "não disponível" mesmo com a coluna no export. O relatório final foi completado à mão. Corrigir no código?
 - **OQ-30 · agsmb, vigência de preço:** o Vídeo 1 se chama "A partir de 2,00". Se o criativo anuncia valor, confirmar a vigência com o cliente (compliance-matrix). O criativo não foi visto.
+- **OQ-30 (resolvida em parte em 30/11/2026):** o Jonas definiu usar "a partir de R$ 79,90". Falta decidir se o Vídeo 1 (R$ 2,00 por dia) continua no ar. Histórico: os Reels da própria AGSMB no Instagram (@associacaogoiana, 06/11 e 27/11/2026) dizem "planos a partir de R$ 79,90", "sem adesão" e "#PagueEm2027", por tempo limitado. Isso conflita com o "a partir de R$ 2,00 por dia" do Vídeo 1, que segue no ar na LEADS. Os orçamentos reais de novembro ficaram entre R$ 115 e R$ 321. Confirmar com a AGSMB qual preço pode ir para anúncio.
 
 ### Novas (Sessão 5, Marrom Motors, 02/11/2026)
 - **OQ-32 · marrom-motors, o que é "conversão":** a conta registrou 67 conversões em 238 cliques (28%) em outubro, com valor igual à contagem e conversão fracionada em alguns dias. Quais ações de conversão existem, quais são primárias, qual é a contagem (uma ou todas), a janela e o modelo de atribuição? Quantos contatos do Google a oficina recebeu em outubro?
@@ -76,9 +77,34 @@
 - **OQ-57 · aprova-brasil, área de atendimento:** quais cidades entram na segmentação do Meta Ads (Goiânia e quais da região metropolitana)? O tráfego anterior trouxe lead de fora da região (SEED). Também falta verba e data de início (plano estratégico de 16/11/2026).
 - **OQ-58 · playbook de roteiro de proteção veicular:** `knowledge/playbooks/roteiro-protecao-veicular.md` foi criado em 17/11/2026 a partir do formato dos roteiros do segmento, anonimizado. Pela regra do CLAUDE.md, playbook vindo de cliente precisa de aprovação do Jonas. Aprovar como está, ajustar ou apagar?
 - **OQ-56 · aprova-brasil, WhatsApp e funil:** a LP usa o (62) 3295-9069 (site e Google); a bio e as propostas usam o (62) 98176-5938. Qual recebe os leads e quem atende? Contrato, escopo, verba e acessos (BM, Pixel, qual das duas contas Google Ads está ativa): não disponível.
+  - 23/11/2026: o botão de chat do Google Perfil aponta para o (62) 98176-5938. Jonas está escolhendo a Umbler Talk (2 atendentes, fila): o número que entrar lá deve ser unificado em GMN, site, LP, Instagram e anúncios.
+  - 25/11/2026: plano Essencial da Umbler Talk aprovado pela Aprova (AB-005). Recomendação da Beekeeper: conectar o (62) 3295-9069 (número do guia e do site). Falta a Aprova escolher o número e confirmar quem administra o Business Manager. Antes de pagar o anual, confirmar com a Umbler a regra de upgrade, o preço do trimestral e o custo das mensagens. Passo a passo em `Desktop/Aprova Brasil/Atendimento/2026-11-25_implantacao-umbler-talk.md`.
+  - 25/11/2026 (mais tarde): o Jonas escolheu o **(62) 98176-5938** (comercial) para a Umbler. A conta de teste já está configurada: etiquetas, funil, respostas rápidas e robô de entrada. Falta ler o QR code, cadastrar os 2 atendentes e testar. Depois disso, trocar o (62) 3295-9069 do site (6 botões e o formulário) e dos posts do Google pelo 98176-5938. Continua aberto: o guia interno ainda cita o 3295-9069 como WhatsApp de vendas, e é preciso confirmar com a Aprova o que fazer com esse número.
+  - 30/11/2026: o plano pago tem 3 lugares. O número da Umbler passou a ser o **(62) 99177-1084**, definido pelo Jonas, e substitui o 98176-5938. Na prévia do site, os botões de WhatsApp já usam o 99177-1084; o fixo 3295-9069 continua como telefone. Dois atendentes foram convidados. Falta: ler o QR code, testar e trocar o número nos posts, nos produtos e no chat do Google e na bio do Instagram. Detalhes no guia de implantação (`Desktop/Aprova Brasil/Atendimento/`).
+  - 30/11/2026, correção do Jonas: o **99177-1084 é só para as campanhas do Meta Ads**. Não trocar o Google (posts, produtos, chat) nem a bio do Instagram. O canal foi conectado e testado (saudação, etiqueta e setor ok). Falta decidir se a prévia do site volta para o 3295-9069. O celular do 99177-1084 tem resposta automática antiga que manda para o (62) 99291-1116; ela não disparou no teste.
+- **OQ-62 · aprova-brasil, NAP no Facebook:** a página do Facebook mostra "Av. Venerando de Freitas Borges, 212 - Qd 25 LT 07"; o certo é 178 (guia interno e Google). Pedir à Aprova para corrigir (afeta SEO local).
+- **OQ-61 · aprova-brasil, terceiros do plano Master:** o guia interno (F-008) dá ao Master terceiros de até R$ 500 mil, acima do Premium (R$ 100 mil) e do Platinum (R$ 200 mil), embora o Master tenha menos assistência (500 km). Erro de digitação ou valor certo? Até confirmar, peças usam "de R$ 30 mil a R$ 500 mil, conforme o plano" (frase do próprio guia) e não citam o Master.
+- **OQ-63 · aprova-brasil, "a partir de R$ 2,90 por dia" (24/11/2026):** a cliente fala esse valor no vídeo 2 (clipe IMG_5975) e ele saiu na legenda e num selo. Não está na `oferta.md`: a menor cotação registrada é a moto, por R$ 101,70/mês (~R$ 3,39/dia). Confirmar o valor, o plano e a vigência antes de subir o anúncio.
+- **OQ-53 (complemento 24/11/2026):** o guia interno não fala em Susep. O selo "Associação cadastrada na Susep" da LP continua dependendo de comprovante.
+
+### faktor (19/11/2026)
+- **OQ-59 · faktor, prazo de opção de regime:** `knowledge/clients/faktor/oferta.md` ainda diz que a opção de regime para 2027 é feita em janeiro de 2027. A decisão FK-003 (13/11/2026, Resolução CGSN nº 194/2026) diz que a opção pelo Simples para 2027 terminou em 15/10/2026 e a do híbrido em 30/10/2026, com nova janela do híbrido de 1º a 31/03/2027. Não sobrescrevi a oferta. Confirmar com o Fagner ou o Kaique e corrigir oferta.md.
+- **OQ-60 · faktor, endereço e e-mail da apresentação comercial:** a apresentação comercial 2026 (`Desktop/Faktor Contabilidade/Apresentação Comercial`, página Fale conosco) traz o endereço R. Prof. Henrique Peclat, 110, Vila Megale, Goiânia (74660-387) e o e-mail faktorcontabilidade@gmail.com. O site e o Perfil do Google usam Rua T-55, nº 930, Sala 911, Setor Bueno, e contato@faktorcontabilidade.com.br. Confirmar se a apresentação está desatualizada. Não alterei nada.
+
+### vanessa-machado (28/11/2026, cliente nova)
+- 28/11/2026: Jonas enviou o logo e disse "tudo liberado". OQ-65 aprovada e levada para a compliance-matrix; OQ-66 (uso do estoque e das fotos da AEVO), OQ-69 e OQ-70 (texto do Sobre e etapas) liberadas. Seguem abertas: foto profissional (OQ-68) e domínio.
+- ~~**OQ-65 · compliance imobiliário (proposta para a compliance-matrix, precisa da aprovação do Jonas):**~~ (1) toda peça, site e GMN mostra "CRECI-GO 48.023", e o site mostra também a AEVO (CJ-42.535); conferir na norma do COFECI/CRECI-GO qual é a exigência exata antes de fechar; (2) nada de rentabilidade, valorização ou retorno garantido em peça de investimento; (3) condição de financiamento de incorporadora (ex.: FGR 6,99% a.a. + IPCA, 360/480 meses) só com data e "sujeito a alteração"; (4) preço só do feed ao vivo ou com data; (5) nada de "anos de experiência no mercado imobiliário" (credenciada em ago/2026).
+- **OQ-66 · uso do feed e das fotos da AEVO no site da Vanessa:** o site lê o feed público da AEVO e mostra as fotos hospedadas lá. Confirmar com a AEVO (gestor da Vanessa) que ela pode publicar o estoque e as fotos no site próprio e se o contato vai para ela ou para a AEVO.
+- ~~**OQ-67 · telefone/WhatsApp da Vanessa**~~ resolvida em 28/11/2026: Jonas informou (62) 99902-1882. Aplicado no site e no plano do GMN.
+- **OQ-68 · logo e fotos:** endereço resolvido em 28/11/2026 (Jonas: mesmo da AEVO, Unidade 1 Jardim Goiás). Falta o logo (monograma) em vetor e fotos profissionais.
+- ~~**OQ-71 · complemento do endereço da AEVO Jardim Goiás**~~ resolvida em 28/11/2026: Jonas confirmou "12º andar". Aplicado no site, no plano do GMN e no cadastro.
+- **OQ-69 · trajetória:** Instagram (12/08/2026) diz "30 anos atuando em outra área"; LinkedIn diz "20 anos em área comercial no transporte de cargas". Qual vale para o "Sobre" do site?
+- **OQ-70 · método de atendimento:** o site descreve 4 etapas (escuta, curadoria, visita, negociação até a escritura), inferidas dos posts. Ela confirma?
 
 
 ## Resolvidas
+
+- **24/11/2026 · OQ-60:** lote 07. O guia interno da Aprova (F-008) traz "Qd. 25, Lt. 07". `perfil.md`, LP e conteúdo do GMN atualizados; o site atual da Aprova ainda diz Lt. 05 (corrigir quando o site novo entrar).
 - **16/11/2026 · OQ-51:** `aprova-brasil` entrou na lista de concorrentes diretos do CLAUDE.md (a frase "não tem cadastro" saiu) e no título da seção de proteção veicular da compliance-matrix (Jonas: "Sim, aplicar OQ-51"). O `grupo_concorrentes()` lê os slugs dessa linha do CLAUDE.md, então a checagem de isolamento já trata a Aprova como concorrente.
 - **16/11/2026 · OQ-24:** resolvida pela D-023 e pela OQ-51. A Aprova Brasil tem cadastro e está no INDEX, então o Revisor passa a acusar menção a ela em peça de outro cliente.
 - **12/11/2026 · OQ-50:** travas dos conectores aplicadas na configuração de usuário (`C:\Users\Jonas\.claude\settings.json`), com o ok do Jonas ("continua", depois da recomendação). Valem agora em todas as pastas, inclusive nas de cliente. 110 regras de bloqueio e 344 de confirmação; as outras configurações do usuário foram mantidas. A fonte é `docs/permissoes/travas-conectores.json`: ao mudar uma trava, mudar lá e reaplicar nos dois lugares.
@@ -100,3 +126,25 @@
 - **30/10/2026 · OQ-13 e OQ-16:** hooks de isolamento e de shell aprovados para a Sessão 3 (D-017).
 - **30/10/2026 · OQ-17:** nada sensível no Beekeeper-Privado; barreira real reavaliada quando necessário (D-018).
 - **29/10/2026 (SEED):** identidade da Beekeeper (amarelo, preto e branco); regra da Altiv (imóvel a partir de R$ 300 mil); 9Eixos x Maxcar (empresas diferentes); usuário do workspace (só Jonas); contrato AGSMB (3 meses desde 01/10/2026); clientes ativos (Kanban); escopo da Alma (cartão de novembro); Faktor com tráfego só em 2027; Alma Pilates encerrada; My Broker Alameda e Madeireira Tobias removidas.
+
+## center-pet-feliz (13/11/2026)
+- Preço do banho e tosa: arte de outubro diz R$ 44,99 (pelo porte e pelagem); Facebook diz "a partir de R$ 44,90 com hidratação grátis". Qual vale e se pode ir para o site e o Perfil. Origem: F-008.
+- Veterinário: nome, CRMV e agenda. Raio X e ultrassom são feitos na loja ou em parceiro? Origem: F-005 e site antigo.
+- ~~Nome do Perfil do Google~~ respondido em 13/11/2026: manter (CP-004).
+- Serviço "Ultrassom veterinário" foi acrescentado ao Perfil em 13/11/2026. Se o ultrassom for feito em parceiro, ajustar a descrição do serviço no Perfil. OQ-45 parcial: o site novo saiu em 13/11/2026.
+
+- **OQ-AGSMB-preco (19/11/2026):** três preços no ar: Vídeo 1 "a partir de R$ 2,00/dia"; Instagram da AGSMB "a partir de R$ 79,90/mês ou R$ 4,90/dia"; orçamentos reais de R$ 115 a R$ 188/mês. Qual é o "a partir de" correto? A oferta "sem adesão e pagamento no mês seguinte" (anúncios da própria AGSMB) vale para os leads do Paulo? Pendente: Jonas com a AGSMB.
+
+- **OQ-64 · faktor (27/11/2026):** perfil do LinkedIn do Kaique diverge do cadastro e do site. LinkedIn: nome "Kaique Regis", formação "Universidade Federal de Goiás, Accounting, 2015 a 2020", cargo atual "Gerente de contabilidade, Finance Gestao, desde jan/2020". Site (`site/src/config/site.ts`): "Kaique Silva", "Graduado em Gestão Financeira e Técnico em Contabilidade", Sócio-Diretor da Faktor. Qual nome e qual formação valem, e o que é a Finance Gestao em relação à Faktor. Origem: perfil do LinkedIn aberto pelo Jonas na sessão FAKTOR.
+
+- **marrom-motors, 30/11/2026: "com parceiro" em textos públicos.**
+  - **Cadastro e compliance:** retífica e câmbio automático sempre "com parceiro"; não apresentar serviço terceirizado como interno.
+  - **Jonas, 30/11:** tirar "(com parceiro)" do Perfil do Google ("o cliente fica sabendo lá, não no google").
+  - **Aplicado:** nomes sem "parceiro"; descrições com "gestão completa pela Marrom Motors", sem dizer que a execução é interna.
+  - **A confirmar:** atualizar `compliance-matrix.md` e `oferta.md`.
+
+- **OQ-72 · faktor (30/11/2026):** prazo do Senado para fixar a alíquota da CBS de 2027. As fontes divergem.
+  - **22 de dezembro de 2026:** Agência Senado, 28/10/2026.
+  - **15 de dezembro de 2026:** ConJur, 28/10/2026. É também o prazo que o Kaique fala nos vídeos 4 e 5 ("Ele tem até 15 de dezembro para votar"), que já está na legenda do vídeo 4.
+  - **Site e posts:** usam "até dezembro de 2026", sem dia, e citam a Agência Senado.
+  - **Pendente:** confirmar a data na resolução ou no ato oficial e avisar o Kaique se a fala precisar de ajuste.

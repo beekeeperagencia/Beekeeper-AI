@@ -126,6 +126,32 @@ class GoogleAds(unittest.TestCase):
         dist = google.custo_por_correspondencia(exp.linhas)
         self.assertAlmostEqual(dist["Frase"][1], 100 / 153 * 100)
 
+    def test_formato_do_export_real(self):
+        # Formato do 1º export real (02/11/2026): "Tipo de corresp.", "Adicionada/excluída" e 3 linhas de total.
+        exp = google.ler(DADOS / "google_SINTETICO_termos_real.csv")
+        self.assertIn("correspondencia", exp.reconhecidas)
+        self.assertIn("status_termo", exp.reconhecidas)
+        # mesmo termo e grupo com correspondência diferente não é duplicata
+        self.assertEqual(len(exp.linhas), 4)
+        self.assertFalse(any("duplicada" in a.mensagem for a in exp.avisos))
+        self.assertEqual(len(exp.totais), 3)
+        self.assertFalse(any("difere do total" in a.mensagem for a in exp.avisos))
+        ocultos = [a.mensagem for a in exp.avisos if "não listados" in a.mensagem]
+        self.assertEqual(len(ocultos), 1)
+        self.assertIn("76 de 100 cliques", ocultos[0])
+
+    def test_total_soma_campos_do_google(self):
+        from beekeeper import metricas
+        exp = google.ler(DADOS / "google_SINTETICO_termos_real.csv")
+        total = metricas.agregar(exp.linhas)[0]
+        self.assertEqual((total["custo"], total["cliques"], total["conversoes"]), (59.0, 24.0, 1.0))
+
+    def test_termo_ja_excluido_nao_vira_negativa(self):
+        exp = google.ler(DADOS / "google_SINTETICO_termos_real.csv")
+        regras = {a.entidade: a.regra for a in google.auditar_termos(exp.linhas, LIM)}
+        self.assertNotIn("curso de mecanico demo", regras)
+        self.assertEqual(regras.get("alinhamento demo"), "Custo sem conversão")
+
 
 class Rastreamento(unittest.TestCase):
     @classmethod

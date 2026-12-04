@@ -20,13 +20,13 @@
 
 ## Textos: conjunto B (carro e caminhonete)
 ### B1 · Sem análise de perfil
-**Texto principal:** Seu filho pegou o carro emprestado? Na Aprova Brasil a proteção não depende de quem está dirigindo, basta ser habilitado. Proteção veicular em Goiânia desde 2011, com assistência 24h em todo o Brasil. Peça sua cotação pelo WhatsApp.
+**Texto principal:** Seu filho pegou o carro emprestado? Na Aprova Brasil a proteção não depende de quem está dirigindo, basta ser habilitado. Proteção veicular em Goiânia desde 2011, com assistência 24h pelo 0800 200 2035. Peça sua cotação pelo WhatsApp.
 **Título:** Proteção que vale para qualquer motorista habilitado
 **Descrição:** Cotação pelo WhatsApp
 
 ### B2 · Assistência na estrada
 **Texto principal:** Pane no meio da viagem de fim de ano é o tipo de coisa que ninguém planeja. O associado Aprova Brasil liga para o 0800 e o guincho vai até ele, em qualquer lugar do Brasil, 24 horas por dia. Quer saber quanto fica para o seu carro? Chama no WhatsApp.
-**Título:** Assistência 24h em todo o Brasil
+**Título:** Assistência 24h com guincho
 **Descrição:** Guincho, pane e troca de pneu
 
 ### B3 · Confiança e sede

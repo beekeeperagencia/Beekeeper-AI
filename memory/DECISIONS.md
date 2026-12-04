@@ -2,6 +2,15 @@
 
 > Log cronológico. Mais recente no topo. Formato: `templates/decisao.md`. Alterar entradas existentes exige aprovação do Jonas.
 
+### D-024 · 30/11/2026 · Exceção de isolamento: padrão de anúncio da AGSMB usado como referência para a Aprova
+- **Contexto:** o Jonas pediu para "buscar imagens que deram certo na AGSMB e trazer de criativo para a Aprova Brasil". AGSMB e Aprova são concorrentes diretos (CLAUDE.md, regra dura). O Claude parou e perguntou. O Jonas mandou o link da conta da AGSMB, autorizando a leitura.
+- **Decisão:** exceção pontual, com escopo limitado.
+  - Foi lida só a conta de anúncios da AGSMB, em modo leitura: os anúncios dos últimos 90 dias e os textos de 5 criativos.
+  - Para a Aprova passou só o padrão anonimizado, como regra genérica de criativo de proteção veicular: pergunta sobre a dor, conta do conserto item por item, carro reserva e imagem estática abaixo do vídeo.
+  - Nenhuma arte, frase, número, nome ou resultado da AGSMB entrou nos arquivos da Aprova. As 5 artes de `Desktop/Aprova Brasil/Meta Ads/Criativos/2026-11-30_estaticos/` foram feitas do zero, com fatos só do cadastro da Aprova.
+- **Quem decidiu:** Jonas (link da conta, 30/11/2026). Registro feito pelo Claude.
+- **Critério de revisão:** qualquer novo uso cruzado entre concorrentes precisa de pedido explícito do Jonas, caso a caso. Esta exceção não vale como regra.
+
 ### D-023 · 16/11/2026 · Aprova Brasil vira cliente e ganha cadastro (supera a D-014)
 - **Contexto:** a D-014 deixava a Aprova Brasil sem cadastro enquanto era prospect. Em 16/11/2026 o Jonas trouxe a Aprova como "Novo cliente" e pediu a LP institucional.
 - **Decisão:** cadastro criado em `knowledge/clients/aprova-brasil/` e linha no INDEX. A D-014 fica superada, sem alteração do texto original.

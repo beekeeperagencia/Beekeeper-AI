@@ -1,0 +1,74 @@
+[
+ {
+  "id": "reg-20261130-essenza-1",
+  "data": "2026-11-30",
+  "slug": "essenza-doces",
+  "cliente": "Essenza Doces",
+  "clienteId": "cmwv15hqjxj370",
+  "area": "Conteúdo",
+  "subarea": "Arte e carrossel",
+  "titulo": "Fiz 6 carrosséis Anatomia, começando pela banoffee",
+  "resultado": "Banoffee com 7 slides (\"a melhor banoffee de Goiânia\", com avaliação real do Google), mais escocesa, cookies, maracujá, limão e Ferrero, centralizados e sem preço, com PDF. Camadas de cookies e Ferrero precisam da confirmação da Erika.",
+  "numeros": {
+   "carrosséis": 6
+  },
+  "arquivos": [
+   "artes/carrosseis/banoffee"
+  ],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "6d176695-8ebe-4f8d-ad81-effd83367a42",
+  "gravadoEm": "2026-12-02T23:32:26.401Z",
+  "atualizadoEm": "2026-12-02T23:33:06.073Z"
+ },
+ {
+  "id": "reg-20261130-essenza-2",
+  "data": "2026-11-30",
+  "slug": "essenza-doces",
+  "cliente": "Essenza Doces",
+  "clienteId": "cmwv15hqjxj370",
+  "area": "Conteúdo",
+  "subarea": "Arte e carrossel",
+  "titulo": "Fiz 7 modelos de post de feed",
+  "resultado": "3 modelos novos (enquete, ranking e encomendas de Natal) e 4 modelos editoriais, sem preço.",
+  "numeros": {
+   "modelos": 7
+  },
+  "arquivos": [
+   "artes/modelos-post/novos"
+  ],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "6d176695-8ebe-4f8d-ad81-effd83367a42",
+  "gravadoEm": "2026-12-02T23:32:26.402Z",
+  "atualizadoEm": "2026-12-02T23:33:06.074Z"
+ },
+ {
+  "id": "reg-20261130-essenza-3",
+  "data": "2026-11-30",
+  "slug": "essenza-doces",
+  "cliente": "Essenza Doces",
+  "clienteId": "cmwv15hqjxj370",
+  "area": "Conteúdo",
+  "subarea": "Stories",
+  "titulo": "Fiz 24 stories novos e a versão em stories de \"As 5 mais pedidas\"",
+  "resultado": "8 de bom dia, 8 diários e 8 interativos, só com fotos de produto centralizadas e sem preço, num ZIP com o guia das figurinhas.",
+  "numeros": {
+   "stories": 25
+  },
+  "arquivos": [
+   "artes/modelos-post/novos"
+  ],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "6d176695-8ebe-4f8d-ad81-effd83367a42",
+  "gravadoEm": "2026-12-02T23:32:26.403Z",
+  "atualizadoEm": "2026-12-02T23:33:06.075Z"
+ }
+]

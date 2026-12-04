@@ -63,7 +63,7 @@ Decisão relevante segue FPCL: Fale → Planeje → Confronte → Libere. Opera�
 - `knowledge/playbooks/`: padrões compartilhados e anonimizados.
 - `memory/`: INDEX, STATE, DECISIONS, LESSONS, OPEN_QUESTIONS.
 - `reports/<slug>/AAAA-MM-DD_<tipo>.md`: relatórios.
-- `.claude/agents/` (9 agentes) e `.claude/skills/` (19 Skills), todos em beta: tabela em `docs/ARCHITECTURE.md`. Toda entrega passa pelo `revisor`.
+- `.claude/agents/` (12 agentes; `copy`, `tendencias` e `analista-busca` criados em 27/11/2026; equipe de cada cliente em `knowledge/clients/<slug>/equipe-agentes.md`) e `.claude/skills/` (19 Skills), todos em beta: tabela em `docs/ARCHITECTURE.md`. Toda entrega passa pelo `revisor`.
 - `scripts/bk.py`: ferramenta local dos agentes (`py -3 scripts/bk.py -h`). Python sempre a partir de arquivo em `scripts/`, nunca `py -3 -c`.
 - `templates/`, `scripts/`, `tests/`, `docs/` (ENVIRONMENT, ARCHITECTURE, SECURITY, INTEGRATIONS, CHANGELOG, ROADMAP, briefing).
 - `inbox/`: arquivos brutos para triagem, não versionados.

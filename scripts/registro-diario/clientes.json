@@ -1,0 +1,72 @@
+{
+  "colmeia": "https://claude.ai/artifact/W8fT6QboVAUzrpT1LvP5hy",
+  "pastas": {
+    "Desktop-AGSMB": {
+      "nome": "AGSMB",
+      "id": "c-1786124864097",
+      "slug": "agsmb"
+    },
+    "Desktop-altiv-lp": {
+      "nome": "Altiv Capital Imobiliário",
+      "id": "c-1786579825867",
+      "slug": "altiv-capital"
+    },
+    "Desktop-Marrom-Motors": {
+      "nome": "Marrom Motors",
+      "id": "c-4",
+      "slug": "marrom-motors"
+    },
+    "Desktop-Faktor-Contabilidade": {
+      "nome": "Faktor",
+      "id": "c-1785418993065",
+      "slug": "faktor"
+    },
+    "Desktop-S-rgio-Almeida": {
+      "nome": "Dr. Sérgio Almeida",
+      "id": "c-1785849825089",
+      "slug": "dr-sergio-almeida"
+    },
+    "Desktop-9eixos-Brasil": {
+      "nome": "9eixos Brasil",
+      "id": "c-1788994413577",
+      "slug": "9eixos-brasil"
+    },
+    "Desktop-Essenza-Doces": {
+      "nome": "Essenza Doces",
+      "id": "cmwv15hqjxj370",
+      "slug": "essenza-doces"
+    },
+    "Desktop-Center-Pet-Feliz": {
+      "nome": "Center Pet Feliz",
+      "id": "c-6",
+      "slug": "center-pet-feliz"
+    },
+    "Desktop-Beekeeper-LP-Meta-Ads": {
+      "nome": "Beekeeper (agência)",
+      "id": "",
+      "slug": "beekeeper"
+    },
+    "scratch-2026-11-16-4ae462": {
+      "nome": "Aprova Brasil",
+      "id": "c-aprova-brasil",
+      "slug": "aprova-brasil"
+    },
+    "Desktop-Aprova-Brasil": {
+      "nome": "Aprova Brasil",
+      "id": "c-aprova-brasil",
+      "slug": "aprova-brasil"
+    }
+  },
+  "pelo_conteudo": "Pastas fora da lista (Documents-Beekeeper-AI, scratch-workspaces, H Auto Pecas) servem vários clientes: decidir o cliente pelo que foi pedido. Weligton Maxcar = c-1790864190479. Aprova Brasil = c-aprova-brasil. H Auto Peças fica fora da Colmeia (decisão do Jonas, 30/11): lançar como interna.",
+  "outros": {
+    "Weligton Maxcar": {
+      "id": "c-1790864190479",
+      "slug": "maxcar"
+    },
+    "H Auto Peças": {
+      "id": "",
+      "slug": "h-auto-pecas",
+      "obs": "fora da Colmeia: tarefa interna, mas livro próprio"
+    }
+  }
+}

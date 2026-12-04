@@ -20,5 +20,5 @@ Chama a gente no WhatsApp e já viaja protegido.
 
 ---
 **Cenas sugeridas:** estrada ao entardecer; pessoa ligando do acostamento; guincho chegando (banco de imagens só aqui, se não houver gravação real); fechamento com o 0800 grande na tela.
-**Texto de tela:** "Assistência 24h" · "Em todo o Brasil" · "0800 200 2035" · "Cotação no WhatsApp"
+**Texto de tela:** "Assistência 24h" · "Guincho conforme o plano" · "0800 200 2035" · "Cotação no WhatsApp"
 **Palavras:** cerca de 120 (aprox. 45 s).

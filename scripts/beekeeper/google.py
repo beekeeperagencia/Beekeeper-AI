@@ -8,6 +8,8 @@ from .heuristicas import Achado, limiares
 from .numeros import carregar_mapa, fmt_brl, fmt_num, normalizar_texto
 
 IDENTIDADE = ("termo", "palavra_chave", "campanha", "grupo")
+# O mesmo termo aparece no mesmo grupo uma vez por tipo de correspondência (export real, 02/11/2026).
+CHAVE = IDENTIDADE + ("correspondencia",)
 
 
 def tipo_relatorio(exp):
@@ -54,16 +56,35 @@ def ler(caminho, decimal=None):
                 r["inicio"], r["fim"] = periodo
         else:
             exp.avisar("alerta", "período não encontrado no export (sem coluna de data nem linha de título)")
-    exportes.remover_duplicatas(exp, IDENTIDADE, com_periodo=False)
-    exportes.conferir_total(exp, ["custo", "cliques", "impressoes"])
+    exportes.remover_duplicatas(exp, CHAVE, com_periodo=False)
+    # Com várias linhas de total, a 1ª é a das linhas listadas ("Total: Termos de pesquisa", "Total: Campanhas").
+    exportes.conferir_total(exp, ["custo", "cliques", "impressoes"], total=exp.totais[0] if exp.totais else None)
+    avisar_termos_ocultos(exp)
     if "conversoes" not in exp.reconhecidas:
         exp.avisar("alerta", "export sem coluna de conversões: não dá para avaliar termo nem palavra-chave por "
                              "resultado. Conferir se a conversão está configurada (auditoria-rastreamento)")
     return exp
 
 
+def avisar_termos_ocultos(exp):
+    """'Total: Outros termos de pesquisa' = termos que o Google não lista. A análise por termo só cobre o resto."""
+    ocultos = next((t for t in exp.totais if "outros termos" in normalizar_texto(nome(t))), None)
+    if ocultos is None:
+        return
+    geral = next((t for t in exp.totais if t is not ocultos and t is not exp.totais[0]), None)
+    if not geral or not geral.get("cliques"):
+        return
+    exp.avisar("alerta", f"termos não listados pelo Google: {fmt_num(ocultos.get('cliques'))} de "
+                         f"{fmt_num(geral.get('cliques'))} cliques e {fmt_brl(ocultos.get('custo'))} de "
+                         f"{fmt_brl(geral.get('custo'))}. Achados por termo cobrem só o restante")
+
+
 def nome(r):
     return r.get("termo") or r.get("palavra_chave") or r.get("grupo") or r.get("campanha") or "?"
+
+
+def ja_excluido(r):
+    return normalizar_texto(r.get("status_termo") or "") in ("excluido", "excluded")
 
 
 def auditar_termos(linhas, lim=None, intencao_errada=None):
@@ -76,6 +97,8 @@ def auditar_termos(linhas, lim=None, intencao_errada=None):
     lista = [normalizar_texto(t) for t in lista]
     achados = []
     for r in linhas:
+        if ja_excluido(r):  # já é negativa na conta
+            continue
         termo = nome(r)
         custo, cliques, conv = r.get("custo"), r.get("cliques"), r.get("conversoes")
         alvo = normalizar_texto(termo)

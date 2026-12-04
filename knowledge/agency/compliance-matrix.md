@@ -42,6 +42,14 @@
 - Informação tributária só com fonte vigente e revisão profissional.
 - Sem tráfego pago até 2027 [confirmado 29/10/2026].
 
+## vanessa-machado
+> Aprovado pelo Jonas em 28/11/2026 ("tudo liberado"), a partir da proposta OQ-65.
+- Toda peça, site e GMN mostra "CRECI-GO 48.023"; o site mostra também a AEVO Imobiliária (CJ-42.535).
+- Nada de rentabilidade, valorização ou retorno garantido em peça de investimento.
+- Condição de financiamento de incorporadora (ex.: FGR) só com data e "sujeito a alteração".
+- Preço só do feed da AEVO (com data da base) ou de post dela com data.
+- Não dizer "anos de experiência no mercado imobiliário" (credenciada em ago/2026). Pode citar a carreira comercial anterior.
+
 ## marrom-motors
 - Não oferecer serviços que a oficina não faz: ar-condicionado [a validar] e diesel [a validar]. Elétrica **faz** [confirmado 12/11/2026, Jonas; substitui o "não faz elétrica" de 29/10/2026].
 - Não apresentar serviço terceirizado como executado internamente [a validar quais são].

@@ -3,6 +3,22 @@
 > Formato: `templates/decisao.md`. Mais recente no topo.
 > Origem: CLAUDE.md e plano de Google Ads da LP (F-003, F-005). Registradas em 12/11/2026; status histórico até o Jonas confirmar.
 
+### DS-010 · 01/12/2026 · Vídeo de apresentação no topo do site
+- **Decisão:** o vídeo gravado pelo cliente (32 s, legenda embutida) substitui a foto no topo de drsergioalmeida.com.br, sem som e em repetição, com botões de som e pausa. Publicado em 1080p (pedido em 4K; 1080p é o máximo que o quadro mostra).
+- **Risco:** no vídeo ele diz "atendimento em psiquiatria" (sem RQE na área), o mesmo risco CFM do texto do "Quem é", já avisado.
+- **Quem decidiu:** cliente (via Jonas).
+
+### DS-009 · 26/11/2026 · Áreas de cuidado viram artigos educativos, não páginas de "Consulta para"
+- **Decisão:** 6 artigos novos no blog (depressão, transtorno bipolar, transtorno de personalidade, esquizofrenia, autismo em adultos, dependência química), total de 24. Página própria por doença ("Consulta para ansiedade em Goiânia") foi descartada.
+- **Por quê:** Resolução CFM 2.336/2023, art. 11, I: médico não especialista não pode divulgar que trata doenças específicas. Artigo educativo (sinais, quando procurar avaliação) é o formato de menor risco. O bloco local e o WhatsApp continuam nos artigos (site próprio, arts. 8 e 9, IV).
+- **Quem decidiu:** Jonas, por recomendação da agência.
+
+### DS-008 · 17/11/2026 · Buscas de atestado, INSS e afastamento liberadas no Google Ads
+- **Contexto:** o Dr. Sérgio emite atestado e relatório para o INSS aos pacientes, depois da consulta. Foco do cliente: "consulta para receber o papel".
+- **Decisão:** sairam as negativas atestado, inss e afastamento; entraram negativas de serviço do INSS e de fraude (meu inss, agendamento inss, 135, atestado falso, comprar atestado...). Laudo, perícia e aposentadoria seguem negativadas. "do trabalho" não é negativa.
+- **Limite que continua:** anúncio e site não oferecem documento (CFM 2.336/2023); a emissão depende da avaliação; o médico assistente não é perito do INSS (Código de Ética Médica).
+- **Quem decidiu:** cliente (via Jonas).
+
 ### DS-007 · 12/11/2026 · "Especializado" mantido no Perfil do Google
 - **Decisão:** os 8 serviços do Perfil mantêm "médico especializado em saúde mental", por ordem do cliente ("deixa especialista"). Saiu "Espaço Vittá".
 - **Risco:** contraria a CFM 2.336/23 (sem RQE). Já avisado. **Não propor de novo** tirar "especializado" do Perfil.
@@ -14,6 +30,7 @@
 
 ### DS-005 · 10/11/2026 · Preço não aparece
 - **Decisão:** a consulta de R$ 350 não aparece no site nem nos anúncios. A secretaria informa no WhatsApp. Não brigar por preço.
+- **Reconfirmada em 17/11/2026:** proposta de mostrar o valor para aumentar a conversão do Google Ads (0 conversões em 57 cliques) recusada. Não propor de novo sem fato novo.
 - **Quem decidiu:** cliente.
 
 ### DS-004 · 10/11/2026 · "Quem é" com o texto literal do cliente

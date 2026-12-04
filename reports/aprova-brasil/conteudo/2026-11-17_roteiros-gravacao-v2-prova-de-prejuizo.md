@@ -21,7 +21,7 @@
 | Cota de participação: 5% da FIPE (ou valor fixo em carro de menor valor) | R1, R5, R6 | falar só "a cota de participação do plano" |
 | Danos a terceiros até R$ 200 mil no Platinum. Existe plano com limite maior? | R2 | falar "conforme o plano" sem número |
 | Incêndio **em caso de colisão** | R3 | não gravar o R3 |
-| Assistência 24h de 1.000 km (500 ida e 500 volta) e guincho em colisão sem limite de km, 2 vezes por ano | R4 | falar só "assistência 24h em todo o Brasil" |
+| Assistência 24h de 1.000 km (500 ida e 500 volta) e guincho em colisão sem limite de km, 2 vezes por ano | R4 | falar só "assistência 24h" (24/11/2026: o guia interno não confirma alcance nacional; no vídeo editado o trecho foi cortado) |
 | Oficina parceira topa a gravação e cede um orçamento real (sem nome do cliente) | R1 | gravar com orçamento de um associado, com autorização |
 
 ---

@@ -47,3 +47,7 @@
 ## Compliance
 - Ver `knowledge/agency/compliance-matrix.md`, seção `marrom-motors`.
 - Regras práticas já em uso nos anúncios: sem "resolva hoje" (não prometer serviço no mesmo dia); retífica e câmbio automático sempre como "com parceiro"; número de avaliações só o atual e conferido.
+
+## Contas do Meta (03/12/2026, informado pelo Jonas) [histórico]
+- O Instagram @marrommotors foi criado pela Brunna, e a Central de Contas da Marrom está ligada à conta pessoal dela.
+- Plano: a Brunna cria o Portfólio Empresarial "Marrom Motors" pela conta dela, liga o @marrommotors (e a página do Facebook, se houver) e convida o Jonas com acesso total. Tutorial: `Desktop/Marrom Motors/META-ADS/TUTORIAL-BRUNNA-PORTFOLIO-EMPRESARIAL.txt`.

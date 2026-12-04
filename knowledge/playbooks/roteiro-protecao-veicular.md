@@ -1,6 +1,6 @@
 # Playbook: roteiro de vídeo para vender proteção veicular
 
-> Origem: padrão de formato extraído dos roteiros do segmento feitos pela agência em nov/2026, a pedido do Jonas (17/11/2026). Anonimizado: sem cliente, número, oferta, frase ou execução de nenhum roteiro. · Status: a validar (proposta aguardando aprovação do Jonas) · Última revisão: 2026-11-17
+> Origem: padrão de formato extraído dos roteiros do segmento feitos pela agência em nov/2026, a pedido do Jonas (17/11/2026). Anonimizado: sem cliente, número, oferta, frase ou execução de nenhum roteiro. · Status: a validar (proposta aguardando aprovação do Jonas) · Última revisão: 2026-12-02 (seção "Operação da conta Meta")
 > Complementa `estilo-conteudo.md` (roteiro de vídeo) e a seção "Proteção veicular" da compliance-matrix.
 
 ## Formato
@@ -47,6 +47,55 @@ Usar a família; a execução (cena, objeto, frase, número) precisa ser própri
 - **Mensagem pronta diferente por anúncio**, com palavra-chave única. Mensagem genérica derruba a taxa clique → mensagem.
 - O consultor etiqueta a origem e a etapa (conversa, orçamento, vistoria, venda) e a decisão sai do **cruzamento anúncio × CRM**: custo por orçamento e por venda, não por conversa.
 - Venda enviada de volta ao Meta como evento offline ajuda a leitura. Otimizar de verdade pela venda depende de integração com o ID do clique.
+
+## Operação da conta Meta (método, 02/12/2026)
+> Origem: método de gestão consolidado pela agência em nov/2026, a pedido do Jonas (02/12/2026). Anonimizado: só processo, estrutura e medição. Não traz nenhum número, ângulo vencedor, criativo, roteiro, preço, público ou resultado de cliente. · Status: a validar (aguarda aprovação do Jonas)
+
+**Antes de subir**
+- **Número de WhatsApp:** confirmar com o cliente qual número está ligado ao atendimento e ao CRM, escolher esse número no Gerenciador em cada conjunto e conferir depois de publicar.
+  - O destino não muda depois de publicado: se estiver errado, é preciso criar outro conjunto.
+  - O conector da API pode não ter acesso ao número; nesse caso, criar e publicar pelo Gerenciador.
+- **Preço no anúncio:** sempre o menor plano vigente, confirmado pelo cliente. Nunca usar uma conta "por dia" que dê abaixo desse plano: isso arrisca propaganda enganosa e derruba a taxa de conversa que vira orçamento.
+- **CRM:** precisa ter etiqueta de etapa (novo, orçamento enviado, vistoria, fechado, perdido) e de origem por anúncio antes da primeira semana.
+- **Termos de público personalizado:** são aceitos pelo próprio cliente na conta dele, antes de criar públicos.
+
+**Estrutura e verba**
+- Verba fixa definida com o cliente. Cerca de 80% vai para os conjuntos com criativos que já vendem, e cerca de 20% para um conjunto de teste.
+- **Conjunto de teste com verba pequena:** no máximo 3 criativos por vez, porque com mais o Meta concentra a verba em um só e os outros não são testados.
+- **Rodízio semanal:** a regra de quem fica é definida antes de subir, por exemplo o que trouxe mais orçamentos no CRM, com um gasto mínimo. Os pausados não são descartados; voltam ao fim da fila.
+- **Variação de um campeão** (gancho novo, abertura nova) é testada no conjunto de teste, nunca no conjunto do campeão.
+- **Uma mudança por vez**, com 3 a 5 dias de espera entre elas. Verba sobe no máximo 20% por vez.
+- Pausar um anúncio não reinicia o conjunto. Incluir anúncio novo faz o Meta reavaliar a entrega, com 3 a 5 dias de oscilação.
+- **Verba mínima para um conjunto estabilizar:** cerca de 50 conversas por semana × custo por conversa ÷ 7. Abaixo disso, o conjunto funciona, mas não estabiliza.
+
+**Leitura semanal**
+- Por criativo: gasto, conversas (Meta), orçamentos e vendas (CRM). As decisões saem do custo por orçamento e da taxa de orçamento que vira venda.
+- **Fadiga** é frequência semanal subindo. Se a frequência está estável e o custo sobe, o problema é o leilão (CPM), não o público.
+- **Retenção até 25% do vídeo** é o termômetro do gancho.
+- Olhar como a verba se divide entre os anúncios de cada conjunto: se um só leva quase tudo, os outros não estão sendo testados.
+- Separar no relatório o que é resultado do anúncio (conversa e orçamento) do que é resultado do atendimento (orçamento que vira venda). Uma queda de fechamento não se corrige com verba.
+
+**Edição de vídeo**
+- O primeiro segundo mostra o problema. Cortar abertura em tela escura ou com o apresentador andando sem falar.
+- Placas borradas quadro a quadro, inclusive veículos ao fundo. O borrão acompanha a placa e não pode passar no rosto do apresentador.
+- Final sem imagem congelada: a cena continua alguns segundos com fade e trilha baixa.
+- Conteúdo orgânico do cliente pode virar anúncio como publicação existente, com autorização dele. Na lista de perfis do Instagram do Gerenciador, escolher só o perfil desse cliente: a lista mostra perfis de outros clientes da agência.
+
+**Dados do CRM para o Meta**
+- **Envio offline duas vezes por semana**, de forma automática:
+  - conversa = Contact;
+  - orçamento = Lead;
+  - vistoria = Schedule;
+  - venda = Purchase, com o valor da mensalidade;
+  - perdido não é enviado.
+
+  Cortar eventos anteriores à ligação do conjunto de dados com a conta e não repetir o que já foi enviado (manter um registro). Colunas: telefone, país, estado, primeiro nome, nome do evento, data e identificação do pedido.
+- **O que o envio faz e o que não faz:** forma histórico e base de público, mas não muda a otimização de campanhas que buscam conversa. Para o Meta buscar quem pede orçamento ou fecha, é preciso integração do CRM com a API de Conversões. Ela compensa mais quando o volume se aproxima de 50 orçamentos por semana.
+- **Público de quem pediu orçamento:** criar cedo. Quando passar de 100 pessoas, vira a base de um público semelhante para o conjunto de teste.
+
+**Relatório para o cliente**
+- Mostrar o funil por etapa, o que mudou em cada campanha com o motivo, e uma tabela de verba × resultado com as premissas escritas.
+- Sem nome nem telefone de cliente final.
 
 ## Compliance
 - Nunca descrever o produto com os termos proibidos da compliance-matrix. Negar ("não é ...") só se o Jonas aprovar para o cliente.

@@ -8,7 +8,8 @@ from dataclasses import dataclass
 
 from .numeros import carregar_mapa
 
-SOMAVEIS = ("valor_usado", "resultados", "impressoes", "cliques_link", "conversas", "leads")
+SOMAVEIS = ("valor_usado", "resultados", "impressoes", "cliques_link", "conversas", "leads",
+            "custo", "cliques", "conversoes")  # os três últimos: Google Ads
 
 
 @dataclass

@@ -183,11 +183,12 @@ def periodo(registros):
     return (min(inicios) if inicios else None, max(fins) if fins else None)
 
 
-def conferir_total(exp, campos, tolerancia=0.005):
-    """Compara a soma das linhas com a linha de total do próprio export."""
-    if len(exp.totais) != 1:
-        return
-    total = exp.totais[0]
+def conferir_total(exp, campos, tolerancia=0.005, total=None):
+    """Compara a soma das linhas com a linha de total do próprio export (ou com `total`, se informado)."""
+    if total is None:
+        if len(exp.totais) != 1:
+            return
+        total = exp.totais[0]
     for campo in campos:
         esperado = total.get(campo)
         valores = [r.get(campo) for r in exp.linhas]

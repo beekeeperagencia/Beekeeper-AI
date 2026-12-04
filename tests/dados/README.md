@@ -13,6 +13,7 @@ Nunca usar estes números em relatório de cliente.
 | `meta_SINTETICO_dois_periodos.csv` | dois períodos do mesmo anúncio: fadiga x leilão (H1) |
 | `meta_SINTETICO_idade.csv` | formato do 1º export real (31/10/2026): "Encerramento dos relatórios", "Valor gasto (BRL)", detalhamento por idade, vazios |
 | `google_SINTETICO_termos.csv` | termos de pesquisa com 2 linhas de título, total, `--`, intenção errada, amostra pequena |
+| `google_SINTETICO_termos_real.csv` | formato do 1º export real (02/11/2026): "Tipo de corresp.", "Adicionada/excluída", mesmo termo em 2 correspondências, termo já excluído, 3 linhas de total (inclui "Outros termos") |
 | `site_SINTETICO.html` | Pixel duplicado, GTM sem noscript, GA4 direto, Google Ads sem conversão, 2 números de WhatsApp |
 | `leads_SINTETICO.csv` | leads anonimizados (Lead-001...) com motivo de perda e tempo de resposta |
 | `funil_SINTETICO.json` | funil de um período com mensalidade e permanência (receita recorrente) |

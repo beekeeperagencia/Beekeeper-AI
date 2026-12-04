@@ -54,3 +54,5 @@
 
 ## Contatos
 - O próprio Dr. Sérgio decide textos e riscos. Secretária no WhatsApp de agendamento (nome não disponível).
+
+- Link para avaliar no Google (19/11/2026, Place ID do Perfil): https://search.google.com/local/writereview?placeid=ChIJO9Q3sOrxXpMRRHUOGMRGI4Y . Concorrentes no topo do mapa em "psiquiatra goiania" têm de 78 a 174 avaliações; o Dr. Sérgio tem 12.

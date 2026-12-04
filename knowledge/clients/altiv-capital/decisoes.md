@@ -3,6 +3,14 @@
 > Formato: `templates/decisao.md`. Mais recente no topo.
 > Origem: CLAUDE.md da LP e plano de Meta Ads v4/v5 (F-003, F-006). Registradas em 12/11/2026 a partir dos arquivos de trabalho; status histórico até o Jonas confirmar.
 
+### AC-011 · 30/11/2026 · Horário unificado, sede e filial, régua subindo para R$ 200 mil
+- **Horário:** segunda a sexta, das 8h às 18h; sábado, das 8h às 12h; domingo fechado. Vale para todos os canais. Substitui o "manter como estão" de 12/11. Perfil do Google atualizado em 30/11 (edição em revisão); o site já usava esse horário. Falta o Cylex.
+- **Endereços:** sede no Setor Bueno (Av. T-8 com R. T-27, CEP 74210-270); filial no Setor Centro-Oeste (R. Armogaste José da Silveira, 655). A Receita ainda mostra a filial como endereço do CNPJ: o contador deve atualizar.
+- **Crédito mínimo:** "pode continuar 200 mil, a gente está aumentando a régua". Decisão (30/11/2026, Jonas): **R$ 200 mil só nos anúncios e no Instagram, por enquanto.** Site, quiz, páginas de conteúdo, Perfil do Google e cadastros continuam com "a partir de R$ 100 mil líquidos" e imóvel a partir de R$ 300 mil. Não propor de novo a troca no site até o Jonas avisar.
+- **Apontador:** o e-mail de validação não chegou ao Matheus.
+- **Avaliações:** o Matheus pediu avaliações aos clientes em 30/11.
+- **Quem decidiu:** Jonas [confirmado 30/11/2026].
+
 ### AC-010 · 12/11/2026 · Material no ar mantido com "saldo sujeito à análise"
 - **Contexto:** a regra é saldo devedor de até R$ 100 mil (AC-009), mas desde 11/11 os vídeos, as artes, os textos dos anúncios, a mensagem pronta e o quiz da LP dizem "quitado ou com saldo devedor sujeito à análise" (OQ-47).
 - **Decisão:** não corrigir; manter o material como está. O limite de R$ 100 mil é aplicado no atendimento, não na comunicação.

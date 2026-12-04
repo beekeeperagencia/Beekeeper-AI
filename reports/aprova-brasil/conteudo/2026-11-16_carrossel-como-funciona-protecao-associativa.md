@@ -28,7 +28,7 @@ Apoio: Taxa de adesão, mensalidade e cota de participação aparecem na cotaç�
 
 ## Slide 7
 Título: Desde 2011 em Goiânia, no Setor Cidade Jardim.
-Apoio: Sede de portas abertas e assistência 24h em todo o Brasil.
+Apoio: Sede de portas abertas e assistência 24h.
 
 ## Slide 8
 Título: Quer saber quanto fica para o seu veículo?

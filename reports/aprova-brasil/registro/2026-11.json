@@ -1,0 +1,90 @@
+[
+ {
+  "id": "reg-20261130-aprova-1",
+  "data": "2026-11-30",
+  "slug": "aprova-brasil",
+  "cliente": "Aprova Brasil",
+  "clienteId": "c-aprova-brasil",
+  "area": "Tráfego pago",
+  "subarea": "Rastreamento e CRM",
+  "titulo": "Liguei a Umbler ao WhatsApp 99177-1084",
+  "resultado": "Canal online com as 42 conversas antigas, teste aprovado (saudação, etiqueta Etapa 1 e Comercial). Thacila e Gustavo convidados. Falta trocar o número no Google e no Instagram.",
+  "numeros": {},
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "956c32b6-a0fc-4576-8923-adaac2ac3e55",
+  "gravadoEm": "2026-12-02T23:32:26.403Z",
+  "atualizadoEm": "2026-12-02T23:33:06.076Z"
+ },
+ {
+  "id": "reg-20261130-aprova-2",
+  "data": "2026-11-30",
+  "slug": "aprova-brasil",
+  "cliente": "Aprova Brasil",
+  "clienteId": "c-aprova-brasil",
+  "area": "Tráfego pago",
+  "subarea": "Meta Ads",
+  "titulo": "Liguei o WhatsApp 99177-1084 à página e gerei o Pix de R$ 1.500",
+  "resultado": "Conta Meta Ads ativa, empresa verificada desde set/2025 e 19 campanhas antigas pausadas. O número entrou como extra na página, pronto para anúncios de clique no WhatsApp.",
+  "numeros": {
+   "Pix gerado": "R$ 1.500"
+  },
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "956c32b6-a0fc-4576-8923-adaac2ac3e55",
+  "gravadoEm": "2026-12-02T23:32:26.404Z",
+  "atualizadoEm": "2026-12-02T23:33:06.077Z"
+ },
+ {
+  "id": "reg-20261130-aprova-3",
+  "data": "2026-11-30",
+  "slug": "aprova-brasil",
+  "cliente": "Aprova Brasil",
+  "clienteId": "c-aprova-brasil",
+  "area": "Conteúdo",
+  "subarea": "Arte e carrossel",
+  "titulo": "Fiz 5 artes de feed para anúncio",
+  "resultado": "Nas cores da LP, com textos de anúncio. Exceção registrada como D-024. Nada subiu na conta.",
+  "numeros": {
+   "artes": 5
+  },
+  "arquivos": [
+   "Meta Ads/Criativos/2026-11-30_estaticos"
+  ],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "956c32b6-a0fc-4576-8923-adaac2ac3e55",
+  "gravadoEm": "2026-12-02T23:32:26.405Z",
+  "atualizadoEm": "2026-12-02T23:33:06.078Z"
+ },
+ {
+  "id": "reg-20261130-aprova-4",
+  "data": "2026-11-30",
+  "slug": "aprova-brasil",
+  "cliente": "Aprova Brasil",
+  "clienteId": "c-aprova-brasil",
+  "area": "Conteúdo",
+  "subarea": "Vídeo",
+  "titulo": "Editei o Vídeo 6 em duas versões",
+  "resultado": "Completo (37 s, com os números de associados) e sem os números (32 s), sem filtro e sem música. A versão completa só sobe depois que a Aprova confirmar os números.",
+  "numeros": {},
+  "arquivos": [
+   "Vídeos/Editados"
+  ],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "956c32b6-a0fc-4576-8923-adaac2ac3e55",
+  "gravadoEm": "2026-12-02T23:32:26.405Z",
+  "atualizadoEm": "2026-12-02T23:33:06.079Z"
+ }
+]

@@ -1,7 +1,7 @@
 # Aprova Brasil: perfil
 
 > Slug: `aprova-brasil` · Relacionamento: ativo (Jonas: "Novo cliente", 16/11/2026) [a validar: contrato e escopo]
-> Origem padrão: site aprovabrasil.org.br, Instagram @aprovabrasiloficial, Perfil do Google e 5 propostas comerciais em PDF (F-001 a F-004); conversa de prospecção no SEED (F-005) · Status padrão dos fatos: histórico (fonte pública ou material do cliente, sem validação do Jonas) · Última revisão: 2026-11-16
+> Origem padrão: site aprovabrasil.org.br, Instagram @aprovabrasiloficial, Perfil do Google e 5 propostas comerciais em PDF (F-001 a F-004); conversa de prospecção no SEED (F-005) · Status padrão dos fatos: histórico (fonte pública ou material do cliente, sem validação do Jonas) · Última revisão: 2026-11-24 (guia interno da Aprova, F-008)
 
 ## Relacionamento e escopo
 - Era prospect sem cadastro (D-014, 30/10/2026). Virou cliente em 16/11/2026 e o cadastro foi criado com aprovação do Jonas (AB-001).
@@ -15,13 +15,13 @@
 ## Negócio
 - Associação de proteção patrimonial mutualista, sem fins lucrativos, criada em 2011. CNPJ 14.146.449/0001-77.
 - Razão social: "Associação de Proteção Patrimonial aos Proprietários de Veículos Automotores, Aprova Brasil" (rodapé do site). O título do site usa "Associação de Pecúlio e Socorro Mútuo aos Proprietários de Veículos Automotores". [a validar: OQ-52]
-- Sede: Av. Venerando de Freitas Borges, 178, Qd. 25, Lt. 05, Setor Cidade Jardim, Goiânia (GO), CEP 74425-380.
-- Protege carro, moto e caminhonete/SUV. Planos vistos: Platinum (carro e caminhonete) e Premium (moto). Ver `oferta.md`.
-- Afirma no blog do site que é cadastrada na Susep. [a validar: comprovante, OQ-53]
+- Sede: Av. Venerando de Freitas Borges, 178, Qd. 25, Lt. 07, Setor Cidade Jardim, Goiânia (GO), CEP 74425-380. [confirmado: guia interno, F-008; o site atual ainda diz Lt. 05]
+- Protege veículos leves, motos, pick-ups e caminhonetes. Planos: Plus, Master, Premium e Platinum (leves, pick-ups e caminhonetes); moto tem os mesmos limites em qualquer plano; plano misto possível. [confirmado: F-008] Ver `oferta.md` e `guia-interno-2026-11.md`.
+- Afirma no blog do site que é cadastrada na Susep. [a validar: comprovante, OQ-53; o guia interno de nov/2026 não menciona Susep]
 - Posicionamento próprio: "A pioneira do Estado de Goiás" (PDF). No SEED, a mesma empresa foi apresentada como "a segunda do estado". [conflito: OQ-54]
 - Volume (SEED, F-005): 150 a 200 placas por mês, boa parte reversão e troca; base estagnada. [histórico]
 - Números do site em conflito: 3.112 e 4.300 associados; 2.712 e 4.000 veículos reparados; 175 indenizados; 717 trocas de periféricos. Não usar até confirmar (OQ-55).
-- Aplicativo do associado na plataforma Hinova (iOS e Android): cotação, indicação, boletos, comunicação de eventos, oficinas, assistência 24h.
+- Aplicativo do associado na plataforma Hinova (iOS e Android). Funções confirmadas no guia (F-008): segunda via de boleto, comunicação de eventos, acompanhamento da assistência, oficinas parceiras. Cotação e indicação pelo app: [histórico, site].
 
 ## Público
 - Donos de carro, moto e caminhonete em Goiânia e região. Perfil detalhado: não disponível.
@@ -30,7 +30,9 @@
 ## Atendimento e funil
 - Hoje os leads vêm só por indicação (SEED, F-005). Comercial interno.
 - WhatsApp do site e do Google: (62) 3295-9069. WhatsApp do link da bio e do consultor nas propostas: (62) 98176-5938. [a validar: qual recebe os leads, OQ-56]
-- Assistência 24h: 0800 200 2035. E-mail: comercial@aprovabrasil.org.br. Horário: segunda a sexta, 8h às 18h.
+- Assistência 24h: 0800 200 2035. E-mail: comercial@aprovabrasil.org.br. Horário: segunda a sexta, 8h às 18h [confirmado: F-008; fim de ano a validar].
+- WhatsApp de vendas segundo o guia interno: (62) 3295-9069 [confirmado: F-008].
+- Vistoria com apoio dos consultores, cidade confirmada: Goiânia. Sem análise de perfil do condutor na adesão. Carro de aplicativo entra sem taxa adicional. [confirmado: F-008]
 - CRM / sistema: as cotações e o app são da Hinova (provável SGA). [a validar]
 - Programa de indicação ativo no Instagram (nov/2026): R$ 50 de desconto para quem indica e 10% na primeira mensalidade para o indicado. [vigência a validar]
 

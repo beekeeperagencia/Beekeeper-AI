@@ -39,3 +39,11 @@
 
 ## Pasta de trabalho
 - `Desktop/AGSMB` (fora deste workspace): Criativos (roteiros do Paulo, 56 artes "Colisão", brutos e editados), LP, Relatorios (diários e análise profunda), ORÇAMENTOS, Persona dados.
+
+## Presença online (pesquisa de 19/11/2026, histórico)
+- Google Maps: 4,2 estrelas, 231 avaliações, categoria "Organização sem fins lucrativos". Não aparece no mapa da busca "proteção veicular goiânia".
+- Reclame Aqui: selo verificada, sem reputação calculada; no 1º semestre de 2026, 6 reclamações, 50% resolvidas, 19 dias e 12 horas para responder.
+- Instagram @associacaogoiana: 7.706 seguidores, 1.562 posts, destaques Depoimentos e Antes e Depois. Facebook: cerca de 550 seguidores.
+- WhatsApp público da AGSMB (site/Google): (62) 99308-2706. Os anúncios da Beekeeper levam ao (62) 9436-7198.
+- A AGSMB roda campanhas próprias na mesma Página (cerca de 21 anúncios ativos com a palavra AGSMB em 19/11/2026), para o mesmo público.
+- Google Ads: concorrentes anunciam em "proteção veicular goiânia"; a AGSMB não anuncia.

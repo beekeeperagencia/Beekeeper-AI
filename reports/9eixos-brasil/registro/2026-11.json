@@ -1,0 +1,69 @@
+[
+ {
+  "id": "reg-20261130-9eixos-1",
+  "data": "2026-11-30",
+  "slug": "9eixos-brasil",
+  "cliente": "9eixos Brasil",
+  "clienteId": "c-1788994413577",
+  "area": "Tráfego pago",
+  "subarea": "Meta Ads",
+  "titulo": "Deixei só V5 e Remoção na campanha Leads",
+  "resultado": "Pausados Incêndio, Cavalo e V2. Pelo CRM, os orçamentos de novembro vieram do V5 (4) e do Remoção (2). A Leads custava R$ 50,61 por conversa contra R$ 12,31 da antiga; a volta para a antiga ainda espera o ok do Jonas.",
+  "numeros": {
+   "gasto em novembro": "R$ 1.054",
+   "orçamentos em novembro": 6,
+   "vendas em novembro": 1,
+   "custo por conversa na Leads": "R$ 50,61"
+  },
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "4b0997ce-67b6-400e-ae84-53e73aff04cd",
+  "gravadoEm": "2026-12-02T23:32:26.407Z",
+  "atualizadoEm": "2026-12-02T23:33:06.079Z"
+ },
+ {
+  "id": "reg-20261130-9eixos-2",
+  "data": "2026-11-30",
+  "slug": "9eixos-brasil",
+  "cliente": "9eixos Brasil",
+  "clienteId": "c-1788994413577",
+  "area": "Relatórios e estudos",
+  "subarea": "Relatório",
+  "titulo": "Enviei a imagem-resumo dos ajustes de 25 a 30/11",
+  "resultado": "Números de novembro, vídeos que geraram orçamento, linha do tempo e o que o comercial precisa fazer.",
+  "numeros": {},
+  "arquivos": [
+   "Relatórios"
+  ],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "Relatorio Semanal",
+  "origem": "conversa",
+  "sessao": "4b0997ce-67b6-400e-ae84-53e73aff04cd",
+  "gravadoEm": "2026-12-02T23:32:26.408Z",
+  "atualizadoEm": "2026-12-02T23:33:06.080Z"
+ },
+ {
+  "id": "reg-20261130-9eixos-3",
+  "data": "2026-11-30",
+  "slug": "9eixos-brasil",
+  "cliente": "9eixos Brasil",
+  "clienteId": "c-1788994413577",
+  "area": "Tráfego pago",
+  "subarea": "Rastreamento e CRM",
+  "titulo": "Conferi as fontes de dados da conta",
+  "resultado": "Só o Pixel da LP está ligado. O WhatsApp 7984 não é fonte de eventos, então etiquetas no WhatsApp Web não chegariam à campanha.",
+  "numeros": {},
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "4b0997ce-67b6-400e-ae84-53e73aff04cd",
+  "gravadoEm": "2026-12-02T23:32:26.408Z",
+  "atualizadoEm": "2026-12-02T23:33:06.081Z"
+ }
+]

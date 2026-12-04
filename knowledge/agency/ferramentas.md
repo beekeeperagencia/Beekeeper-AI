@@ -30,3 +30,8 @@
 
 ## Notas técnicas
 - Imagens geradas com Python/Pillow: símbolos Unicode viram quadrados vazios; usar formas desenhadas.
+
+## Colmeia (sistema próprio, 16/11/2026)
+- Rastreio de leads do WhatsApp por anúncio e envio das etapas à Meta (API de Conversões para mensagens), no estilo do Tintim, sem mensalidade por cliente. Login e layout da Beekeeper; um espaço por cliente com login da equipe dele.
+- Código em `Desktop/beekeeper-colmeia` (Cloudflare Worker + D1). Guia de conexão por cliente: `docs/conectar-cliente.md`.
+- Situação em 16/11: pronto e testado localmente (simulação completa); falta publicar na Cloudflare e conectar o piloto (Altiv). Requisito do cliente: WhatsApp na API oficial (coexistência).

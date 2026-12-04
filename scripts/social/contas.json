@@ -1,0 +1,61 @@
+{
+ "_como": "Contas que o Simba publica. Volume: o do contrato de cada cliente (simba_mes em knowledge/agency/clientes-bonecos.json). Acesso pelo Chrome conectado (jonasbeekeeper@gmail.com). Conferido em 01/12/2026 no Business Suite: aparecem Altiv (Instagram altivcapitalgo ligado), Aprova (Instagram NÃO ligado), 9eixos, AGSMB, Maxcar e Beekeeper; NÃO aparecem Marrom, Dr. Sérgio, Faktor, Center Pet e Essenza. TikTok e YouTube não conferidos (Chrome perdia a aba).",
+ "clientes": [
+  {
+   "cliente": "Beekeeper",
+   "slug": "beekeeper",
+   "instagram": "portfólio Beekeeper Agencia no Business Suite (conferir qual perfil)",
+   "tiktok": "a confirmar",
+   "youtube": "a confirmar",
+   "aprovacao_cliente": false
+  },
+  {
+   "cliente": "Altiv Capital",
+   "slug": "altiv-capital",
+   "instagram": "ok no Business Suite (altivcapitalgo)",
+   "tiktok": "a confirmar",
+   "youtube": "a confirmar",
+   "aprovacao_cliente": "a confirmar"
+  },
+  {
+   "cliente": "Marrom Motors",
+   "slug": "marrom-motors",
+   "instagram": "SEM ACESSO no Business Suite (01/12): cliente precisa adicionar a Beekeeper como parceira",
+   "tiktok": "a confirmar",
+   "youtube": "a confirmar",
+   "aprovacao_cliente": "a confirmar"
+  },
+  {
+   "cliente": "Dr. Sérgio Almeida",
+   "slug": "dr-sergio-almeida",
+   "instagram": "SEM ACESSO no Business Suite (01/12): cliente precisa adicionar a Beekeeper como parceira",
+   "tiktok": "a confirmar",
+   "youtube": "a confirmar",
+   "aprovacao_cliente": "a confirmar"
+  },
+  {
+   "cliente": "Faktor Contabilidade",
+   "slug": "faktor",
+   "instagram": "SEM ACESSO no Business Suite (01/12): cliente precisa adicionar a Beekeeper como parceira",
+   "tiktok": "a confirmar",
+   "youtube": "a confirmar",
+   "aprovacao_cliente": "a confirmar"
+  },
+  {
+   "cliente": "Center Pet Feliz",
+   "slug": "center-pet-feliz",
+   "instagram": "SEM ACESSO no Business Suite (01/12): cliente precisa adicionar a Beekeeper como parceira",
+   "tiktok": "a confirmar",
+   "youtube": "a confirmar",
+   "aprovacao_cliente": "a confirmar"
+  },
+  {
+   "cliente": "Essenza Doces",
+   "slug": "essenza-doces",
+   "instagram": "SEM ACESSO no Business Suite (01/12): cliente precisa adicionar a Beekeeper como parceira",
+   "tiktok": "a confirmar",
+   "youtube": "a confirmar",
+   "aprovacao_cliente": "a confirmar"
+  }
+ ]
+}

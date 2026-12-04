@@ -10,7 +10,7 @@ Você já deixou de emprestar o carro pro seu filho ou pra sua esposa com medo d
 A gente não faz análise de perfil do condutor. Não importa se quem está dirigindo é você, seu filho de vinte e poucos anos ou o seu funcionário. Se a pessoa é habilitada, o carro está protegido.
 
 ## Ponto central
-Proteção é pra funcionar no dia que você precisa, não pra virar dor de cabeça na hora de usar. Roubo, furto, colisão, fenômenos da natureza e assistência 24 horas em todo o Brasil.
+Proteção é pra funcionar no dia que você precisa, não pra virar dor de cabeça na hora de usar. Roubo, furto, colisão, fenômenos da natureza e assistência 24 horas.
 
 ## Pré-conclusão
 A gente está aqui no Setor Cidade Jardim desde 2011. Pode vir tomar um café e conhecer a equipe.

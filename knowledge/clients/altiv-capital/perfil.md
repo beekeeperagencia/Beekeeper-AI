@@ -28,8 +28,8 @@
 - **Outros serviços possíveis** [a validar com o cliente]: avaliações no Google e o site antigo citam financiamento para compra de imóvel, Pronampe e crédito com garantia de veículo. Hoje só o crédito com garantia de imóvel é comunicado.
 - Endereços:
   - Matriz (escritório, usado no Google, site e Instagram): Av. T-8 com R. T-27, Setor Bueno, Goiânia-GO, CEP 74210-270.
-  - Filial / endereço do CNPJ na Receita: Rua Armogaste José da Silveira, 655, Setor Centro-Oeste, Goiânia-GO. Só aparece na parte legal.
-- Horário: site com segunda a sexta das 8h às 18h e sábado das 8h às 12h; Perfil do Google com segunda a sexta das 8h30 às 18h e sábado fechado. **Manter como estão** [confirmado 12/11/2026, Jonas]. Não propor de novo unificar.
+  - Filial / endereço do CNPJ na Receita: Rua Armogaste José da Silveira, 655, Setor Centro-Oeste, Goiânia-GO. Só aparece na parte legal. A sede é o Setor Bueno [confirmado 30/11/2026, Jonas]; o contador deve atualizar o endereço do CNPJ.
+- Horário: segunda a sexta das 8h às 18h, sábado das 8h às 12h, domingo fechado, em todos os canais [confirmado 30/11/2026, Jonas; ver AC-011].
 - Presença: site www.altivcapitalgo.com.br (altivcapitalgo.com só redireciona) · Instagram @altivcapitalgo · WhatsApp (62) 99118-2655 · Perfil da Empresa no Google com nota 5,0 e 17 avaliações (12/11/2026).
 
 ## Público

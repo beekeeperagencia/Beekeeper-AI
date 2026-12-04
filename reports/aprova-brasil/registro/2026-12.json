@@ -1,0 +1,136 @@
+[
+ {
+  "id": "reg-20261201-aprova-1",
+  "data": "2026-12-01",
+  "slug": "aprova-brasil",
+  "cliente": "Aprova Brasil",
+  "clienteId": "c-aprova-brasil",
+  "area": "Atendimento",
+  "subarea": "Proposta e contrato",
+  "titulo": "Ajustei o vencimento da Aprova para o dia 5",
+  "resultado": "Mensalidade de R$ 1.750 lançada para 05/12 e a ficha do cliente vence todo dia 5.",
+  "numeros": {
+   "mensalidade": "R$ 1.750"
+  },
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "2afdf5b4-4d6e-4027-8951-cb4fd3248f0d",
+  "gravadoEm": "2026-12-02T23:32:26.628Z"
+ },
+ {
+  "id": "reg-20261202-aprova-1",
+  "data": "2026-12-02",
+  "slug": "aprova-brasil",
+  "cliente": "Aprova Brasil",
+  "clienteId": "c-aprova-brasil",
+  "area": "Tráfego pago",
+  "subarea": "Rastreamento e CRM",
+  "titulo": "Organizei a Umbler para a campanha",
+  "resultado": "3 respostas rápidas novas; 355 conversas antigas no setor Histórico; Gustavo e Thacila só no Comercial e só com as próprias conversas, sem a lista de contatos. Plano Impulso, sem CAPI do Meta pronto.",
+  "numeros": {
+   "conversas antigas arquivadas": 355,
+   "plano Umbler": "R$ 562,14/mês"
+  },
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "956c32b6-a0fc-4576-8923-adaac2ac3e55",
+  "gravadoEm": "2026-12-02T23:32:26.896Z"
+ },
+ {
+  "id": "reg-20261202-aprova-2",
+  "data": "2026-12-02",
+  "slug": "aprova-brasil",
+  "cliente": "Aprova Brasil",
+  "clienteId": "c-aprova-brasil",
+  "area": "Tráfego pago",
+  "subarea": "Rastreamento e CRM",
+  "titulo": "Conferi o pixel da Aprova",
+  "resultado": "Pixel ativo com PageView pelo navegador e pelo servidor (qualidade 6,1). Não registra o clique no WhatsApp e a LP nova ainda não tem o pixel. Um site de terceiros na Vercel usou o pixel em novembro.",
+  "numeros": {
+   "qualidade do pixel": 6.1
+  },
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "956c32b6-a0fc-4576-8923-adaac2ac3e55",
+  "gravadoEm": "2026-12-02T23:32:26.897Z"
+ },
+ {
+  "id": "reg-20261202-aprova-3",
+  "data": "2026-12-02",
+  "slug": "aprova-brasil",
+  "cliente": "Aprova Brasil",
+  "clienteId": "c-aprova-brasil",
+  "area": "Atendimento",
+  "subarea": "Reunião",
+  "titulo": "Fiz a apresentação da Aprova",
+  "resultado": "17 slides 16:9 nas cores e com o logo da Aprova, em HTML para a TV e em PDF.",
+  "numeros": {
+   "slides": 17
+  },
+  "arquivos": [
+   "Apresentacoes"
+  ],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "956c32b6-a0fc-4576-8923-adaac2ac3e55",
+  "gravadoEm": "2026-12-02T23:32:26.898Z"
+ },
+ {
+  "id": "reg-20261202-aprova-4",
+  "data": "2026-12-02",
+  "slug": "aprova-brasil",
+  "cliente": "Aprova Brasil",
+  "clienteId": "c-aprova-brasil",
+  "area": "Relatórios e estudos",
+  "subarea": "Análise",
+  "titulo": "Estudei os concorrentes e o histórico da conta",
+  "resultado": "Solidy, APVS, AGV e Top Brasil na Biblioteca de Anúncios. O vídeo antigo do carro batido no pátio é o campeão, com uns 5% de CTR, cerca de 4 vezes o resto. Os 5 vídeos sobem sem cortes (decisão AB-006).",
+  "numeros": {
+   "CTR do campeão": "cerca de 5%"
+  },
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "956c32b6-a0fc-4576-8923-adaac2ac3e55",
+  "gravadoEm": "2026-12-02T23:32:26.899Z"
+ },
+ {
+  "id": "reg-20261202-aprova-5",
+  "data": "2026-12-02",
+  "slug": "aprova-brasil",
+  "cliente": "Aprova Brasil",
+  "clienteId": "c-aprova-brasil",
+  "area": "Tráfego pago",
+  "subarea": "Meta Ads",
+  "titulo": "Montei a campanha de dezembro em rascunho no Meta",
+  "resultado": "Objetivo Cadastros com destino WhatsApp (99177-1084), 2 conjuntos e 6 anúncios sem erro, seg a sáb das 8h às 21h. O Pix de R$ 1.500 caiu. Antes de publicar: horário de atendimento do bot, desligar a resposta automática antiga, decidir 25/12 e 31/12 e a idade máxima.",
+  "numeros": {
+   "saldo": "R$ 1.500",
+   "verba Principal": "R$ 790",
+   "verba Teste": "R$ 527",
+   "anúncios": 6
+  },
+  "arquivos": [
+   "2026-12-02_estrutura"
+  ],
+  "status": "pendente_jonas",
+  "motivo": "3 decisões do Jonas antes de publicar",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "956c32b6-a0fc-4576-8923-adaac2ac3e55",
+  "gravadoEm": "2026-12-02T23:32:26.900Z"
+ }
+]

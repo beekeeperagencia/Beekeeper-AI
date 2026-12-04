@@ -62,8 +62,11 @@ Fora do workspace: `C:\Users\Jonas\Documents\Beekeeper-Privado` (contratos e fin
 | `gestor-trafego` | auditoria Meta e Google, rastreamento (Pixel, CAPI, GA4, GTM, WhatsApp) | auditoria-meta-ads, auditoria-google-ads, auditoria-rastreamento | não (Abency só leitura) |
 | `analista` | relatório semanal/mensal, funil real, qualidade de leads | relatorio-performance, qualidade-de-leads | não |
 | `revisor` | compliance, estilo, isolamento, LGPD, formato antes da entrega | revisao-entrega | não |
-| `social-media` | roteiro de vídeo, carrossel (roteiro), legenda, YouTube, pauta | roteiro-video, carrossel, legenda-post | não (CarrosseiA só leitura) |
-| `designer` | arte HTML → PNG nos formatos Meta, briefing criativo | arte-estatica, briefing-criativo | não |
+| `social-media` | Leticia: calendário (feed, stories, Reels, YouTube), agendamento; legendas vêm da Chiara; com aprovação post a post (27/11/2026) | legenda-post | agendamento no Business Suite e YouTube Studio, só com ok do Jonas |
+| `copy` | Chiara: todos os textos das ideias aprovadas (roteiro de vídeo, texto de arte, slides de carrossel, legendas, anúncios Meta e Google); grava no painel em `copys` (27/11/2026) | roteiro-video, carrossel, ad-creative (plugin) | não |
+| `tendencias` | Rossi: pauta semanal com 4 ideias de cada item (vídeo, arte, carrossel, GMN, blog, anúncio), 2 temas, ideia da semana e lista do que filmar; tarefa agendada `rossi-pauta-marrom` grava no painel a partir de Google Trends (Brasil, 12 meses), busca por sintoma no YouTube e no TikTok, perguntas do Google e calendário; termos em `knowledge/clients/<slug>/termos-tendencias.md`, histórico em `reports/<slug>/tendencias/historico.md` (27/11/2026) | nenhuma | não |
+| `analista-busca` | Dandara: busca local e IA (SEO, AEO, GEO, Bing, GMN, blog, medição nas IAs); une `seo-site` e `gmn`; grava no painel em `busca` e `medicoes` (27/11/2026) | auditoria-gmn, post-gmn, auditoria-seo-site, artigo-blog | não (publicação bloqueada) |
+| `designer` | Nami, designer sênior: arte e carrossel no padrão travado do cliente (`knowledge/clients/<slug>/identidade-visual.md`), checklist sênior e comparação com referências aprovadas; sai do padrão só com ordem do Jonas (27/11/2026) | arte-estatica, briefing-criativo | não |
 | `editor-video` | plano de edição, SRT, comandos ffmpeg (ffmpeg instalado em 12/11/2026; executa com ok do Jonas) | edicao-video | não |
 | `seo-site` | auditoria factual de página, Search Console, artigo, schema | auditoria-seo-site, artigo-blog | não (WordPress bloqueado) |
 | `gmn` | posts AEO, produtos, avaliações, auditoria do perfil | post-gmn, auditoria-gmn | não (publicação bloqueada) |

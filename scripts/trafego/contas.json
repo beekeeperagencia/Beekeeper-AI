@@ -1,0 +1,14 @@
+{
+  "_como": "Contas que o Brad lê toda segunda. Conferido em 01/12/2026 pelo gasto dos últimos 30 dias no conector do Meta. Metas vêm das fichas em knowledge/clients/<slug>/ (kpis.md, campanhas.md, decisoes.md).",
+  "meta": [
+    { "cliente": "AGSMB", "slug": "agsmb", "contas": ["6453410448020821"], "obs": "CONTA AGSMB 01. As contas 'Read-Only' da AGSMB não entram." },
+    { "cliente": "Aprova Brasil", "slug": "aprova-brasil", "contas": ["1279649720379979"], "obs": "R$ 0 gastos nos 30 dias até 01/12: confirmar se a campanha já começou ou se roda em outra conta." },
+    { "cliente": "Altiv Capital", "slug": "altiv-capital", "contas": ["596130109971101"], "obs": "Altiv Capital - 01. A conta 1184043001456667 está sem gasto." },
+    { "cliente": "9eixos Brasil", "slug": "9eixos-brasil", "contas": ["1160391080006656", "903408995960726"], "obs": "As duas tiveram gasto nos 30 dias até 01/12 (R$ 1.080,94 e R$ 155,04). Ler as duas e somar." },
+    { "cliente": "Maxcar", "slug": "maxcar", "contas": ["1438096694959943"], "obs": "Maxcar – Wellington." }
+  ],
+  "google": [
+    { "cliente": "Marrom Motors", "slug": "marrom-motors", "como": "Chrome, ads.google.com, logado em jonasbeekeeper@gmail.com", "obs": "Campanha [SEARCH] [SERVIÇOS] [GOIÂNIA]. A conta antiga 248-530-5252 foi cancelada e não entra." },
+    { "cliente": "Dr. Sérgio Almeida", "slug": "dr-sergio-almeida", "como": "Chrome, ads.google.com, logado em jonasbeekeeper@gmail.com", "obs": "Campanha Pesquisa | Consulta | Goiânia. CFM: nunca sugerir palavra ou anúncio que o apresente como psiquiatra ou especialista." }
+  ]
+}

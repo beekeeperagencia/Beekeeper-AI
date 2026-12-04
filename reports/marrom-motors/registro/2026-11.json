@@ -1,0 +1,66 @@
+[
+ {
+  "id": "reg-20261130-marrom-1",
+  "data": "2026-11-30",
+  "slug": "marrom-motors",
+  "cliente": "Marrom Motors",
+  "clienteId": "c-4",
+  "area": "Tráfego pago",
+  "subarea": "Google Ads",
+  "titulo": "Revisão automática do anúncio campeão não rodou",
+  "resultado": "O Google Ads pediu login e a conta não estava no Chrome conectado. Nada foi alterado.",
+  "numeros": {},
+  "arquivos": [],
+  "status": "travado",
+  "motivo": "login do Google Ads no Chrome conectado",
+  "entregaDoMes": "",
+  "origem": "automatico",
+  "sessao": "2d583132-47be-431c-b0ca-774f4c25a81a",
+  "gravadoEm": "2026-12-02T23:32:26.395Z",
+  "atualizadoEm": "2026-12-02T23:33:06.068Z"
+ },
+ {
+  "id": "reg-20261130-marrom-2",
+  "data": "2026-11-30",
+  "slug": "marrom-motors",
+  "cliente": "Marrom Motors",
+  "clienteId": "c-4",
+  "area": "Relatórios e estudos",
+  "subarea": "Análise",
+  "titulo": "Auditei Google Ads, site, Perfil e Meta",
+  "resultado": "Auditoria completa feita, sem mudança no Ads nem no Perfil. Pix de R$ 900 gerado para recarregar o Google Ads. YouTube e Search Console aguardavam o Chrome da Marrom.",
+  "numeros": {
+   "Pix gerado": "R$ 900"
+  },
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "19a5276e-626a-4765-a305-67253b80f410",
+  "gravadoEm": "2026-12-02T23:32:26.396Z",
+  "atualizadoEm": "2026-12-02T23:33:06.068Z"
+ },
+ {
+  "id": "reg-20261130-marrom-3",
+  "data": "2026-11-30",
+  "slug": "marrom-motors",
+  "cliente": "Marrom Motors",
+  "clienteId": "c-4",
+  "area": "Conteúdo",
+  "subarea": "Publicação",
+  "titulo": "Publiquei 2 Shorts \"O que dizem nossos clientes\"",
+  "resultado": "Ep. 1 e Ep. 2 estão públicos no canal da Marrom.",
+  "numeros": {
+   "Shorts": 2
+  },
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "19a5276e-626a-4765-a305-67253b80f410",
+  "gravadoEm": "2026-12-02T23:32:26.397Z",
+  "atualizadoEm": "2026-12-02T23:33:06.069Z"
+ }
+]

@@ -49,13 +49,13 @@
 
 ## V3 · Parado na estrada (assistência 24h)
 **Fala (cerca de 30 s):**
-"Carro morreu no meio da estrada, de madrugada, longe de casa. Reboque pago na hora cobra pra sair da base e por quilômetro rodado, e quem está parado não pechincha. Isso não assusta o associado da Aprova Brasil: é só ligar no 0800. A gente tem assistência 24 horas em todo o Brasil, com guincho de até 1.000 quilômetros, socorro mecânico e elétrico, troca de pneu e até hospedagem se precisar. Quer pegar a estrada tranquilo? Clica no botão e faz sua cotação."
+"Carro morreu no meio da estrada, de madrugada, longe de casa. Reboque pago na hora cobra pra sair da base e por quilômetro rodado, e quem está parado não pechincha. Isso não assusta o associado da Aprova Brasil: é só ligar no 0800. A gente tem assistência 24 horas, com guincho de até 1.000 quilômetros (500 de ida e 500 de volta), socorro mecânico e elétrico, troca de pneu e até hospedagem se precisar. Quer pegar a estrada tranquilo? Clica no botão e faz sua cotação."
 
 **Ganchos alternativos:**
 - "Se o seu carro parar hoje na BR, pra quem você liga?"
 - "Pane de madrugada, longe de casa. E agora?"
 
-**Na tela:** "Pane na estrada?" · "Assistência 24h em todo o Brasil" · "Guincho até 1.000 km*" · "*plano Platinum" · "0800 200 2035" · botão do WhatsApp
+**Na tela:** "Pane na estrada?" · "Assistência 24h" · "Guincho até 1.000 km*" · "*plano Platinum" · "0800 200 2035" · botão do WhatsApp
 **Cena:** porta-voz ao lado de um carro com pisca-alerta ligado, fim de tarde ou noite.
 **Mensagem pronta:** "Olá, equipe Aprova! Quero uma cotação para o meu carro. (vídeo: 24h)"
 

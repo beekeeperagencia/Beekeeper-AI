@@ -1,0 +1,178 @@
+[
+ {
+  "id": "reg-20261201-marrom-1",
+  "data": "2026-12-01",
+  "slug": "marrom-motors",
+  "cliente": "Marrom Motors",
+  "clienteId": "c-4",
+  "area": "Busca e Google",
+  "subarea": "Blog",
+  "titulo": "Publiquei 3 notícias no blog",
+  "resultado": "O post 529 foi reescrito com os 7 itens e saíram os posts da garantia e do carro usado. Indexação pedida para os 3.",
+  "numeros": {
+   "notícias": 3
+  },
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "Notícia Blog",
+  "origem": "conversa",
+  "sessao": "19a5276e-626a-4765-a305-67253b80f410",
+  "gravadoEm": "2026-12-02T23:32:26.675Z"
+ },
+ {
+  "id": "reg-20261201-marrom-2",
+  "data": "2026-12-01",
+  "slug": "marrom-motors",
+  "cliente": "Marrom Motors",
+  "clienteId": "c-4",
+  "area": "Busca e Google",
+  "subarea": "SEO do site",
+  "titulo": "Fiz 6 ajustes de SEO, juntei os posts de correia e corrigi 3 endereços quebrados",
+  "resultado": "Descrição da home, alt da foto, 2 títulos, H1 do blog e llms.txt; página de troca de óleo com seção local; fontes oficiais como links seguir. Notas do Rank Math de 74 a 83; o post do carro usado subiu de 26 para 81.",
+  "numeros": {
+   "páginas no Google": "49 de 53",
+   "posição média (28 dias)": 6.9,
+   "cliques": 60,
+   "impressões": "10,4 mil",
+   "Maps para oficina mecânica": "4º"
+  },
+  "arquivos": [
+   "SEO-BLOG/PROPOSTA-POSTS-REPETIDOS-2026-12-01.md"
+  ],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "19a5276e-626a-4765-a305-67253b80f410",
+  "gravadoEm": "2026-12-02T23:32:26.677Z"
+ },
+ {
+  "id": "reg-20261201-marrom-3",
+  "data": "2026-12-01",
+  "slug": "marrom-motors",
+  "cliente": "Marrom Motors",
+  "clienteId": "c-4",
+  "area": "Site e páginas",
+  "subarea": "Técnico",
+  "titulo": "Bloqueei a cópia marrommotors.shop",
+  "resultado": "A cópia ficou sem visual e o site verdadeiro segue normal. Falta descobrir o dono e limitar a medição ao domínio verdadeiro.",
+  "numeros": {},
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "19a5276e-626a-4765-a305-67253b80f410",
+  "gravadoEm": "2026-12-02T23:32:26.678Z"
+ },
+ {
+  "id": "reg-20261201-marrom-4",
+  "data": "2026-12-01",
+  "slug": "marrom-motors",
+  "cliente": "Marrom Motors",
+  "clienteId": "c-4",
+  "area": "Conteúdo",
+  "subarea": "Arte e carrossel",
+  "titulo": "Fiz a arte \"1 ano de Marrom Motors no Google\"",
+  "resultado": "Versão 2 com o acumulado e o crescimento.",
+  "numeros": {
+   "pessoas que viram no Google": "3.814",
+   "pedidos de rota": 409,
+   "contatos pelo Google Ads": 215,
+   "nota": "5,0",
+   "custo por contato": "caiu 41%"
+  },
+  "arquivos": [
+   "ARTES-MODELOS/posts/resultado-1-ano/saida"
+  ],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "19a5276e-626a-4765-a305-67253b80f410",
+  "gravadoEm": "2026-12-02T23:32:26.678Z"
+ },
+ {
+  "id": "reg-20261201-marrom-5",
+  "data": "2026-12-01",
+  "slug": "marrom-motors",
+  "cliente": "Marrom Motors",
+  "clienteId": "c-4",
+  "area": "Relatórios e estudos",
+  "subarea": "Análise",
+  "titulo": "Analisei o Reportei de novembro e corrigi o resumo",
+  "resultado": "Os números são bons, mas o texto do topo do PDF não batia com os dados. O resumo corrigido está em RELATORIOS; o Reportei não foi mexido.",
+  "numeros": {},
+  "arquivos": [
+   "RELATORIOS"
+  ],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "19a5276e-626a-4765-a305-67253b80f410",
+  "gravadoEm": "2026-12-02T23:32:26.679Z"
+ },
+ {
+  "id": "reg-20261201-marrom-6",
+  "data": "2026-12-01",
+  "slug": "marrom-motors",
+  "cliente": "Marrom Motors",
+  "clienteId": "c-4",
+  "area": "Tráfego pago",
+  "subarea": "Google Ads",
+  "titulo": "Pagar o Pix de R$ 900 do Google Ads",
+  "resultado": "A campanha está bem montada mas parada: saldo de R$ 10,52 e recarga automática desligada. A leitura das mudanças de 30/11 fica para 07/12.",
+  "numeros": {
+   "saldo": "R$ 10,52"
+  },
+  "arquivos": [],
+  "status": "pendente_jonas",
+  "motivo": "pagamento do Pix pelo Jonas",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "19a5276e-626a-4765-a305-67253b80f410",
+  "gravadoEm": "2026-12-02T23:32:26.680Z"
+ },
+ {
+  "id": "reg-20261202-marrom-1",
+  "data": "2026-12-02",
+  "slug": "marrom-motors",
+  "cliente": "Marrom Motors",
+  "clienteId": "c-4",
+  "area": "Busca e Google",
+  "subarea": "Avaliações",
+  "titulo": "Escrevi as respostas para as avaliações do Felipe e do Junior",
+  "resultado": "Respostas prontas num txt; o Jonas cola cada uma no Perfil.",
+  "numeros": {},
+  "arquivos": [],
+  "status": "pendente_jonas",
+  "motivo": "publicar as respostas no Perfil",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "19a5276e-626a-4765-a305-67253b80f410",
+  "gravadoEm": "2026-12-02T23:32:26.902Z"
+ },
+ {
+  "id": "reg-20261202-marrom-2",
+  "data": "2026-12-02",
+  "slug": "marrom-motors",
+  "cliente": "Marrom Motors",
+  "clienteId": "c-4",
+  "area": "Busca e Google",
+  "subarea": "Perfil do Google",
+  "titulo": "Fiz a oferta de troca de óleo para o Perfil",
+  "resultado": "Arte 4:3 com foto real e os textos de todos os campos. Falta confirmar com os sócios que o preço vale até 31/12 e publicar.",
+  "numeros": {},
+  "arquivos": [
+   "PERFIL-EMPRESA/oferta-oleo-2026-12"
+  ],
+  "status": "pendente_jonas",
+  "motivo": "confirmar o preço com os sócios e publicar",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "19a5276e-626a-4765-a305-67253b80f410",
+  "gravadoEm": "2026-12-02T23:32:26.903Z"
+ }
+]

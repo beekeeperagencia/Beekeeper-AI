@@ -1,0 +1,114 @@
+{
+  "_como": "O que cada boneco deve entregar e quando. A Letícia (gerente) compara com o status real em `equipe/<id>` no painel. Dias: 1=segunda ... 7=domingo.",
+  "bonecos": [
+    {
+      "id": "rossi",
+      "nome": "Rossi",
+      "cargo": "Tendências",
+      "tarefa": "segunda-equipe-em-ordem",
+      "dias": [
+        1
+      ],
+      "hora": "07:30 (em ordem)",
+      "entrega": "pautas/<slug>_<segunda> de cada cliente com conteúdo"
+    },
+    {
+      "id": "brad",
+      "nome": "Brad",
+      "cargo": "Anúncios",
+      "tarefa": "segunda-equipe-em-ordem",
+      "dias": [
+        1
+      ],
+      "hora": "07:30 (em ordem)",
+      "entrega": "trafego/semana_<segunda>"
+    },
+    {
+      "id": "dandara",
+      "nome": "Dandara",
+      "cargo": "Google",
+      "tarefa": "segunda-equipe-em-ordem (seg) e dandara-busca-semanal (ter)",
+      "dias": [
+        1,
+        2
+      ],
+      "hora": "seg em ordem; ter 07:30",
+      "entrega": "busca/<pauta> (seg) e artigos aprovados (ter)"
+    },
+    {
+      "id": "chiara",
+      "nome": "Chiara",
+      "cargo": "Texto",
+      "tarefa": "segunda-equipe-em-ordem",
+      "dias": [
+        1
+      ],
+      "hora": "07:30 (em ordem)",
+      "entrega": "copys/<pauta> de cada cliente"
+    },
+    {
+      "id": "amora",
+      "nome": "Amora",
+      "cargo": "Revisão",
+      "tarefa": "segunda-equipe-em-ordem (seg) e quinta-calendario-em-ordem (qui)",
+      "dias": [
+        1,
+        4
+      ],
+      "hora": "no fim de cada corrente",
+      "entrega": "revisoes/semana_<segunda>"
+    },
+    {
+      "id": "simba",
+      "nome": "Simba",
+      "cargo": "Publicação",
+      "tarefa": "quinta-calendario-em-ordem",
+      "dias": [
+        4
+      ],
+      "hora": "08:00 (em ordem)",
+      "entrega": "calendario/semana_<próxima segunda>"
+    },
+    {
+      "id": "simba",
+      "nome": "Simba",
+      "cargo": "Publicação",
+      "tarefa": "leticia-agendar-aprovados",
+      "dias": [
+        5
+      ],
+      "hora": "09:00",
+      "entrega": "posts agendados"
+    },
+    {
+      "id": "creuza",
+      "nome": "Creuza",
+      "cargo": "Registro",
+      "tarefa": "creuza-registro-diario",
+      "dias": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "hora": "20:00",
+      "entrega": "livro de cada cliente, Colmeia e saude/<slug>"
+    },
+    {
+      "id": "nami",
+      "nome": "Nami",
+      "cargo": "Arte",
+      "tarefa": "nami-artes-semana",
+      "dias": [
+        2,
+        3
+      ],
+      "hora": "09:00",
+      "entrega": "artes/<pautaId> de cada cliente (PNGs em reports/<slug>/artes/<semana>/)"
+    }
+  ],
+  "_correntes": "Segunda e quinta rodam como correntes em ordem (o PC liga num horário variável a partir das 7h). Se a corrente rodou e um boneco falhou dentro dela, NÃO repita a corrente inteira: avise o Jonas com o motivo. Repita a corrente (uma vez) só se ela não rodou de jeito nenhum."
+}

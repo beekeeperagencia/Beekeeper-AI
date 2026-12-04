@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fechamento de novembro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Cormorant+Garamond:wght@500;700&family=Inter:wght@400;700&family=Montserrat:wght@400;700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: arquivo de trabalho da agência, sóbrio. IDEA: pasta de fechamento com divisórias por cliente.
+   PICTURE: os próprios relatórios, cada um no visual do cliente. COLOUR and TYPE: papel claro, tinta escura, amarelo-mel da Beekeeper só nas divisórias; Inter.
+   LAYOUT: barra de divisórias no topo, relatórios empilhados, depois as imagens do dia e o registro. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f5f1,#15140f);--ink:light-dark(#1a1a1a,#ecebe6);--mel:#f2b705;--card:light-dark(#fff,#1f1e19);--linha:light-dark(#e6e3db,#34322a);--suave:light-dark(#5f5e5a,#a9a79f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.top{padding:28px max(5vw,16px) 8px;max-width:1240px;margin:0 auto}
+h1{font:700 clamp(28px,4vw,40px)/1.1 Inter,system-ui,sans-serif;margin:0 0 6px;text-wrap:balance}
+.aviso{background:var(--card);border:1px solid var(--linha);border-radius:12px;padding:12px 16px;margin:14px 0;color:var(--suave);font-size:14px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--linha);display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px)}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:999px;border:1px solid var(--linha);min-height:40px;display:flex;align-items:center}
+nav a:hover,nav a:focus-visible{border-color:var(--mel);outline:none}
+nav a.tit{background:var(--mel);color:#1a1a1a;border-color:var(--mel);font-weight:700}
+main{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px) 60px}
+h2.sec{font:700 24px/1.2 Inter,system-ui,sans-serif;margin:40px 0 12px}
+.rel{background:#fff;color:#1a1a1a;border-radius:16px;padding:28px clamp(16px,4vw,40px);margin:18px auto;max-width:820px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.06);--tinta:#1a1a1a;--suave:#5f5e5a;--linha:#e6e3db;--fundo:#fff}
+.rel header{display:flex;align-items:center;gap:16px;border-bottom:3px solid var(--cor);padding-bottom:16px;flex-wrap:wrap}
+.rel header img{height:56px;width:auto}.rel header.big img{height:150px;margin:-48px -70px}
+.rel h1{font-family:inherit;font-size:24px;font-weight:700;line-height:1.2;margin:0}.rel .sub{color:var(--suave);font-size:14px}
+.rel h2{font-family:inherit;font-size:18px;font-weight:700;margin:28px 0 10px;color:var(--cor)}
+.rel .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+.rel .kpi{background:#faf9f6;border:1px solid var(--linha);border-radius:12px;padding:14px}
+.rel .kpi small{display:block;color:var(--suave);font-size:13px}.rel .kpi b{font-size:24px}.rel .kpi span{display:block;font-size:12px;color:var(--suave)}
+.rel ul{padding-left:20px}.rel li{margin:4px 0}
+.rel table{width:100%;border-collapse:collapse}.rel td,.rel th{padding:9px 10px;border-bottom:1px solid var(--linha);text-align:left;font-size:14px}
+.rel .cresce{background:#faf9f6;border-left:4px solid var(--apoio);padding:14px 16px;margin-top:12px}
+.rel footer{margin-top:28px;color:var(--suave);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.dias{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;align-items:start}
+.dias figure{margin:0;background:var(--card);border:1px solid var(--linha);border-radius:12px;padding:8px}
+.dias img{width:100%;height:auto;display:block;border-radius:8px}.dias figcaption{font-size:14px;padding:8px 4px 2px}
+.scroll{overflow-x:auto}table.reg{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;min-width:640px}
+.reg td,.reg th{padding:10px 12px;border-bottom:1px solid var(--linha);text-align:left;font-size:14px;vertical-align:top}.reg .n{text-align:right;white-space:nowrap}
+.links a{color:inherit}
+@media(max-width:600px){.rel header.big img{height:110px;margin:-34px -50px}}
+</style></head><body>
+<div class="top"><h1>Fechamento de novembro e registro de 30/11 a 02/12</h1>
+<div class="aviso">Novembro com cobertura parcial: o livro da Creuza começou em 30/11, então os relatórios só enxergam esse dia e os números de novembro com fonte. Nas entregas do contrato, o que está "a confirmar" você completa antes de enviar. Tudo aqui é rascunho para a Amora e para você; nada foi enviado a cliente.</div></div>
+<nav><a class="tit" href="#relatorios">Relatórios</a><a href="#agsmb">AGSMB</a><a href="#altiv-capital">Altiv</a><a href="#marrom-motors">Marrom Motors</a><a href="#aprova-brasil">Aprova Brasil</a><a href="#9eixos-brasil">9eixos</a><a href="#faktor">Faktor</a><a href="#essenza-doces">Essenza Doces</a><a class="tit" href="#dia">Imagens de 02/12</a><a class="tit" href="#registro">Registro</a></nav>
+<main>
+<h2 class="sec" id="relatorios">Relatórios de novembro (7 clientes)</h2>
+<section class="rel" id="agsmb" style="--cor:#E3262C;--apoio:#0E0E0F;font-family:'Archivo',system-ui,sans-serif">
+<header><img src="img/logo-agsmb.png" alt="AGSMB"><div><h1>Relatório de novembro de 2026</h1><div class="sub">AGSMB · preparado pela Beekeeper Agência de Marketing</div></div></header>
+
+<h2>Resumo do mês</h2>
+<p>Em novembro reorganizamos os anúncios no Meta para concentrar a verba no que traz orçamento, e passamos a enviar ao Meta os contatos do CRM que viram orçamento e venda. Depois dos ajustes de 25/11, os orçamentos por semana subiram e ficaram mais baratos. A rodada de testes de novos vídeos começa em 07/12.</p>
+
+<div class="kpis">
+<div class="kpi"><small>Orçamentos por semana</small><b>18</b><span>eram 14 antes de 25/11</span></div>
+<div class="kpi"><small>Custo por orçamento</small><b>R$ 23</b><span>era R$ 35 antes de 25/11</span></div>
+<div class="kpi"><small>Conversas na semana</small><b>33</b><span>eram 28 na semana anterior</span></div>
+</div>
+
+<h2>O que fizemos</h2>
+<!-- Agrupado por área do livro da Creuza: Anúncios, Conteúdo, Google, Site, Atendimento. -->
+<h3 style="font-size:15px;margin:16px 0 4px">Anúncios</h3><ul><li>Verba organizada em R$ 70 por dia, com a maior parte nos anúncios que mais trazem conversa</li><li>4 vídeos de teste pausados para concentrar a verba nos que funcionam</li><li>Vídeo 1, que trouxe orçamentos mas nenhuma venda em novembro, trocado pelo reel de R$ 79,90</li><li>Público de quem pediu orçamento e de quem comprou criado no Meta, para os próximos testes</li></ul>
+<h3 style="font-size:15px;margin:16px 0 4px">Rastreamento</h3><ul><li>26 contatos novos do CRM enviados ao Meta; no total, 113 pessoas, 46 orçamentos e 8 vendas já estão na conta</li><li>Envio automático do CRM às segundas e quintas religado</li></ul>
+<h3 style="font-size:15px;margin:16px 0 4px">Conteúdo</h3><ul><li>Vídeo novo editado, que abre com o carro batido e a pergunta "Amanhã vai trabalhar como?"</li></ul>
+<h3 style="font-size:15px;margin:16px 0 4px">Relatórios</h3><ul><li>Relatório completo do dia 30/11 com números, mudanças por campanha e próximos passos</li></ul>
+
+<h2>Entregas do contrato</h2>
+<table><tr><th>Entrega</th><th>Combinado</th><th>Feito</th></tr><tr><td>Relatório Semanal</td><td>4x no mês</td><td>1 registrado (30/11)</td></tr><tr><td>Solicitar Vendas</td><td>4x no mês</td><td>a confirmar</td></tr></table>
+
+<h2>Próximos passos</h2>
+<ul><li>07/12: o vídeo novo entra no teste e os pausados voltam em rodízio</li><li>Seguir enviando os contatos do CRM ao Meta toda segunda e quinta</li><li>Leitura semanal dos números toda segunda</li></ul>
+
+<div class="cresce"><b>Para crescer mais rápido</b><br>Hoje o contrato cobre só os anúncios. Com 2 Reels e 2 artes por semana no Instagram, os anúncios ganham material novo para testar e a marca fica mais conhecida antes do clique.</div>
+
+<footer><span>Beekeeper Agência de Marketing · Goiânia</span><span>Fontes: Meta Ads da AGSMB, CRM EzChat e análise de 30/11/2026</span></footer>
+</section>
+<section class="rel" id="altiv-capital" style="--cor:#071845;--apoio:#D6B06A;font-family:'Poppins',system-ui,sans-serif">
+<header><img src="img/logo-altiv-capital.png" alt="Altiv Capital Imobiliário"><div><h1>Relatório de novembro de 2026</h1><div class="sub">Altiv Capital Imobiliário · preparado pela Beekeeper Agência de Marketing</div></div></header>
+
+<h2>Resumo do mês</h2>
+<p>Novembro fechou com o site bem maior e mais forte no Google: páginas para 24 cidades de Goiás e páginas de serviço ajustadas ao que as pessoas buscam. O Perfil da Empresa ganhou posts, área de atendimento e horário novo. Também deixamos prontos stories, posts e um carrossel para as redes.</p>
+
+<div class="kpis">
+<div class="kpi"><small>Páginas no site</small><b>62</b><span>24 delas de cidades de Goiás</span></div>
+<div class="kpi"><small>Posts no Perfil do Google</small><b>3</b><span>em 30/11</span></div>
+<div class="kpi"><small>Shorts revisados</small><b>12</b><span>mais 1 Short novo publicado</span></div>
+</div>
+
+<h2>O que fizemos</h2>
+<!-- Agrupado por área do livro da Creuza: Anúncios, Conteúdo, Google, Site, Atendimento. -->
+<h3 style="font-size:15px;margin:16px 0 4px">Google e site</h3><ul><li>Páginas de 24 cidades de Goiás no ar, mais uma página para quem é de outros estados</li><li>Páginas de home equity, refinanciamento, alienação fiduciária e capital de giro ajustadas às buscas reais</li><li>Artigo novo sobre CET e como comparar propostas</li><li>3 posts no Perfil do Google, área de atendimento e horário atualizados</li><li>Revisão completa do site, do Perfil e dos cadastros em diretórios</li></ul>
+<h3 style="font-size:15px;margin:16px 0 4px">Conteúdo</h3><ul><li>20 stories de bom dia com fotos de imóveis</li><li>9 posts de feed e o carrossel "Por que escolher a Altiv"</li><li>12 Shorts e o canal do YouTube revisados, e o Short "Território Nacional" publicado</li></ul>
+
+<h2>Entregas do contrato</h2>
+<table><tr><th>Entrega</th><th>Combinado</th><th>Feito</th></tr><tr><td>Postagem Google</td><td>4x no mês</td><td>3 registradas (30/11)</td></tr><tr><td>Visita</td><td>3x no mês</td><td>a confirmar</td></tr></table>
+
+<h2>Próximos passos</h2>
+<ul><li>Plano de dezembro com anúncios no Meta e no Google, de segunda a sábado</li><li>Ativar a conta do Google Ads assim que o pagamento for cadastrado</li><li>Publicar no Perfil os posts dos artigos novos</li><li>Concluir os cadastros em diretórios que pedem acesso do Matheus</li></ul>
+
+<div class="cresce"><b>Para crescer mais rápido</b><br>Com 2 Reels e 2 artes por semana, o conteúdo que já está pronto ganha ritmo e os anúncios de dezembro chegam a um perfil mais ativo. Toda peça segue com "sujeito à análise de crédito".</div>
+
+<footer><span>Beekeeper Agência de Marketing · Goiânia</span><span>Fontes: site e Search Console da Altiv, Perfil da Empresa no Google e YouTube (30/11/2026)</span></footer>
+</section>
+<section class="rel" id="marrom-motors" style="--cor:#a43f21;--apoio:#1b0e0a;font-family:'Montserrat',system-ui,sans-serif">
+<header><img src="img/logo-marrom-motors.png" alt="Marrom Motors"><div><h1>Relatório de novembro de 2026</h1><div class="sub">Marrom Motors · preparado pela Beekeeper Agência de Marketing</div></div></header>
+
+<h2>Resumo do mês</h2>
+<p>Em novembro o Google Ads ficou mais eficiente: o custo por contato caiu pela metade entre outubro e meados de novembro. No Google, o site aparece em média na primeira página. Fechamos o mês com uma revisão completa de anúncios, site, Perfil e Meta, e com dois vídeos de depoimento publicados.</p>
+
+<div class="kpis">
+<div class="kpi"><small>Custo por contato no Google Ads</small><b>R$ 6,19</b><span>13 a 18/11; era R$ 12,09 na semana de 19/10</span></div>
+<div class="kpi"><small>Posição média no Google</small><b>6,9</b><span>últimos 28 dias até 01/12, com 60 cliques</span></div>
+<div class="kpi"><small>Aparições no Google</small><b>10,4 mil</b><span>últimos 28 dias até 01/12</span></div>
+</div>
+
+<h2>O que fizemos</h2>
+<!-- Agrupado por área do livro da Creuza: Anúncios, Conteúdo, Google, Site, Atendimento. -->
+<h3 style="font-size:15px;margin:16px 0 4px">Anúncios</h3><ul><li>Análise completa do Google Ads (18/11) e revisão de anúncios, site, Perfil e Meta (30/11)</li></ul>
+<h3 style="font-size:15px;margin:16px 0 4px">Google</h3><ul><li>Revisões do Perfil e da busca do Google em 02/11 e 16/11</li></ul>
+<h3 style="font-size:15px;margin:16px 0 4px">Conteúdo</h3><ul><li>2 Shorts "O que dizem nossos clientes" publicados no YouTube</li></ul>
+
+<h2>Entregas do contrato</h2>
+<table><tr><th>Entrega</th><th>Combinado</th><th>Feito</th></tr><tr><td>Notícia Blog</td><td>4x no mês</td><td>a confirmar</td></tr><tr><td>Publicação Google</td><td>4x no mês</td><td>a confirmar</td></tr><tr><td>Publicação Fotos Google</td><td>4x no mês</td><td>a confirmar</td></tr><tr><td>Visita Semanal</td><td>3x no mês</td><td>a confirmar</td></tr></table>
+
+<h2>Próximos passos</h2>
+<ul><li>Recarregar o saldo do Google Ads para a campanha voltar a rodar</li><li>Ler em 07/12 o resultado das mudanças de 30/11</li><li>Publicar a oferta de troca de óleo e as respostas às avaliações no Perfil</li></ul>
+
+<div class="cresce"><b>Para crescer mais rápido</b><br>Com 2 Reels e 2 artes por semana, os depoimentos e as dicas de manutenção viram presença constante, e o Google Ads ganha apoio de quem já conhece a oficina.</div>
+
+<footer><span>Beekeeper Agência de Marketing · Goiânia</span><span>Fontes: Google Ads (análise de 18/11/2026), Search Console (28 dias até 01/12/2026) e YouTube</span></footer>
+</section>
+<section class="rel" id="aprova-brasil" style="--cor:#1F3FFF;--apoio:#F7B500;font-family:'Poppins',system-ui,sans-serif">
+<header><img src="img/logo-aprova-brasil.png" alt="Aprova Brasil"><div><h1>Relatório de novembro de 2026</h1><div class="sub">Aprova Brasil · preparado pela Beekeeper Agência de Marketing</div></div></header>
+
+<h2>Resumo do mês</h2>
+<p>Novembro foi o mês de preparar a Aprova para os anúncios: diagnóstico do site, do Perfil do Google e da conta de anúncios, e um plano de 90 dias. No fim do mês, o WhatsApp novo passou a funcionar na plataforma de atendimento e ficou ligado à página para os anúncios.</p>
+
+<div class="kpis">
+<div class="kpi"><small>Artes de anúncio</small><b>5</b><span>prontas para o Meta</span></div>
+<div class="kpi"><small>Vídeo 6</small><b>2 versões</b><span>37 s e 32 s</span></div>
+</div>
+
+<h2>O que fizemos</h2>
+<!-- Agrupado por área do livro da Creuza: Anúncios, Conteúdo, Google, Site, Atendimento. -->
+<h3 style="font-size:15px;margin:16px 0 4px">Diagnóstico e plano</h3><ul><li>Análise do site e estrutura dos anúncios no Meta (16/11)</li><li>Plano estratégico de 90 dias (16/11)</li><li>Análise do Perfil do Google (23/11)</li></ul>
+<h3 style="font-size:15px;margin:16px 0 4px">Atendimento</h3><ul><li>WhatsApp 99177-1084 ligado à plataforma de atendimento, com teste de mensagem aprovado</li><li>Atendentes convidados para a equipe comercial</li></ul>
+<h3 style="font-size:15px;margin:16px 0 4px">Anúncios</h3><ul><li>WhatsApp novo ligado à página, pronto para anúncios de clique no WhatsApp</li><li>5 artes de anúncio nas cores da marca</li><li>Vídeo 6 editado em duas versões</li></ul>
+
+<h2>Entregas do contrato</h2>
+<table><tr><th>Entrega</th><th>Combinado</th><th>Feito</th></tr><tr><td>Relatório Semanal</td><td>4x no mês</td><td>a confirmar</td></tr><tr><td>Solicitar Vendas</td><td>4x no mês</td><td>a confirmar</td></tr></table>
+
+<h2>Próximos passos</h2>
+<ul><li>Publicar a campanha de dezembro depois de acertar o horário de atendimento</li><li>Confirmar os números de associados para usar a versão completa do Vídeo 6</li><li>Trocar o número de WhatsApp no Google e no Instagram</li></ul>
+
+<div class="cresce"><b>Para crescer mais rápido</b><br>Com 2 Reels e 2 artes por semana, a Aprova reforça a confiança de quem chega pelos anúncios e procura a marca antes de pedir a cotação.</div>
+
+<footer><span>Beekeeper Agência de Marketing · Goiânia</span><span>Fontes: análises de 16 e 23/11/2026 e configuração de 30/11/2026</span></footer>
+</section>
+<section class="rel" id="9eixos-brasil" style="--cor:#25282a;--apoio:#e1ff00;font-family:'Inter',system-ui,sans-serif">
+<header class="big"><img src="img/logo-9eixos-brasil.png" alt="9eixos Brasil"><div><h1>Relatório de novembro de 2026</h1><div class="sub">9eixos Brasil · preparado pela Beekeeper Agência de Marketing</div></div></header>
+
+<h2>Resumo do mês</h2>
+<p>Em novembro os anúncios geraram 6 orçamentos e 1 venda. Os orçamentos vieram de dois vídeos, V5 e Remoção, e no fim do mês a campanha passou a rodar só com eles. O ponto principal agora é a qualidade do contato e o fechamento, mais do que o custo por conversa.</p>
+
+<div class="kpis">
+<div class="kpi"><small>Investimento em novembro</small><b>R$ 1.054</b><span>Meta Ads</span></div>
+<div class="kpi"><small>Orçamentos</small><b>6</b><span>4 do V5 e 2 do Remoção, pelo CRM</span></div>
+<div class="kpi"><small>Vendas</small><b>1</b><span>CRM de novembro</span></div>
+</div>
+
+<h2>O que fizemos</h2>
+<!-- Agrupado por área do livro da Creuza: Anúncios, Conteúdo, Google, Site, Atendimento. -->
+<h3 style="font-size:15px;margin:16px 0 4px">Anúncios</h3><ul><li>Campanha de Leads com os dois vídeos que trouxeram orçamento: V5 e Remoção</li><li>Pausados os vídeos que não geraram orçamento: Incêndio, Cavalo e V2</li><li>Medição da conta conferida</li></ul>
+<h3 style="font-size:15px;margin:16px 0 4px">Relatórios</h3><ul><li>Resumo dos ajustes de 25 a 30/11, com o que o comercial precisa fazer</li></ul>
+
+<h2>Entregas do contrato</h2>
+<table><tr><th>Entrega</th><th>Combinado</th><th>Feito</th></tr><tr><td>Relatório Semanal</td><td>3x no mês</td><td>1 registrado (30/11)</td></tr><tr><td>Solicitar Vendas</td><td>3x no mês</td><td>a confirmar</td></tr><tr><td>Visitas Mensais</td><td>3x no mês</td><td>a confirmar</td></tr></table>
+
+<h2>Próximos passos</h2>
+<ul><li>Acompanhar os vídeos V5 e Remoção e decidir se a campanha antiga volta</li><li>Avaliar a plataforma de atendimento proposta, se ela devolver ao Meta quem virou orçamento</li><li>Alinhar com o comercial o retorno rápido a cada contato</li></ul>
+
+<div class="cresce"><b>Para crescer mais rápido</b><br>Com 2 Reels e 2 artes por semana, os serviços que mais vendem ganham exposição e os anúncios ganham vídeos novos para testar.</div>
+
+<footer><span>Beekeeper Agência de Marketing · Goiânia</span><span>Fontes: Meta Ads da 9eixos e CRM de novembro de 2026</span></footer>
+</section>
+<section class="rel" id="faktor" style="--cor:#0B3B36;--apoio:#E8B04B;font-family:system-ui,system-ui,sans-serif">
+<header><img src="img/logo-faktor.png" alt="Faktor"><div><h1>Relatório de novembro de 2026</h1><div class="sub">Faktor · preparado pela Beekeeper Agência de Marketing</div></div></header>
+
+<h2>Resumo do mês</h2>
+<p>No fim de novembro a Faktor ganhou os anúncios de três vagas e um e-mail próprio para o RH. Tudo ficou pronto para o lançamento do site novo, que entrou no ar em 01/12.</p>
+
+
+
+<h2>O que fizemos</h2>
+<!-- Agrupado por área do livro da Creuza: Anúncios, Conteúdo, Google, Site, Atendimento. -->
+<h3 style="font-size:15px;margin:16px 0 4px">Conteúdo</h3><ul><li>3 anúncios de vaga: Analista Fiscal, Analista Contábil e Consultor(a) Comercial, só com os benefícios</li></ul>
+<h3 style="font-size:15px;margin:16px 0 4px">Site e e-mail</h3><ul><li>E-mail rh@faktorcontabilidade.com.br criado e funcionando</li></ul>
+
+<h2>Entregas do contrato</h2>
+<table><tr><th>Entrega</th><th>Combinado</th><th>Feito</th></tr><tr><td>Postagem Google</td><td>4x no mês</td><td>a confirmar</td></tr><tr><td>Relatório Semanal</td><td>4x no mês</td><td>a confirmar</td></tr><tr><td>Solicitar Vendas</td><td>4x no mês</td><td>a confirmar</td></tr><tr><td>Visita Semanal</td><td>2x no mês</td><td>a confirmar</td></tr></table>
+
+<h2>Próximos passos</h2>
+<ul><li>Acompanhar o site novo no Google e no Bing</li><li>Seguir com os posts nos Perfis do Google e os Shorts programados</li></ul>
+
+<div class="cresce"><b>Para crescer mais rápido</b><br>Com 2 Reels e 2 artes por semana, os temas da reforma tributária viram conteúdo frequente e trazem empresários para o site novo.</div>
+
+<footer><span>Beekeeper Agência de Marketing · Goiânia</span><span>Fontes: trabalhos entregues em 30/11/2026</span></footer>
+</section>
+<section class="rel" id="essenza-doces" style="--cor:#2D4633;--apoio:#C08A4E;font-family:'Cormorant Garamond',system-ui,sans-serif">
+<header><img src="img/logo-essenza-doces.png" alt="Essenza Doces"><div><h1>Relatório de novembro de 2026</h1><div class="sub">Essenza Doces · preparado pela Beekeeper Agência de Marketing</div></div></header>
+
+<h2>Resumo do mês</h2>
+<p>Em novembro montamos a base visual da Essenza para as redes: carrosséis que mostram cada camada das tortas, modelos de post e uma leva de stories. Tudo sem preço e com as fotos de produto centralizadas, pronto para a temporada de Natal.</p>
+
+<div class="kpis">
+<div class="kpi"><small>Carrosséis Anatomia</small><b>6</b><span>banoffee, escocesa, cookies, maracujá, limão e Ferrero</span></div>
+<div class="kpi"><small>Stories novos</small><b>25</b><span>bom dia, diários e interativos</span></div>
+<div class="kpi"><small>Modelos de post</small><b>7</b><span>incluindo encomendas de Natal</span></div>
+</div>
+
+<h2>O que fizemos</h2>
+<!-- Agrupado por área do livro da Creuza: Anúncios, Conteúdo, Google, Site, Atendimento. -->
+<h3 style="font-size:15px;margin:16px 0 4px">Conteúdo</h3><ul><li>Carrossel "Anatomia da Banoffee" com 7 slides e uma avaliação real do Google</li><li>Mais 5 carrosséis Anatomia: escocesa, cookies, maracujá, limão e Ferrero</li><li>7 modelos de post de feed: enquete, ranking, encomendas de Natal e 4 editoriais</li><li>24 stories com fotos de produto e a versão em stories de "As 5 mais pedidas"</li></ul>
+
+<h2>Entregas do contrato</h2>
+<table><tr><th>Entrega</th><th>Combinado</th><th>Feito</th></tr><tr><td colspan="3">Sem entregas fixas no contrato deste mês.</td></tr></table>
+
+<h2>Próximos passos</h2>
+<ul><li>Campanha de Natal com posts, stories de bom dia e vídeo de venda</li><li>Publicar os 3 posts de Natal no Perfil do Google</li><li>Divulgar a oficina "Cartões de Natal" de 06/12</li></ul>
+
+<div class="cresce"><b>Para crescer mais rápido</b><br>O ritmo combinado de 2 Reels e 2 artes por semana mantém a Essenza presente no feed durante todo o Natal.</div>
+
+<footer><span>Beekeeper Agência de Marketing · Goiânia</span><span>Fontes: artes produzidas em 30/11/2026</span></footer>
+</section>
+<h2 class="sec" id="dia">"O que foi feito hoje", 02/12</h2>
+<div class="dias"><figure><img src="img/dia-essenza-doces.png" alt="O que foi feito hoje: Essenza Doces" loading="lazy"><figcaption>Essenza Doces</figcaption></figure><figure><img src="img/dia-aprova-brasil.png" alt="O que foi feito hoje: Aprova Brasil" loading="lazy"><figcaption>Aprova Brasil</figcaption></figure><figure><img src="img/dia-altiv-capital.png" alt="O que foi feito hoje: Altiv" loading="lazy"><figcaption>Altiv</figcaption></figure></div>
+<h2 class="sec" id="registro">Registro: entradas por dia e o que ficou em aberto</h2>
+<div class="scroll"><table class="reg"><thead><tr><th>Cliente</th><th class="n">30/11</th><th class="n">01/12</th><th class="n">02/12</th><th>Em aberto</th></tr></thead><tbody><tr><td>AGSMB</td><td class="n">8</td><td class="n">0</td><td class="n">0</td><td>nada</td></tr><tr><td>Altiv</td><td class="n">9</td><td class="n">7</td><td class="n">3</td><td>posts do Perfil travados sem o Chrome do Matheus; plano de dezembro, página de anúncio e vídeo da Andressa esperam seu ok; Google Ads espera o pagamento do Matheus</td></tr><tr><td>Marrom Motors</td><td class="n">3</td><td class="n">6</td><td class="n">2</td><td>Pix de R$ 900 do Google Ads; respostas às avaliações; oferta de troca de óleo</td></tr><tr><td>Aprova Brasil</td><td class="n">4</td><td class="n">1</td><td class="n">5</td><td>campanha de dezembro em rascunho: 3 decisões antes de publicar</td></tr><tr><td>Essenza Doces</td><td class="n">3</td><td class="n">3</td><td class="n">3</td><td>posts de Natal no Perfil travados sem login da Erika; canal da oficina de 06/12</td></tr><tr><td>Dr. Sérgio Almeida</td><td class="n">0</td><td class="n">5</td><td class="n">1</td><td>resposta sobre consulta e estacionamento; indexação de 3 artigos travada</td></tr><tr><td>Faktor</td><td class="n">2</td><td class="n">4</td><td class="n">0</td><td>nada</td></tr><tr><td>9eixos</td><td class="n">3</td><td class="n">0</td><td class="n">1</td><td>proposta da Umbler em avaliação</td></tr><tr><td>Weligton Maxcar</td><td class="n">0</td><td class="n">2</td><td class="n">0</td><td>Wellington confirmar dados antes de gravar</td></tr><tr><td>Beekeeper (agência)</td><td class="n">2</td><td class="n">19</td><td class="n">3</td><td>custos fixos e DAS; Reportei e Tintim; código do WhatsApp; mensagem da Suriella; rastreador espera a Meta</td></tr><tr><td>Center Pet Feliz</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td>sem conversas desde 30/11</td></tr></tbody></table></div>
+<p class="links" style="font-size:14px;color:var(--suave)">97 entradas no total, no livro de cada cliente (reports/&lt;cliente&gt;/registro) e na <a href="https://claude.ai/artifact/W8fT6QboVAUzrpT1LvP5hy">Colmeia</a>. Saúde dos clientes, resumos e relatórios também estão no <a href="https://claude.ai/artifact/5zp7VMrXMNrQddiqfAGTsu">Escritório</a>.</p>
+</main></body></html>

@@ -30,7 +30,7 @@
 "Quem vive do volante passa o dia na rua: mais quilômetro, mais trânsito, mais chance de uma batida. E é justamente esse motorista que mais escuta não, ou que recebe a cotação com um acréscimo no fim."
 
 ### Ponto central
-"Na Aprova Brasil, o uso para aplicativo e táxi entra no seu plano sem taxa adicional. Você roda tranquilo, com amparo em colisão, roubo, furto, danos a terceiros e assistência 24 horas em todo o Brasil."
+"Na Aprova Brasil, o uso para aplicativo e táxi entra no seu plano sem taxa adicional. Você roda tranquilo, com amparo em colisão, roubo, furto, danos a terceiros e assistência 24 horas."
 
 ### Pré-conclusão
 "E no plano Platinum, se o carro precisar de oficina, você conta com carro reserva por até 30 dias pra não perder as corridas."
@@ -51,6 +51,6 @@
 - Táxi: "Olá, equipe Aprova! Sou taxista e quero uma cotação para o meu carro. (vídeo: táxi)" · palavra **táxi**
 
 ## Texto para o anúncio (Meta Ads)
-**Texto principal:** Você trabalha com o carro e já recebeu cotação de proteção com acréscimo por isso? Na Aprova Brasil, o uso para aplicativo e táxi entra no plano sem taxa adicional. Colisão, roubo, furto, danos a terceiros e assistência 24h em todo o Brasil. Associação em Goiânia desde 2011. Peça sua cotação pelo WhatsApp.
+**Texto principal:** Você trabalha com o carro e já recebeu cotação de proteção com acréscimo por isso? Na Aprova Brasil, o uso para aplicativo e táxi entra no plano sem taxa adicional. Colisão, roubo, furto, danos a terceiros e assistência 24h. Associação em Goiânia desde 2011. Peça sua cotação pelo WhatsApp.
 **Título:** Aplicativo e táxi sem taxa adicional
 **Descrição:** Cotação pelo WhatsApp

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "reg-20261130-faktor-1",
+  "data": "2026-11-30",
+  "slug": "faktor",
+  "cliente": "Faktor",
+  "clienteId": "c-1785418993065",
+  "area": "Conteúdo",
+  "subarea": "Arte e carrossel",
+  "titulo": "Fiz 3 anúncios de vaga (Analista Fiscal, Analista Contábil e Consultor Comercial)",
+  "resultado": "Artes 1080x1350 no padrão do modelo, refeitas listando só os benefícios, sem valores. Vagas registradas no cadastro da Faktor.",
+  "numeros": {
+   "artes": 3
+  },
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "8f862583-030a-409b-88c6-520c952c201d",
+  "gravadoEm": "2026-12-02T23:32:26.399Z",
+  "atualizadoEm": "2026-12-02T23:33:06.071Z"
+ },
+ {
+  "id": "reg-20261130-faktor-2",
+  "data": "2026-11-30",
+  "slug": "faktor",
+  "cliente": "Faktor",
+  "clienteId": "c-1785418993065",
+  "area": "Site e páginas",
+  "subarea": "Técnico",
+  "titulo": "Criei o e-mail rh@faktorcontabilidade.com.br no Titan",
+  "resultado": "Conta ativa no Titan e conferida no Portal da HostGator; acesso por app.titan.email. A conta rh repetida no cPanel continua lá até o Jonas confirmar a exclusão.",
+  "numeros": {},
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "8f862583-030a-409b-88c6-520c952c201d",
+  "gravadoEm": "2026-12-02T23:32:26.400Z",
+  "atualizadoEm": "2026-12-02T23:33:06.072Z"
+ }
+]

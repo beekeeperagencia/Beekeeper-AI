@@ -1,0 +1,11 @@
+{"cliente":"Aprova Brasil","slug":"aprova-brasil","data":"2026-12-02",
+"subtitulo":"O atendimento pelo WhatsApp foi organizado para receber os contatos da campanha de dezembro.",
+"logo":"C:/Users/Jonas/Desktop/Aprova Brasil/LP/assets/img/logo-aprova-brasil.png","logoFundo":"claro",
+"tema":{"fundo":"#022559","fundo2":"#0A3A8C","destaque":"#F7B500","texto":"#FEFEFE","fonte":"Poppins"},
+"kpis":[{"numero":"355","rotulo":"conversas antigas organizadas num setor separado"},{"numero":"17","rotulo":"slides na apresentação da Aprova"}],
+"blocos":[
+ {"icone":"atendimento","titulo":"Atendimento no WhatsApp","itens":[{"destaque":"Conversas antigas separadas","texto":": os contatos novos chegam limpos para o comercial"},{"destaque":"Cada atendente vê só as suas conversas","texto":", sem misturar os contatos"},{"destaque":"3 respostas rápidas novas","texto":" para agilizar o primeiro contato"}]},
+ {"icone":"anuncios","titulo":"Anúncios","itens":[{"destaque":"Medição do site conferida","texto":", pronta para acompanhar as visitas que vêm dos anúncios"},{"destaque":"Estudo dos anúncios do mercado e do histórico da conta","texto":": o vídeo do carro batido no pátio é o que mais chamou atenção"}]},
+ {"icone":"relatorio","titulo":"Apresentação","itens":[{"destaque":"Apresentação da Aprova pronta","texto":", com 17 slides nas cores da marca, para a TV e em PDF"}]}],
+"proximos":["Acertar o horário de atendimento antes de ligar a campanha","Publicar a campanha de dezembro","Definir o atendimento em 25/12 e 31/12"],
+"site":"aprovabrasil.org.br"}

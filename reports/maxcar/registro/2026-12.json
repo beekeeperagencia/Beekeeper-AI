@@ -1,0 +1,42 @@
+[
+ {
+  "id": "reg-20261201-maxcar-1",
+  "data": "2026-12-01",
+  "slug": "maxcar",
+  "cliente": "Weligton Maxcar",
+  "clienteId": "c-1790864190479",
+  "area": "Tráfego pago",
+  "subarea": "Leitura e relatório",
+  "titulo": "Conferi a conta da Maxcar",
+  "resultado": "Só a campanha PRINCIPAL roda, com V1, V3 e a IMG4. A campanha IMAGENS está pausada e não gasta.",
+  "numeros": {},
+  "arquivos": [],
+  "status": "feito",
+  "motivo": "",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "50697884-8d98-403d-96bc-3f56168160c1",
+  "gravadoEm": "2026-12-02T23:32:26.659Z"
+ },
+ {
+  "id": "reg-20261201-maxcar-2",
+  "data": "2026-12-01",
+  "slug": "maxcar",
+  "cliente": "Weligton Maxcar",
+  "clienteId": "c-1790864190479",
+  "area": "Conteúdo",
+  "subarea": "Texto e roteiro",
+  "titulo": "Corrigi os 5 roteiros de gravação",
+  "resultado": "Os roteiros passaram na checagem automática. Antes de gravar, o Wellington precisa confirmar a tabela de preços, o orçamento da funilaria, as diárias do carro reserva e o ano mínimo aceito.",
+  "numeros": {
+   "roteiros": 5
+  },
+  "arquivos": [],
+  "status": "aguardando_cliente",
+  "motivo": "o Wellington confirmar os dados antes da gravação",
+  "entregaDoMes": "",
+  "origem": "conversa",
+  "sessao": "50697884-8d98-403d-96bc-3f56168160c1",
+  "gravadoEm": "2026-12-02T23:32:26.660Z"
+ }
+]

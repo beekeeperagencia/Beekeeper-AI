@@ -114,6 +114,7 @@ def cmd_auditar_google(args):
     p.add_argument("--saida")
     a = p.parse_args(args)
     exp = google.ler(a.arquivo)
+    exp.linhas.sort(key=lambda r: -(r.get("custo") or 0))  # export real traz centenas de termos sem ordem
     achados = google.auditar_termos(exp.linhas)
     texto = relatorio.rascunho(a.cliente, f"Google Ads ({exp.nivel})", exp, achados, relatorio.COLUNAS_GOOGLE,
                                relatorio.FORMULAS_GOOGLE, google.IDENTIDADE, eh_sintetico([a.arquivo], a.sintetico),

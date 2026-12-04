@@ -1,0 +1,1006 @@
+{
+ "dia": "2026-12-02",
+ "sessoes": [
+  {
+   "id": "a3213132-7789-43f6-a99b-21f914a52f4b",
+   "pasta": "C--Users-Jonas-Desktop-altiv-lp",
+   "cliente": {
+    "nome": "Altiv Capital Imobiliário",
+    "id": "c-1786579825867",
+    "slug": "altiv-capital"
+   },
+   "pedidos": [
+    {
+     "h": "05:34",
+     "t": "revise os audios, algumas partes estão sem som... e deixa as aniamações que criou nos vídeos passarem por mais tempo."
+    },
+    {
+     "h": "05:50",
+     "t": "me atualize"
+    },
+    {
+     "h": "05:59",
+     "t": "crie uma versão dois, não gostei da parte do fale com nossos especialistas, ficou vazio, tire essa animação no final. Mude apenas isso, mantenha o resto. E crie uma versão dois, não apague o antigo."
+    },
+    {
+     "h": "06:08",
+     "t": "me atualize do processo"
+    }
+   ],
+   "feitos": [
+    {
+     "h": "05:52",
+     "t": "O vídeo revisado está pronto em 4K e em 1080: áudio completo em todos os trechos e animações mais longas na tela. As 5 tomadas separadas também foram refeitas com som. Nada foi publicado."
+    },
+    {
+     "h": "06:11",
+     "t": "A versão 2 está pronta em 4K e em 1080, sem o \"afasta e revela\" do final; o resto é igual à versão 1. Os arquivos da versão 1 continuam na pasta, sem mudança. Nada foi publicado."
+    }
+   ],
+   "respostas": [
+    "Faço a versão 2 sem o \"afasta e revela\" do final: o vídeo segue em tela cheia até o fim de tela. Os arquivos da versão 1 ficam como estão.",
+    "O final da versão 2 já está conferido: a Andressa segue em tela cheia até o fim de tela. Agora a versão 2 está exportando em 4K, o que leva cerca de 10 minutos. Os arquivos da versão 1 continuam na pasta, sem mudança.\n\nComo o \"afasta e revela\" saiu, a última frase ficaria sem legenda. Por isso coloquei a legenda dela no mesmo estilo do resto: \"Entre em contato\", \"com os nossos especialistas\", \"e faça sua simulação\". Fora isso, está tudo igual à versão 1.",
+    "**Atualização às 06h09**\n- **Versão 2 em 4K:** 768 de 940 quadros renderizados, cerca de 82%. Faltam uns 2 a 3 minutos para renderizar e mais 1 minuto para montar o arquivo.\n- **Depois disso:**\n  - gero a versão 2 em 1080 para o Meta;\n  - confiro o som do vídeo inteiro;\n  - te mando.\n- **A versão 1** continua na pasta, sem mudança.",
+    "A versão 2 está pronta e mandei acima a versão em 1080.\n\n**O que mudou**\n- Saiu a animação \"Fale com os nossos especialistas\" do final. A Andressa fica em tela cheia até entrar o fim de tela com logo, \"Faça a sua simulação\", WhatsApp e \"Sujeito à análise de crédito\".\n- A última frase ganhou legenda no mesmo estilo do resto, para o trecho não ficar sem texto.\n- Todo o resto continua igual à versão 1: efeitos, tempos, áudio e cor.\n\n**Conferido**\n- 4K, 31,3 segundos.\n- Nenhum trecho sem som durante a fala.\n- Volume em -13,9 LUFS.\n\n**Arquivos na pasta `edicao`** (a versão 1 não foi apagada)\n- `altiv-financiamento-andressa-4k.mp4` e `altiv-financiamento-andressa-1080-meta.mp4`: versão 1.\n- `altiv-financiamento-andressa-v2-4k.mp4` e `altiv-financiamento-andressa-v2-1080-meta.mp4`: versão 2.\n- `tomadas-certas/`: as 5 falas separadas."
+   ],
+   "titulo": "ALTIV CAPITAL",
+   "cwd": "C:\\Users\\Jonas\\Desktop\\beekeeper-efeitos",
+   "inicio": "2026-12-02T08:34:24.952Z",
+   "fim": "2026-12-02T09:11:54.213Z",
+   "agendada": false
+  },
+  {
+   "id": "5f2f8607-684c-4f4e-ab28-3ea8a7cf8b8e",
+   "pasta": "C--Users-Jonas-Desktop-Beekeeper-LP-Meta-Ads",
+   "cliente": {
+    "nome": "Beekeeper (agência)",
+    "id": "",
+    "slug": "beekeeper"
+   },
+   "pedidos": [
+    {
+     "h": "06:24",
+     "t": "[Request interrupted by user for tool use]"
+    }
+   ],
+   "feitos": [],
+   "respostas": [],
+   "titulo": "Creuza: registrar o dia na Colmeia (20h)",
+   "cwd": "C:\\Users\\Jonas\\Desktop\\Beekeeper LP Meta Ads",
+   "inicio": "2026-12-02T08:35:27.006Z",
+   "fim": "2026-12-02T09:24:22.655Z",
+   "agendada": true
+  },
+  {
+   "id": "6d176695-8ebe-4f8d-ad81-effd83367a42",
+   "pasta": "C--Users-Jonas-Desktop-Essenza-Doces",
+   "cliente": {
+    "nome": "Essenza Doces",
+    "id": "cmwv15hqjxj370",
+    "slug": "essenza-doces"
+   },
+   "pedidos": [
+    {
+     "h": "07:12",
+     "t": "Não precisa"
+    },
+    {
+     "h": "07:27",
+     "t": "em anexo, segue caminho para as fotos tiradas ontem na Essenza. Preciso que crie artes diversas para mim, feed, stories carrosel, todas com foco no natal. Vou deixar as iamgens aqui pra vc criar livremente. edite as fotos, trabalhe as fotos... quero algo profissional. tb desenvolva artes de bom dia com foco no natal SEMPRE LMEBRAR DO LAYOUT DA ESSENZA"
+    },
+    {
+     "h": "07:40",
+     "t": "vou editar as fotos e te envio novamente, não gostei de nenhuma arte, aguarde"
+    },
+    {
+     "h": "14:50",
+     "t": "crie artes de bom dia para com essas imagens... quero bem natalino. crie 3 artes para cada dia da semana"
+    },
+    {
+     "h": "15:00",
+     "t": "AGORA COM AS MESMAS IMAGENS, CRIE ARTES PARA FEED E STORIES. PELO MENOS 15 OPÇÕES DE CADA. DEIXE AS FOTOS CONTRALIZADAS. PRECISO DESSAS ARTES PERFEITAS PARA POSTAGEM"
+    },
+    {
+     "h": "15:12",
+     "t": "EM ALGUMAS A LOGO DA ESSENZA FICOU EM CIMA DO ENDEREÇO, AJUSTE PFV"
+    },
+    {
+     "h": "15:27",
+     "t": "@\"C:\\Users\\Jonas\\Desktop\\Essenza Doces\\Natal\\Vídeos\\Vídeo 1\\IMG_6593.MOV\" limpe ao redor da torta, deixe só a torta sobre a mesa. Quero o vídeo limpo."
+    },
+    {
+     "h": "15:31",
+     "t": "@\"C:\\Users\\Jonas\\Desktop\\Essenza Doces\\Natal\\Vídeos\\Vídeo 4\\IMG_6668.MOV\" faça o mesmo com a de maracurjá"
+    },
+    {
+     "h": "15:45",
+     "t": "@\"C:\\Users\\Jonas\\Downloads\\copy_5CE06C72-4501-42D7-A36F-C8C31C193F97.MOV\" vamos editar um vídeo... já fiz os cortes e sobreposições de imagem. preciso que me entregue ele em alta resolução quero um vídeo interativo e natalino... atençção aos detalhes elimine os ruidos, sons de fundo legendas animadas, esse vpideo tem o intuito de venda."
+    },
+    {
+     "h": "15:49",
+     "t": "sem transcrição, mantenha como está"
+    },
+    {
+     "h": "16:03",
+     "t": "faça os ajustes necessários nos cortes... cortou o final...link na bio, ajuste isso pfv tb"
+    },
+    {
+     "h": "16:16",
+     "t": "cortou o link na bio de nvo, ela falando"
+    },
+    {
+     "h": "16:40",
+     "t": "cadê as legendas, colocar... animadas, para o natal"
+    },
+    {
+     "h": "16:45",
+     "t": "Já escolhi"
+    },
+    {
+     "h": "16:47",
+     "t": "continuar sem trancrição, leia o vídeo e acrescente as legendas"
+    },
+    {
+     "h": "16:49",
+     "t": "[Request interrupted by user for tool use]"
+    },
+    {
+     "h": "16:53",
+     "t": "leia novamente o vídeo venda-natal-4k e capte totalmente o áudio dela e traga a legenda, comece toda a sua análise novamente."
+    },
+    {
+     "h": "17:03",
+     "t": "quanto tmepio"
+    },
+    {
+     "h": "17:06",
+     "t": "melhore a colocação da legenda, traga uma fonte mais leve, natalina, escolha uma boa, vc é designer também para ver isso. traga uma trilha de natal de leve no fundo. lembre-se o objetivo é vender o doce no natal."
+    },
+    {
+     "h": "17:20",
+     "t": "link do pc onde está"
+    }
+   ],
+   "feitos": [
+    {
+     "h": "07:12",
+     "t": "A campanha de Natal está pronta: 10 peças sem preço (capa e uma peça por torta, em feed e stories), com as 4 fotos tratadas e centralizadas, em artes/campanha-natal. As duas fotos das tortas juntas não chegaram como arquivo e ficaram de fora."
+    },
+    {
+     "h": "07:18",
+     "t": "O carrossel de Natal da Torta Sonho de Valsa está pronto: 7 slides em 2160×2700, com fotos tratadas e centralizadas, detalhes natalinos e sem preço. Há também um PDF, tudo em artes/carrosseis/sonho-de-valsa. As descrições das camadas vieram da foto e precisam de confirmação da Erika."
+    },
+    {
+     "h": "07:36",
+     "t": "Fiz 25 peças de Natal no layout da Essenza com as fotos de ontem, tratadas e centralizadas: 6 posts de feed, um carrossel de 6 slides, 6 stories e 7 bom dia de Natal, todos sem preço. Estão no ZIP em artes/natal."
+    },
+    {
+     "h": "14:54",
+     "t": "Fiz 21 stories de bom dia de Natal, 3 por dia, com as suas fotos editadas, centralizadas e sem preço. Estão no ZIP em artes/bom-dia-natal, separadas por pasta de dia."
+    },
+    {
+     "h": "14:58",
+     "t": "Os 21 stories de bom dia de Natal foram refeitos com as fotos centralizadas: cada torta ou a Erika fica inteira e no meio do quadro. O ZIP em artes/bom-dia-natal foi atualizado."
+    },
+    {
+     "h": "15:07",
+     "t": "Fiz 15 posts de feed e 15 stories de Natal com as suas fotos editadas, centralizadas e sem preço, no mesmo visual do bom dia. Estão no ZIP em artes/natal-campanha. As descrições das tortas ainda precisam da conferência da Erika."
+    },
+    {
+     "h": "15:13",
+     "t": "Nos 15 stories de Natal, a logo agora fica abaixo da linha do endereço, sem sobrepor. Conferi o rodapé de todos e o ZIP em artes/natal-campanha foi atualizado."
+    },
+    {
+     "h": "15:15",
+     "t": "As artes de Sonho de Valsa, Maracujá e Pêssego estão prontas no mesmo modelo da de Limão, alternando vermelho e verde, em feed e stories em alta. Estão em artes/natal-campanha com os números 16 a 18."
+    },
+    {
+     "h": "15:29",
+     "t": "O vídeo da torta de limão foi recortado para mostrar só a torta sobre a bancada: o micro-ondas e a tigela saíram e o quadro acompanha a torta. As cores foram convertidas do HDR do iPhone. A mão colocando os limões continua aparecendo, porque não dá para apagá-la sem gerar imagem artificial."
+    },
+    {
+     "h": "15:34",
+     "t": "O vídeo da torta de maracujá foi recortado em volta da torta e o quadro a acompanha centralizada, com as cores convertidas do HDR. Fica em Natal/Vídeos/Vídeo 4/editados. A mão com a colher e o pote continuam aparecendo, porque fazem parte da montagem."
+    },
+    {
+     "h": "15:48",
+     "t": "O áudio do vídeo de venda já está limpo e a montagem natalina está pronta: neve, selo \"Natal Essenza\", legendas animadas e chamada final para o WhatsApp. Falta a transcrição da fala, que depende de você escolher o arquivo de voz no seletor do ElevenLabs. Depois disso, gero as legendas e exporto o vídeo em 4K."
+    },
+    {
+     "h": "16:00",
+     "t": "O vídeo de venda de Natal foi exportado em 4K (2160×3840) com a voz limpa, a neve, o selo \"Natal Essenza\", a barra de progresso e a chamada final para o WhatsApp, sem legendas. Também há uma cópia em 1080p, as duas em artes/reels/essenza-reels/out."
+    },
+    {
+     "h": "16:14",
+     "t": "O vídeo de venda foi reexportado com 35,7 s, em 4K e em 1080p. A fala vai até o fim com \"link na bio\", os produtos ficam à mostra na última cena, os cortes têm transição suave e a chamada virou um encerramento separado. Os arquivos estão em artes/reels/essenza-reels/out."
+    },
+    {
+     "h": "16:18",
+     "t": "O áudio do vídeo de venda foi refeito com a duração completa e em sincronia: o \"link na bio\" agora aparece inteiro. As versões 4K e 1080p em artes/reels/essenza-reels/out foram atualizadas."
+    },
+    {
+     "h": "16:44",
+     "t": "Abri o seletor do ElevenLabs para transcrever a fala e gerar as legendas animadas. O arquivo de voz limpa, com a duração completa, está em Natal/Vídeos/voz-limpa-venda.mp3. As legendas só entram no vídeo depois da transcrição."
+    },
+    {
+     "h": "16:45",
+     "t": "O arquivo de voz ainda não chegou ao ElevenLabs: o seletor continua esperando o envio e nada foi transcrito nem cobrado. Sem a transcrição, as legendas ainda não entram no vídeo."
+    },
+    {
+     "h": "17:05",
+     "t": "O vídeo de venda está pronto, com legendas animadas da fala completa da Erika transcrita no computador, voz limpa até o \"link na bio\" e o encerramento de Natal. As versões 4K e 1080p estão em artes/reels/essenza-reels/out."
+    },
+    {
+     "h": "17:17",
+     "t": "O vídeo de venda está atualizado em 4K e 1080p: legendas em Cormorant itálico num cartão verde com filete dourado, no alto da tela, e trilha natalina de caixinha de música por baixo da voz. Os arquivos estão em artes/reels/essenza-reels/out."
+    }
+   ],
+   "respostas": [
+    "Legendas reposicionadas e com fonte nova. Agora estou gerando a trilha de Natal e exportando o vídeo final.",
+    "Fiz os ajustes e estou exportando a versão final em 4K e 1080p. Deve levar uns 10 a 12 minutos; te mando assim que terminar.\n\n**Legendas, como designer:**\n- **Posição:** saíram de cima do pescoço da Erika e foram para o alto, sobre a parede, logo abaixo do selo \"Natal Essenza\". Ali não cobrem o rosto nem as tortas, e ficam abaixo da barra do Instagram.\n- **Fonte:** **Cormorant Garamond itálico**, a mesma família da marca, em vez do texto pesado em maiúsculas. É uma serifa elegante, de convite de Natal, e combina com o visual da Essenza.\n- **Cartão:** o texto fica num cartão verde translúcido com filete dourado, para ler bem em qualquer fundo, até na cena do limão.\n- **Animação:** a palavra que ela está falando acende em dourado com um leve brilho. As palavras de venda (sobremesa, Essenza, torta, afeto, limão, maracujá, ceia, sabor, encomende, link na bio) ganham uma estrelinha dourada que gira ao aparecer.\n- **Frases maiores:** as legendas mostram trechos mais longos por vez, para a leitura fluir.\n\n**Trilha de Natal:**\n- **Música:** uma **caixinha de música com guizos** tocando o refrão de \"Jingle Bells\", leve e com um pouco de ambiência.\n- **Direitos:** compus a trilha aqui mesmo.…",
+    "O vídeo está pronto. Mandei a prévia em 1080p, e as duas versões foram atualizadas em `artes/reels/essenza-reels/out`:\n- **`venda-natal-4k.mp4`:** 2160×3840, 234 MB, para postar.\n- **`venda-natal-1080p.mp4`:** 1080×1920, 54 MB, para o WhatsApp.\n\n**Legendas:**\n- **Posição:** ficam no alto, sobre a parede, logo abaixo do selo \"Natal Essenza\". Conferi nos quadros: não cobrem o rosto da Erika nem as tortas, e funcionam também na cena do limão e na dos produtos.\n- **Visual:** Cormorant Garamond itálico, a fonte da marca, num cartão verde translúcido com filete dourado.\n- **Animação:** a palavra que ela está falando acende em dourado, e as palavras de venda ganham uma estrelinha dourada.\n\n**Trilha:** a caixinha de música com guizos, em \"Jingle Bells\", fica bem baixa por baixo da voz e abaixa sozinha quando a Erika fala. A fala continua clara, no mesmo volume de antes. A trilha também ficou salva à parte em `Natal/Vídeos/trilha-natal-caixinha.wav`, para usar em outros vídeos.\n\n**Ponto de atenção:** no encerramento, a música termina em fade e fica bem discreta. Se quiser que ela apareça mais nesses últimos 3 segundos, eu aumento.",
+    "Estão nesta pasta do seu computador:\n\n**`C:\\Users\\Jonas\\Desktop\\Essenza Doces\\artes\\reels\\essenza-reels\\out`**\n\n- [venda-natal-4k.mp4](artes/reels/essenza-reels/out/venda-natal-4k.mp4): versão para postar.\n- [venda-natal-1080p.mp4](artes/reels/essenza-reels/out/venda-natal-1080p.mp4): versão mais leve, para o WhatsApp.\n\nPara abrir a pasta direto no Explorador de Arquivos:\n\n```powershell\nexplorer \"C:\\Users\\Jonas\\Desktop\\Essenza Doces\\artes\\reels\\essenza-reels\\out\"\n```"
+   ],
+   "titulo": "ESSENZA DOCES",
+   "cwd": "C:\\Users\\Jonas\\Desktop\\Essenza Doces",
+   "inicio": "2026-12-02T10:08:59.034Z",
+   "fim": "2026-12-02T20:20:39.401Z",
+   "agendada": false
+  },
+  {
+   "id": "956c32b6-a0fc-4576-8923-adaac2ac3e55",
+   "pasta": "C--Users-Jonas-AppData-Local-Claude-Data-claude-pzs8sxrjxfjjc-scratch-workspaces-7509ea8a-de1c-4a29-a881-757ab0a7db2c-ec85e03c-ad36-4b29-aa80-8f6045239641-scratch-2026-11-16-4ae462",
+   "cliente": {
+    "nome": "Aprova Brasil",
+    "id": "c-aprova-brasil",
+    "slug": "aprova-brasil"
+   },
+   "pedidos": [
+    {
+     "h": "07:45",
+     "t": "O CAPI META ADS DA UMBLER ESTÁ CONECTADO JÁ NO NÚMERO, TUDO OK? NAVEGADOR CONECTADO, OS 2 ATENDENTES JÁ ACEITARAM O EMAIL CONVITE, NÓS TBM TEMOS ACESSO, ORGANIZE TUDO MAS TUDO DA UMBLER ´PARA DEIXAR 100%"
+    },
+    {
+     "h": "07:51",
+     "t": "Sim, pode tirar"
+    },
+    {
+     "h": "07:55",
+     "t": "QUANTO TEMPO"
+    },
+    {
+     "h": "08:11",
+     "t": "TD OK"
+    },
+    {
+     "h": "08:14",
+     "t": "FOI UMA PERGUNTA"
+    },
+    {
+     "h": "08:42",
+     "t": "Como funciona o CAPI da meta?"
+    },
+    {
+     "h": "08:45",
+     "t": "Nós possuimos o plano com o cAPI na umbler, já confiramos?"
+    },
+    {
+     "h": "08:48",
+     "t": "Sim, monta a pergunta"
+    },
+    {
+     "h": "09:20",
+     "t": "Confirme o pixel da Aprova se está tudo ok e configurado"
+    },
+    {
+     "h": "10:33",
+     "t": "Antes disso, os meninos vão ver a conversa um do outro dentro da umbler? não pode, quem puxar o atendimento tem que ver só ele"
+    },
+    {
+     "h": "10:38",
+     "t": "calma, o gustavo consegue ver todos essas conversas ainda, eu quero que ele veja apenas oque começar a partir de agora, além desse primeiro contato 1309 que ele está fazendo teste agora, não quero q ele tenha acesso as conversas anteriores, somente oque começar na campanha, ou seja: LEAD > AGUARDANDO ELE PUXOU? > TELA DELE - SOMENTE DELA THACILA NÃO CONSEGUE VISUALIZAR"
+    },
+    {
+     "h": "10:48",
+     "t": "o gustavo ainda, consegue visualizar todas as conversas, eu quero que ele lê apenas as deles!!"
+    },
+    {
+     "h": "11:24",
+     "t": "ele vê somente 2 conversas agora e a thacyla vendo todas. o gustavo mandou mensagem e não sumiu para ela"
+    },
+    {
+     "h": "11:29",
+     "t": "sumiu, melhorou. as conversãs são previcadas, mas eles conseguem v er uma previa dos atendimentos ainda, tem como tirar 100% ou somente isso?"
+    },
+    {
+     "h": "16:53",
+     "t": "esquece por enquanto"
+    },
+    {
+     "h": "16:55",
+     "t": "vamos lá, umbler conectado, tudo ok? pixel cadastrado? tudo pronto no meta ads? para começar a campanha?"
+    },
+    {
+     "h": "17:05",
+     "t": "Se alimente antes da AGSMB, oque fazemos por lá que está gerando muitos orçamentos: <pasted_content id=\"ff8c\"> # Playbook: roteiro de vídeo para vender proteção veicular > Origem: padrão de formato extraído dos roteiros do segmento feitos pela agência em nov/2026, a pedido do Jonas (17/11/2026). Anonimizado: sem cliente, número, oferta, frase ou execução de nenhum roteiro. · Status: a validar (pro…"
+    },
+    {
+     "h": "17:12",
+     "t": "colocamos 1500 até 31/12 temos essa verba, dividir o total para durar até essa data."
+    },
+    {
+     "h": "17:24",
+     "t": "Não não, vamos lá. agora ative o senior meta ads gestor de tráfego /ads:ads e pense bem antes de criar qualquer campanha, desenhe para mim a estrutura e os criativos que vão subir por imagem. vc já tem acesso aos 5 vídeos, certo? e as imagens? vamos lá, foco. estude biblioteca de anuncios, Solidy beneficios, AGV, APVS, TOP BRASIL. vamos fazer a melhor campanha, melhor do que a AGSMB."
+    },
+    {
+     "h": "17:30",
+     "t": "Quais cortes?"
+    },
+    {
+     "h": "17:34",
+     "t": "Não altere nada no vídeo, sem cortes, use como está? oque o guia não aprova?"
+    },
+    {
+     "h": "17:34",
+     "t": "não corte nada.. use como está!!!!!!!!!"
+    },
+    {
+     "h": "17:35",
+     "t": "9 por dia para teste? vai demorar demais meu amigo, outra coisa, vamos rodar a campanha de segunda a sábado, somente. 08h as 21h"
+    },
+    {
+     "h": "17:37",
+     "t": "Ok. me envie uma imagem mostrando o nom eda campanha, objetivo, dados, publico, localização, e os criativos que vão subir,. resumiundo o importante."
+    },
+    {
+     "h": "17:40",
+     "t": "Por que não leads? agsmb está com leads."
+    },
+    {
+     "h": "17:41",
+     "t": "Vc mudou leads pq eu pedi? pq vai mudar? não concorde comigo se eu estiver errado.."
+    },
+    {
+     "h": "17:41",
+     "t": "Como assim cadastro???"
+    },
+    {
+     "h": "17:41",
+     "t": "Ok - pode fazer."
+    },
+    {
+     "h": "18:01",
+     "t": "Abre o upload de novo"
+    },
+    {
+     "h": "18:02",
+     "t": "onde eu subo as mídias???"
+    },
+    {
+     "h": "18:05",
+     "t": "onde agora"
+    },
+    {
+     "h": "18:05",
+     "t": "https://business.facebook.com/asset_library/ad_accounts?business_id=24643962098532144&global_scope_id=24643962098532144&ad_account=120230869542470389 antes de eu subir, estude se tem algum criativo aqui melhor que o meu! urgente!!! para vender"
+    },
+    {
+     "h": "18:08",
+     "t": "Não, qual o nome dele? p eu achar"
+    },
+    {
+     "h": "18:12",
+     "t": "não usar, colaboradora antiga. uasr somente os nossos mesmo. acabei de subir. as imagens subiu? onde estão elas?"
+    },
+    {
+     "h": "18:15",
+     "t": "LINK CORRETO PARA EU CRIAR"
+    },
+    {
+     "h": "18:16",
+     "t": "[Request interrupted by user]"
+    },
+    {
+     "h": "18:21",
+     "t": "PRONTO"
+    },
+    {
+     "h": "18:48",
+     "t": "me envie aqui por imagem tudo que vc fez, objetivo, nome, criativiosops, preços, publico, etc."
+    },
+    {
+     "h": "20:12",
+     "t": "altere o publico até 64 anos"
+    }
+   ],
+   "feitos": [
+    {
+     "h": "07:51",
+     "t": "A Umbler está revisada: canal online, 3 respostas rápidas novas e guia atualizado. A CAPI do Meta não existe na Umbler; o Meta conta as conversas sozinho pela página. Thacila e Gustavo ainda aparecem como convidados, não como atendentes ativos."
+    },
+    {
+     "h": "08:05",
+     "t": "A apresentação da Aprova está pronta: 17 slides 16:9 nas cores e com o logo da Aprova, em HTML para a TV e em PDF, na pasta Apresentacoes. O funil da Umbler está limpo para a campanha."
+    },
+    {
+     "h": "08:48",
+     "t": "Conferi na conta: a Aprova está no plano Impulso (3 atendentes, R$ 562,14/mês), não no Essencial. O plano tem API e Webhooks, mas não tem CAPI do Meta pronto, e o canal Starter não recebe o código do clique do anúncio."
+    },
+    {
+     "h": "09:21",
+     "t": "O pixel da Aprova está ativo e recebe PageView do site atual, pelo navegador e pelo servidor (qualidade 6,1). Não registra o clique no WhatsApp, e a LP nova ainda não tem o pixel. Um site de terceiros na Vercel usou o pixel em novembro."
+    },
+    {
+     "h": "10:35",
+     "t": "O Gustavo agora só vê as próprias conversas na Umbler (\"Somente conversas dos meus grupos\"). A Thacila ainda é convidada, e o convite não permite editar permissões; aplico a mesma regra quando ela entrar."
+    },
+    {
+     "h": "10:46",
+     "t": "As 355 conversas antigas foram privadas e agora são só da conta da Aprova; Gustavo e Thacila não as veem. A 8277-1309 do teste continua com o Gustavo. Falta decidir o que acontece quando um contato antigo volta a escrever."
+    },
+    {
+     "h": "10:54",
+     "t": "As 355 conversas antigas foram para o setor Histórico, e o Gustavo agora só tem acesso ao setor Comercial, para onde vão os leads novos. Ele precisa atualizar a página (F5) para ver a mudança. A Thacila recebe a mesma regra quando aceitar o convite."
+    },
+    {
+     "h": "11:26",
+     "t": "A Thacila agora tem a mesma regra do Gustavo: só o setor Comercial e só as conversas dela. As 2 que o Gustavo vê são o 1309 dele e um contato novo ainda sem dono na fila, como deve ser. Os dois precisam atualizar a página (F5)."
+    },
+    {
+     "h": "11:31",
+     "t": "Gustavo e Thacila estão com \"Nenhum contato\": a lista de Contatos, com os 356 antigos e as prévias, saiu da tela deles. Eles continuam atendendo pelas Conversas e pelo funil. Precisam atualizar a página (F5) e testar."
+    },
+    {
+     "h": "16:55",
+     "t": "Conta Meta Ads ativa, com forma de pagamento e o pixel funcionando hoje; nenhuma campanha ativa ainda. Não consegui ver a Umbler nem o saldo do Pix porque o Chrome está desconectado da extensão. A campanha ainda não foi montada."
+    },
+    {
+     "h": "17:06",
+     "t": "Li o playbook da agência e o histórico da conta da Aprova, e escrevi o plano da campanha: 80/20 Principal e Teste, mensagem pronta por anúncio, etiqueta de origem e cruzamento com a Umbler. Nada foi criado no Meta. Faltam a verba diária e a aprovação dos criativos."
+    },
+    {
+     "h": "17:12",
+     "t": "O Pix caiu, R$ 1.500 de saldo. Para durar até 31/12 começando amanhã: R$ 45 por dia (R$ 36 no conjunto Principal e R$ 9 no Teste), já contando o imposto do Meta. Plano atualizado; nada foi criado na conta."
+    },
+    {
+     "h": "17:29",
+     "t": "Estudei Solidy, APVS, AGV e Top Brasil na Biblioteca de Anúncios e assisti os 5 vídeos editados. Desenhei a estrutura: Conjunto A com 3 vídeos (R$ 36/dia), Conjunto B com 3 artes (R$ 9/dia) e a fila de rodízio. Os 5 vídeos têm uma frase a cortar antes de subir. Nada foi criado no Meta."
+    },
+    {
+     "h": "17:30",
+     "t": "Mapeei os cortes dos 5 vídeos: só sai a frase proibida ou não confirmada, de 1,3 a 4,6 s por vídeo. A fala continua natural depois de cada corte. Nada foi cortado ainda."
+    },
+    {
+     "h": "17:34",
+     "t": "Registrado como decisão AB-006: os 5 vídeos sobem exatamente como estão, sem cortes. Os 3 vídeos do conjunto Principal estão prontos para a campanha; os outros 2 entram no rodízio. Nada foi criado no Meta ainda."
+    },
+    {
+     "h": "17:36",
+     "t": "Recalculado para segunda a sábado, das 8h às 21h: são 25 dias até 31/12, cerca de R$ 52,70 por dia rodado. A proposta é 60/40: R$ 790 no Principal e R$ 527 no Teste, em orçamento vitalício, que é o único que aceita horário programado. Nada foi criado no Meta."
+    },
+    {
+     "h": "17:38",
+     "t": "A imagem de resumo da campanha está pronta e foi enviada: nome, objetivo, destino, local, público, período, programação, verba e os 6 criativos com a mensagem pronta de cada um. Nada foi criado no Meta ainda."
+    },
+    {
+     "h": "17:40",
+     "t": "Objetivo trocado para Cadastros (Leads) com destino WhatsApp e meta \"maximizar conversas\"; plano e imagem de resumo atualizados. Quando houver retorno de leads ao Meta (CAPI ou API oficial), a meta muda para \"leads\" sem recomeçar. Nada foi criado no Meta ainda."
+    },
+    {
+     "h": "18:00",
+     "t": "A campanha e os 2 conjuntos estão em rascunho, com o número 99177-1084, seg–sáb das 8h às 21h e R$ 790 / R$ 527. Nada foi publicado. Faltam os 6 anúncios, que dependem do envio das 3 mídias de vídeo e das 3 artes, que ainda não chegaram à conta."
+    },
+    {
+     "h": "18:02",
+     "t": "A janela de envio de mídia do Meta está aberta de novo para a conta da Aprova. A campanha e os 2 conjuntos continuam em rascunho, e nada foi publicado. Os anúncios saem assim que os IDs dos 6 arquivos chegarem."
+    },
+    {
+     "h": "18:03",
+     "t": "Meu envio direto para a conta não está liberado e os vídeos (130 a 150 MB) passam do limite de envio pelo Chrome. Você sobe os 6 arquivos na Biblioteca de mídia da conta da Aprova. Campanha e conjuntos continuam em rascunho, e nada foi publicado."
+    },
+    {
+     "h": "18:06",
+     "t": "O estudo da conta mostra que o vídeo antigo do carro batido no pátio é o campeão, com uns 5% de CTR em 7 anúncios. Isso é cerca de 4 vezes o resto. O estudo foi salvo no plano da campanha. Os 6 arquivos ainda não foram subidos e nada foi publicado."
+    },
+    {
+     "h": "18:12",
+     "t": "Os 5 vídeos chegaram na conta e já estão prontos: os 3 da campanha estão com a duração original, sem corte. As 3 artes não subiram. Campanha e conjuntos continuam em rascunho, e nada foi publicado."
+    },
+    {
+     "h": "18:47",
+     "t": "A campanha está pronta como rascunho no Meta: 2 conjuntos e 6 anúncios, sem nenhum erro. Ainda não foi publicada. O bot do WhatsApp continua dizendo 8h–18h, de segunda a sexta, e os anúncios rodam até as 21h e também no sábado."
+    },
+    {
+     "h": "18:52",
+     "t": "A imagem com tudo o que foi montado na campanha está enviada e salva na pasta 2026-12-02_estrutura. A campanha continua em rascunho: nada foi publicado. Antes de publicar faltam três coisas: o horário de atendimento, desligar a resposta automática antiga e decidir sobre 25/12 e 31/12."
+    },
+    {
+     "h": "20:15",
+     "t": "Nada foi alterado: os 2 conjuntos continuam com idade de 21 a 65+ e Público Advantage+ ligado, em rascunho. A mudança para 64 depende de você escolher entre travar a idade ou deixar como sugestão."
+    }
+   ],
+   "respostas": [
+    "A campanha está montada no Meta como **rascunho**, e o Meta não apontou nenhum erro. Nada foi publicado.\n\n**Conjunto A: vídeos (R$ 790)**\n- A1 Carro dos sonhos\n- A2 Carro próprio, parcelas\n- A3 Motorista de aplicativo\n\n**Conjunto B: artes (R$ 527)**\n- B1 Conta do conserto\n- B2 Terceiros\n- B3 Moto\n\n**Configuração, igual nos dois conjuntos:**\n- WhatsApp 62 9177-1084, otimizado para conversas.\n- Goiânia num raio de 40 km, só quem mora lá, de 21 a 65+ anos.\n- De 03/12 às 8h até 31/12, de segunda a sábado, das 8h às 21h.\n- Cada anúncio abre o WhatsApp com a sua própria mensagem pronta.\n- Os vídeos estão como você mandou, sem corte e sem filtro.\n- Os recursos automáticos do Meta que mexem no criativo (filtro, corte e texto gerado) estão desligados.\n\nGerei as prévias dos 6 anúncios, mas os links são longos demais para colar aqui. Para ver como ficou, abra o rascunho no [Gerenciador de Anúncios](https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=1279649720379979&selected_campaign_ids=120253163269210389).\n\nAnotei os IDs de tudo no fim de [2026-12-02_plano-campanha-whatsapp.md](../../2026-12-02_plano-campanha-whatsapp.md). Também fechei a aba da biblioteca de mídia no Chrome.\n\n*…",
+    "Estou conferindo um detalhe antes de te mandar a imagem: o vídeo do anúncio A3 mostra a legenda \"Você, taxista,\" e preciso confirmar se é o vídeo certo.",
+    "Te mandei a imagem com a campanha inteira como está no Meta:\n\n- **Nome e objetivo:** `META_Leads-WhatsApp_Goiânia_Cotação_Dez26`, objetivo Cadastros, com destino WhatsApp +55 62 9177-1084.\n- **Público:** pessoas que moram em Goiânia ou num raio de 40 km, de 21 a 65+ anos, todos os gêneros.\n- **Período:** de 03/12 a 31/12, de segunda a sábado, das 8h às 21h.\n- **Verba:** R$ 1.500 no total. O Conjunto A (vídeos) fica com R$ 790 e o Conjunto B (artes) com R$ 527.\n- **Anúncios:** os 6, cada um com miniatura, nome, título, texto e a mensagem que já chega escrita no WhatsApp.\n- **Igual em todos:** a saudação automática e o botão \"Enviar mensagem\". Nenhum ajuste automático do Meta está ligado.\n\nAntes de mandar, conferi uma coisa: no A3 (motorista de aplicativo) aparece a legenda \"Você, taxista,\". O vídeo está certo: é o do motorista de aplicativo, com 33,7 s. O vídeo do taxista, que tem 46,7 s, não entrou na campanha.\n\nO que ainda falta antes de publicar está no quadro amarelo da imagem:\n- **Horário de atendimento:** o robô diz 8h às 18h, de segunda a sexta, mas os anúncios rodam até 21h e também no sábado.\n- **Resposta automática antiga** do 99177: a Aprova precisa desligar.\n- **25/12 e …",
+    "Na maioria dos casos, não vale a pena desligar. Só desligue se houver um motivo de negócio para ninguém com 65+ ver o anúncio. Corrijo o que pus na pergunta anterior: lá marquei \"travar\" como recomendado e, pensando melhor, não é.\n\n**Por que não desligar aqui:**\n- **Verba pequena e conta nova:** são R$ 790 e R$ 527 para cerca de 25 dias, e a conta ainda não tem histórico de conversas. Com o Advantage+, o Meta procura sozinho quem chama no WhatsApp. Desligado, ele fica mais preso, e o custo por conversa costuma subir.\n- **O público já é bem fechado:** só quem mora em Goiânia e num raio de 40 km.\n- **O ganho é pequeno:** quem tem 65+ é uma fatia pequena do público. Travar a idade economiza pouco e tira do Meta a liberdade de achar o público mais barato.\n- **Essa faixa também compra:** quem tem 65+ tem carro e contrata proteção veicular.\n\n**Quando desligar faz sentido:**\n- A Aprova não aceita associado com 65+, ou cobra diferente dessa idade.\n- A Aprova não quer atender esse público no WhatsApp.\n\nNesses casos, cada conversa com quem tem 65+ é dinheiro jogado fora, e vale travar.\n\nSe não houver uma regra assim, eu deixaria \"21 a 64\" como sugestão, com o Advantage+ ligado. O Meta priori…"
+   ],
+   "titulo": "APROVA BRASIL",
+   "cwd": "C:\\Users\\Jonas\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\7509ea8a-de1c-4a29-a881-757ab0a7db2c\\ec85e03c-ad36-4b29-aa80-8f6045239641\\scratch-2026-11-16-4ae462",
+   "inicio": "2026-12-02T10:45:11.124Z",
+   "fim": "2026-12-02T23:15:19.707Z",
+   "agendada": false
+  },
+  {
+   "id": "e226e774-81d7-4baa-93f2-1f8366eba5ec",
+   "pasta": "C--Users-Jonas-Desktop-Beekeeper-LP-Meta-Ads",
+   "cliente": {
+    "nome": "Beekeeper (agência)",
+    "id": "",
+    "slug": "beekeeper"
+   },
+   "pedidos": [
+    {
+     "h": "10:08",
+     "t": "[Request interrupted by user for tool use]"
+    },
+    {
+     "h": "10:27",
+     "t": "eai"
+    }
+   ],
+   "feitos": [
+    {
+     "h": "10:28",
+     "t": "O bom-dia de 02/12 e o status da Letícia estão gravados no painel. A Creuza não registrou o dia 01/12 porque parou num pedido de permissão, e eu não repeti a tarefa. Hoje não há nada esperando sua aprovação."
+    }
+   ],
+   "respostas": [
+    "Conferindo a Creuza: a rodada de ontem à noite só começou às 5h35 de hoje e parou no meio. Vou ver o motivo.",
+    "Fiz a conferência sem o comando de hora que você recusou. Agora vou gravar o bom-dia no painel.",
+    "Pronto, Jonas. O bom-dia de hoje (02/12) está gravado no painel, junto com o status da Letícia:\n\n1. **A Creuza não registrou o dia 01/12.** Às 20h o PC estava desligado, então a rodada só começou às 5h35 de hoje. Ela parou num pedido de permissão para rodar um comando. Como é caso de permissão, não rodei de novo.\n2. **O que você precisa fazer:** abra a tarefa `creuza-registro-diario` e libere os comandos `node` com \"Sempre permitir\". Depois clique em **Executar agora**. Se não fizer isso, a rodada de hoje às 20h vai travar no mesmo ponto. E deixe o PC ligado nesse horário.\n3. **Desde ontem às 8h, só a Creuza estava na agenda.** Brad, Dandara e Amora ainda não rodaram nenhuma vez. Rossi e Chiara rodaram em 30/11, mas o painel não tem a pauta nem os textos dessa semana: só existe a pauta da Marrom de 27/11.\n4. **Nada esperando você:** as 12 ideias da Marrom estão aprovadas. Dos 10 padrões visuais, 9 foram aprovados e o da Aprova Brasil você mandou corrigir as cores.\n5. **Saúde dos clientes:** ainda não há dados, porque a Creuza não gravou nenhuma ficha. Hoje não dá para dizer se algum cliente está no vermelho.\n\nNão registrei a hora exata da gravação. Você recusou o comando que lia o …"
+   ],
+   "titulo": "Letícia (gerente): conferir a equipe e o bom-dia (7h45)",
+   "cwd": "C:\\Users\\Jonas\\Desktop\\Beekeeper LP Meta Ads",
+   "inicio": "2026-12-02T10:59:58.979Z",
+   "fim": "2026-12-02T13:28:30.419Z",
+   "agendada": true
+  },
+  {
+   "id": "2afdf5b4-4d6e-4027-8951-cb4fd3248f0d",
+   "pasta": "C--Users-Jonas-Desktop-Beekeeper-LP-Meta-Ads",
+   "cliente": {
+    "nome": "Beekeeper (agência)",
+    "id": "",
+    "slug": "beekeeper"
+   },
+   "pedidos": [
+    {
+     "h": "08:50",
+     "t": "ontem gasto no cartão PJ da empresa, 40 de gasolina ontem + 10 de salgado hoje somar com a despesa atual."
+    },
+    {
+     "h": "08:50",
+     "t": "Apaga os 250, agora vamos ter conrtrole total, só deixa oque eu pedi para vc lançar até então"
+    },
+    {
+     "h": "08:54",
+     "t": "a despesa do cartão ao todo é 500,90, do cartão PJ, e tenho que já pagar ele agora 10/12, ou seja, é uma despesa ainda de novembro como que está sendo feito hoje: vc somou o cartão pj quando te passei um valor e agora está coloacndo o salgado, gaoslina separados, mas são débitos gerados dentro do cartão também, eu queria que nesse cartão pj houvesse o valor total e o valor que gera ele, entende? e…"
+    },
+    {
+     "h": "08:59",
+     "t": "Vou passar ele para o PJ. Mas ainda não"
+    },
+    {
+     "h": "09:03",
+     "t": "novebrm temos gastos, e vamos juntar a faatura do cartão PJ, que está em 500,90. juntar sempre a partir de agora porém eu quero dentro do sistema ver oque esse cartão está gastando, conseguimos? R$ 324,00 Equipamento Ipad 11 a16 R$ 59,99 Armazenamento google gmail drive R$ 6,35 Elenlabs R$ 8,06 Vídeos R$ 52,50 Tripe 360 K e F R$ 40,00 gasolina R$ 10,00 salgado"
+    },
+    {
+     "h": "09:08",
+     "t": "são 10 parcelas do ipad google foi anual, só em novembro 2027 e o suporte são 7 parcelas"
+    },
+    {
+     "h": "09:10",
+     "t": "a primeira. lembre-se, lançar nos débitos de novembro, pois vamos pagar agora em dezembro. softwares tambem, mescle, teve chatgpt nesse mês, por isso maior. mescle não, abra e coloque preços corretos, e retire o PJ em dezembro, vou trazer para vc depois oque tem no cartão PJ"
+    }
+   ],
+   "feitos": [
+    {
+     "h": "08:50",
+     "t": "Lancei no cartão PJ a gasolina de R$ 40 (01/12) e o salgado de R$ 10 (02/12). Os dois caem na fatura de 10/12, que agora soma R$ 500,90. Dezembro continua com uma previsão de R$ 250 de gasolina, separada desses gastos."
+    },
+    {
+     "h": "08:51",
+     "t": "Apaguei da Colmeia as previsões de gasolina de R$ 250 de jan a out/2027. A de dezembro já não estava mais lá. Agora o financeiro tem só o que você mandou lançar, os custos fixos e as mensalidades. Dezembro prevê R$ 1.442,60 de saída e R$ 11.867,40 de sobra."
+    },
+    {
+     "h": "08:57",
+     "t": "O cartão PJ agora aparece no financeiro como uma linha só: fatura de R$ 500,90, vencendo em 10/12, com as compras de 03/11 a 02/12. Ao clicar nela abre o que compõe o valor, e \"Paguei a fatura\" dá baixa em tudo. Corrigi também a entrada de dezembro, que é R$ 14.310."
+    },
+    {
+     "h": "09:04",
+     "t": "Na Colmeia, a fatura do cartão PJ de 10/12 (R$ 500,90) agora mostra item por item: iPad, armazenamento do Google, ElevenLabs, vídeos, tripé, gasolina e salgado. A aba Cartão PJ mostra no que cada fatura foi gasta. As faturas de janeiro e fevereiro (R$ 384,53 cada) continuam sem detalhe."
+    },
+    {
+     "h": "09:08",
+     "t": "Na fatura de 10/12, o iPad 11 (A16) agora é parcela de 10, o tripé é parcela de 7 e o Google ficou como plano anual, com a próxima cobrança em nov/2027. As parcelas futuras ainda não foram lançadas, porque falta saber em que número cada uma está."
+    },
+    {
+     "h": "09:12",
+     "t": "A fatura do cartão PJ de R$ 500,90 agora é despesa de novembro, mesmo sendo paga em 10/12. Ela saiu de dezembro, e iPad e tripé estão como parcela 1. Na Colmeia, clicar em \"Ferramentas e softwares\" abre cada software com o preço dele. A fatura de janeiro foi tirada até você trazer as compras de dezembro do cartão."
+    }
+   ],
+   "respostas": [
+    "Corrigi na Colmeia:\n- **iPad 11 (A16):** parcelado em 10x de R$ 324. Eu tinha lido \"11 a 16\" como parcela 11 de 16, mas era o modelo e o chip do iPad.\n- **Tripé/suporte 360 K&F:** parcelado em 7x de R$ 52,50.\n- **Armazenamento Google:** plano anual. A próxima cobrança fica anotada para **novembro/2027** e ele não entra como custo mensal.\n\nAs faturas de janeiro e fevereiro (R$ 384,53) batem quase certinho com **iPad R$ 324 + tripé R$ 52,50 + Vídeos de uns R$ 8**. Isso mostra que o iPad, o tripé e o \"Vídeos\" se repetem todo mês.\n\nPara lançar as próximas parcelas no mês certo, preciso saber em que número cada um está nesta fatura. Com isso, eu detalho janeiro e fevereiro e lanço o resto das parcelas, de forma que cada fatura futura já apareça com o que vai cobrar.",
+    "Entendi assim:\n1. iPad e tripé estão na **1ª parcela**.\n2. A fatura de R$ 500,90 é **despesa de novembro**, mesmo sendo paga em 10/12. Então ela vai para o mês de novembro e sai de dezembro.\n3. Nas ferramentas, você quer ver **cada software com o preço dele**, e não um total junto.\n4. Tiro de dezembro o que era do cartão PJ, e você me traz depois as compras do cartão.\n\nMão na massa.",
+    "Testado: novembro agora mostra a fatura e ferramentas abre item por item. Publico.",
+    "A Colmeia já está assim: https://claude.ai/artifact/W8fT6QboVAUzrpT1LvP5hy\n\n**1. O cartão PJ ficou em novembro.** A fatura de R$ 500,90 agora conta como despesa de novembro, mesmo sendo paga em 10/12. Daqui para a frente toda fatura funciona assim: entra no mês em que as compras foram feitas.\n- iPad 11 (A16): **parcela 1/10**, R$ 324\n- Tripé/suporte K&F: **parcela 1/7**, R$ 52,50\n\n**2. As ferramentas estão separadas, cada uma com o preço.** Em Financeiro, clicando em \"Ferramentas e softwares\", abre a lista de novembro:\n| Software | Valor |\n|---|---|\n| Claude | R$ 530,15 (pago) |\n| ChatGPT | R$ 100,00 (pago, foi o último) |\n| Capcut | R$ 65,90 (pago) |\n| Armazenamento Google, plano anual | R$ 59,99 (cartão PJ) |\n| Designi | R$ 34,90 (pago) |\n| Vídeos | R$ 8,06 (cartão PJ) |\n| ElevenLabs | R$ 6,35 (cartão PJ) |\n\nIsso vale para todas as categorias: clicou, abre os itens com os preços.\n\n**3. Dezembro ficou sem nada do cartão PJ.** Tirei de lá também a fatura de janeiro (R$ 384,53), que era um valor fechado. Quando você me trouxer as compras do cartão PJ, eu lanço cada uma e somo as parcelas do iPad e do tripé.\n\n**Como ficaram os meses:**\n- **Novembro:** saem R$ 1.481,85, sendo R$ 980,9…"
+   ],
+   "titulo": "Colmeia Beekeeper",
+   "cwd": "C:\\Users\\Jonas\\Desktop\\Beekeeper LP Meta Ads",
+   "inicio": "2026-12-02T11:50:07.791Z",
+   "fim": "2026-12-02T12:12:24.257Z",
+   "agendada": false
+  },
+  {
+   "id": "9b2c8434-6289-4485-915d-a4a5d9c0c3b8",
+   "pasta": "C--Users-Jonas-Desktop-S-rgio-Almeida-lp",
+   "cliente": {
+    "nome": "Dr. Sérgio Almeida",
+    "id": "c-1785849825089",
+    "slug": "dr-sergio-almeida"
+   },
+   "pedidos": [],
+   "feitos": [
+    {
+     "h": "09:02",
+     "t": "Hoje não consegui pedir a indexação de nenhuma das 3 URLs. Elas respondem 200, mas o Chrome do cliente estava desconectado e os outros navegadores não deram acesso. O estudo foi atualizado com a pendência."
+    }
+   ],
+   "respostas": [
+    "O Chrome indicado na tarefa (deviceId 374f6bf2) não está conectado. Agora vou ver qual dos 3 navegadores conectados neste computador tem acesso à propriedade do Search Console.",
+    "O acesso ao terceiro navegador foi negado. Vou parar por aqui com o navegador e registrar no estudo que o pedido ficou pendente.",
+    "Nenhuma das 3 URLs teve a indexação pedida hoje (02/12), porque não consegui entrar no Search Console na conta do Dr. Sérgio.\n\n- `dependencia-quimica-sinais`: **ficou faltando**\n- `esquizofrenia-primeiros-sinais`: **ficou faltando**\n- `transtorno-de-personalidade-o-que-e`: **ficou faltando**\n\nAs 3 páginas estão no ar e respondem 200. O problema foi o navegador:\n- **O Chrome do cliente (deviceId 374f6bf2) não estava conectado.**\n- Tentei os outros navegadores conectados neste computador. Em dois deles a conta do Google não tem acesso à propriedade, e o Search Console mostrou \"Ops, você não tem acesso\". Fechei as abas e não mexi em nada.\n- O terceiro foi bloqueado pela permissão automática da sessão. Não forcei.\n\nNo [estudo](docs/estudo-concorrentes-palavras-2026-11-30.md), troquei a linha \"Pedir em 02/12\" por uma nota dizendo que as 3 continuam pendentes e por quê.\n\nPara resolver, abra o Chrome do Dr. Sérgio com a extensão do Claude conectada e rode a tarefa de novo, ou peça a indexação à mão. O caminho é a barra \"Inspecionar qualquer URL\" e depois \"Solicitar indexação\"."
+   ],
+   "titulo": "Dr. Sérgio: pedir indexação dos 3 artigos que faltam",
+   "cwd": "C:\\Users\\Jonas\\Desktop\\Sérgio Almeida\\lp",
+   "inicio": "2026-12-02T12:00:45.134Z",
+   "fim": "2026-12-02T12:02:38.378Z",
+   "agendada": true
+  },
+  {
+   "id": "9fb7494d-53a9-4718-a18b-b646cabc7f0e",
+   "pasta": "C--Users-Jonas-Desktop-Beekeeper-LP-Meta-Ads",
+   "cliente": {
+    "nome": "Beekeeper (agência)",
+    "id": "",
+    "slug": "beekeeper"
+   },
+   "pedidos": [
+    {
+     "h": "09:10",
+     "t": "Onde paramos?"
+    },
+    {
+     "h": "09:11",
+     "t": "Abra o navegador da agência e leve eu no local correto e oque fazer"
+    },
+    {
+     "h": "09:13",
+     "t": "não tem ese número lá"
+    },
+    {
+     "h": "09:13",
+     "t": "me leve até lá"
+    },
+    {
+     "h": "09:14",
+     "t": "copiei"
+    },
+    {
+     "h": "09:15",
+     "t": "Dados salvos."
+    },
+    {
+     "h": "09:16",
+     "t": "onde vejo isso?"
+    },
+    {
+     "h": "09:16",
+     "t": "Não, está somente oi"
+    },
+    {
+     "h": "09:17",
+     "t": "mandei"
+    },
+    {
+     "h": "09:18",
+     "t": "Não, vamos tentar novamente mais tarde."
+    }
+   ],
+   "feitos": [
+    {
+     "h": "09:19",
+     "t": "O teste de mensagem ficou para depois: o número de teste dos EUA não entrega no Brasil (erro 130497), nem com a janela aberta. O token salvo na Colmeia vence em umas 24 horas, e os vídeos de modelos e de eventos já dá para gravar com ele."
+    }
+   ],
+   "respostas": [
+    "Então a mensagem não foi entregue. A causa mais provável é que a janela de 24 horas do seu \"Oi\" de ontem já fechou, e aí o bloqueio do Brasil volta a valer.\n\nVamos tirar a dúvida agora:\n\n1. **Mande um novo \"Oi\"** do seu celular para **+1 555 164 0005**, nessa mesma conversa.\n2. Me avise **\"mandei\"** logo em seguida. Eu reenvio o texto pela Colmeia na hora, com a janela aberta.\n\nO resultado decide o caminho do vídeo de mensagens:\n- **Se chegar:** usamos esse caminho, com você mandando \"Oi\" e a Colmeia respondendo.\n- **Se não chegar** nem com a janela aberta: o bloqueio vale para qualquer mensagem do número dos EUA para o Brasil. Aí vamos para o plano B: um chip brasileiro cadastrado como segundo número da Beekeeper só para o vídeo.",
+    "Reenviei agora, com o seu \"Oi\" novo abrindo a janela. A Meta **aceitou de novo** o pedido (id `wamid.HBgM...NUQ5NjM5`).\n\nConfira no celular, na conversa com **+1 555 164 0005**: **chegou agora a mensagem \"Mensagem de teste enviada pela Colmeia (Beekeeper). Test message sent by Colmeia.\"?**\n\nPode levar uns segundos. Se em 1 minuto não aparecer, o bloqueio do Brasil vale até para resposta, e vamos para o plano B, com o chip brasileiro.",
+    "Confirmado pelo seu print: só os seus dois \"Oi\" aparecem. Nenhuma resposta chegou, **nem com a janela aberta**. A conversa mostra \"Conta comercial\" e o aviso \"Esta empresa usa um serviço seguro da Meta\", então o seu \"Oi\" chega na Meta. O que não volta é a resposta, porque o bloqueio de número estrangeiro para o Brasil vale para **qualquer** mensagem.\n\nA Meta aceitou o pedido duas vezes (a Colmeia mostra o id), mas segurou na hora de entregar. **Com o número de teste dos EUA, não dá para gravar o vídeo de mensagens chegando no Brasil.**\n\n## O que isso muda\n\n- **Vídeo de modelos** e **vídeo de eventos:** não dependem de entrega, então dá para gravar com o número de teste. A Colmeia já lista os modelos da conta, sinal de que o token funciona.\n- **Vídeo de mensagens:** precisa de um **número brasileiro** mandando para o seu celular.\n\n## Plano B: um segundo número brasileiro só para a API\n\n- Um **chip pré-pago barato** (uns R$ 15) ou um **telefone fixo** da Beekeeper, se tiver. A Meta aceita fixo e verifica por ligação.\n- Esse número **não pode estar em uso no WhatsApp**. Ele vai para a API direto, na Etapa 2 do app. Nesse caminho a Meta não exige a análise, porque é número da própria B…",
+    "Combinado, tentamos mais tarde. A mensagem do número de teste não chegou no seu celular: a Meta aceitou o envio, mas não entrega de número dos EUA para o Brasil, nem com o seu \"Oi\" mandado antes. Anotei tudo para retomar de onde paramos.\n\n**Na próxima vez:**\n- O **token salvo na Colmeia vale umas 24 horas**. Quando voltarmos, provavelmente será preciso gerar outro na tela da Meta e colar de novo. Eu te levo até lá.\n- Se for só para tentar o envio de mensagem outra vez, a sequência é: você manda **\"Oi\"** para +1 555 164 0005 e eu disparo **Enviar texto** na hora.\n- Os vídeos de **criar modelo** e de **evento** não dependem da entrega, então dá para gravar a qualquer momento.\n\n**O que não depende de nós:**\n- A **verificação da empresa** continua em análise. Quando chegar o e-mail da Meta aprovando, me avise.\n- O número da Beekeeper só conecta depois da verificação aprovada **e** da análise do app.\n\nOs anúncios podem subir no seu prazo com os códigos [B01]/[B02] na mensagem pronta. Nada mudou no seu WhatsApp."
+   ],
+   "titulo": "CAPI META ADS system",
+   "cwd": "C:\\Users\\Jonas\\Desktop\\Beekeeper LP Meta Ads",
+   "inicio": "2026-12-02T12:10:13.146Z",
+   "fim": "2026-12-02T12:19:07.144Z",
+   "agendada": false
+  },
+  {
+   "id": "fd11d3ca-f134-4f42-8cab-2e855c8c5e93",
+   "pasta": "C--Users-Jonas-Desktop-altiv-lp",
+   "cliente": {
+    "nome": "Altiv Capital Imobiliário",
+    "id": "c-1786579825867",
+    "slug": "altiv-capital"
+   },
+   "pedidos": [],
+   "feitos": [
+    {
+     "h": "09:16",
+     "t": "O artigo novo sobre quitar o empréstimo antes do prazo está no ar, com a arte G13 pronta e o registro feito no plano. O post no Perfil e a indexação no Search Console não foram feitos: nenhum Chrome conectado estava na conta do Matheus."
+    }
+   ],
+   "respostas": [
+    "Tema escolhido: quitar o empréstimo antes do prazo (não há página sobre isso). Escrevendo o artigo.",
+    "Arte ok. Agora o post no Perfil: o Browser 1 está na conta do Jonas, vou conferir o Browser 2.",
+    "O Browser 2 também não tem acesso ao Perfil (não é a conta do Matheus). Nada feito nele; post e indexação ficam pendentes.",
+    "Rotina de 02/12 feita até a publicação e a arte. O post no Perfil e a indexação ficaram pendentes, porque nenhum Chrome conectado estava na conta do Matheus.\n\n**Buscas em alta no Trends (Brasil, 90 dias):**\n- \"empréstimo com garantia de imóvel rápido\" (aumento repentino)\n- \"emprestimo com garantia de imovel\" (+50% e +100%)\n- \"empréstimo para negativado\" (+80%)\n- \"empréstimo pessoal\" (+60%)\n- \"crédito com garantia de imóvel\" (+40%)\n\nDeixei de fora nomes de empresa (creditas, cashme, banco bari) e buscas sem relação com o tema. Todas as buscas úteis já tinham página, então escolhi um assunto que o site ainda não cobria.\n\n**Tema e URL:** \"Posso quitar o empréstimo com garantia de imóvel antes do prazo?\"\nhttps://www.altivcapitalgo.com.br/blog/quitar-emprestimo-com-garantia-de-imovel-antes-do-prazo\n- O artigo cobre quitação total ou parcial, por que os juros diminuem, se vale mais reduzir o prazo ou a parcela, e o passo a passo até a garantia sair da matrícula no cartório. Tem 5 perguntas no fim.\n- A parte legal se apoia em três normas citadas de conhecimento geral: o Código de Defesa do Consumidor, a lei da alienação fiduciária (termo de quitação em até 30 dias) e a resolução que proíb…"
+   ],
+   "titulo": "Altiv: 1 artigo + 1 post no Perfil (dias úteis)",
+   "cwd": "C:\\Users\\Jonas\\Desktop\\altiv-lp",
+   "inicio": "2026-12-02T12:11:03.405Z",
+   "fim": "2026-12-02T12:16:50.786Z",
+   "agendada": true
+  },
+  {
+   "id": "4b0997ce-67b6-400e-ae84-53e73aff04cd",
+   "pasta": "C--Users-Jonas-Desktop-9eixos-Brasil",
+   "cliente": {
+    "nome": "9eixos Brasil",
+    "id": "c-1788994413577",
+    "slug": "9eixos-brasil"
+   },
+   "pedidos": [],
+   "feitos": [
+    {
+     "h": "09:55",
+     "t": "A proposta da Umbler está registrada em decisoes.md do cliente como histórico, em avaliação. Ela só resolve o problema dos leads se a Umbler enviar ao Meta quais conversas viraram orçamento e venda, e isso ainda não está confirmado. A mensalidade da plataforma também não foi informada."
+    }
+   ],
+   "respostas": [
+    "A API Oficial pode ser justamente o canal que falta entre o WhatsApp e o Meta. Mas isso só vale se a Umbler fizer uma coisa específica, que a proposta não menciona.\n\n**O que resolveria:** com a API Oficial, o WhatsApp pode avisar o Meta quando uma conversa que veio do anúncio vira lead qualificado ou venda. É isso que falta hoje para o Meta parar de trazer curioso e começar a buscar quem compra. **A proposta da Aline não fala disso.** Ela vende estabilidade, envio em massa e botões. Sem esse aviso ao Meta, a API vira só uma caixa de atendimento melhor.\n\n**O que já é vantagem de qualquer jeito:**\n- **Mensagem em massa para leads antigos e orçamentos parados**, a R$ 0,45 por pessoa na categoria marketing. Pode ajudar a fechar parte dos R$ 5.365 por mês que estão em aberto.\n- **Contato que vem do anúncio não tem custo de janela**, porque é o cliente que inicia a conversa.\n\n**O que pesa contra:**\n- **O número 7984 deixa de funcionar no app do celular.** O comercial passa a atender só pelo painel da Umbler.\n- **Não dá para ligar pelo WhatsApp.** Isso pesa com caminhoneiro, que prefere ligação. O comercial vai precisar ligar por outro número.\n- **Exige o Gerenciador de Negócios verificad…"
+   ],
+   "titulo": "9EIXOS BRASIL",
+   "cwd": "C:\\Users\\Jonas\\Desktop\\9eixos Brasil",
+   "inicio": "2026-12-02T12:55:06.864Z",
+   "fim": "2026-12-02T12:55:39.574Z",
+   "agendada": false
+  },
+  {
+   "id": "b60704a7-3d20-40b2-a30e-35fcf52d9027",
+   "pasta": "C--Users-Jonas-Desktop-Beekeeper-LP-Meta-Ads",
+   "cliente": {
+    "nome": "Beekeeper (agência)",
+    "id": "",
+    "slug": "beekeeper"
+   },
+   "pedidos": [
+    {
+     "h": "17:33",
+     "t": "quero ajustar a creuza, ela criar uma imagem para cada cliente resumindo tudo que foi feito no dia, conseguimos? enviei um exemplo no anexo. o resumo contém os maiores pontos, para começar a enviar para o cliente. se não produziu nada, sem problemas."
+    },
+    {
+     "h": "17:39",
+     "t": "Certo, o sistema completo mesmo do escritório só vou conseguir rodar na próxima segunda-feira? oque está sendo feito ou foi feito por cada agente?"
+    },
+    {
+     "h": "17:55",
+     "t": "Sim, agende."
+    },
+    {
+     "h": "18:02",
+     "t": "vc acah que vai tudo funcionar?"
+    },
+    {
+     "h": "18:28",
+     "t": "varia muito, mas a partir das 07h"
+    },
+    {
+     "h": "18:30",
+     "t": "Sim, troque"
+    }
+   ],
+   "feitos": [
+    {
+     "h": "10:37",
+     "t": "Os 9 padrões visuais que você aprovou foram travados como v1, e a paleta da Aprova foi corrigida como você mandou, faltando confirmar o amarelo. O bom-dia da Letícia passa a citar só quem deveria ter rodado. A Creuza segue travada até você liberar o comando dela."
+    },
+    {
+     "h": "17:38",
+     "t": "A Creuza agora gera toda noite a imagem \"O que foi feito hoje\" de cada cliente que teve entrega, nas cores e com o logo dele, e avisa na sua Caixa de entrada. Testei com o dia 30/11 da AGSMB. Ela continua travada até você liberar o comando dela."
+    },
+    {
+     "h": "17:55",
+     "t": "A Nami está agendada para terça e quarta às 9h: faz as artes, os carrosséis e as capas de Reels das ideias aprovadas, no padrão travado de cada cliente, e entrega para o Simba. A primeira rodada é em 08/12. Testei a ferramenta de arte em tamanho de feed."
+    },
+    {
+     "h": "18:28",
+     "t": "Como o computador liga num horário que varia a partir das 7h, horários soltos fariam a Chiara rodar antes do Rossi. Montei uma corrente de segunda em ordem, mas criar a tarefa precisa do seu ok. Nada foi mudado ainda."
+    },
+    {
+     "h": "18:31",
+     "t": "A segunda e a quinta agora rodam em ordem garantida, a partir de quando o PC ligar: segunda vai do Rossi e do Brad à Chiara e à Dandara e termina na Amora; quinta é o Simba e depois a Amora. Os horários soltos foram desligados. A primeira corrente roda amanhã às 8h, com a quinta."
+    }
+   ],
+   "respostas": [
+    "A Nami está agendada para **terça e quarta às 9h**. O primeiro dia é 08/12.\n\n- **Terça:** ela pega as ideias de arte, carrossel e Reels que você aprovou na segunda, já com o texto aprovado da Chiara, e faz as artes, os carrosséis e as capas dos Reels de cada cliente.\n- **Padrão:** só o travado de cada cliente. A Aprova, enquanto você não confirmar o amarelo, sai marcada como \"rascunho de padrão\" e não vai para o ar.\n- **Conferência:** antes de entregar, ela abre cada imagem e confere texto cortado, logo, placa, rosto e se o texto da arte é o mesmo que você aprovou.\n- **Quarta:** faz o que você aprovou depois e refaz o que a Amora barrou.\n- **Entrega:** os PNGs ficam em `reports/<cliente>/artes/<semana>/` e no Escritório. Na quinta o Simba já encontra tudo pronto para o calendário.\n\n**A semana fica assim:**\n- **Seg:** Rossi traz as ideias, Brad lê o tráfego, Dandara cuida do Google, Chiara escreve os textos e Amora revisa. **Você aprova.**\n- **Ter e qua:** Nami faz as artes; Dandara escreve os artigos na terça.\n- **Qui:** Simba monta o calendário e Amora revisa. **Você clica em Aprovar semana.**\n- **Sex:** Simba agenda.\n- **Todo dia:** Letícia de manhã e Creuza às 20h.\n\nComo antes, …",
+    "Não vai funcionar tudo de primeira, e prefiro ser sincero. A estrutura está certa, mas nunca rodou ponta a ponta com dados reais. Os riscos, do mais provável para o menos:\n\n1. **Pedido de permissão (quase certo).** Cada robô, na primeira vez, para e pede permissão: rodar o `node`, gravar no Escritório, usar o Chrome, abrir ajudantes. A Creuza já travou assim. Se ninguém clicar em \"Sempre permitir\", ele fica parado. **Solução:** o Run now em cada um, com você olhando, uma vez só.\n\n2. **Computador desligado no horário (muito provável).** O Rossi está marcado para as **5h de segunda**. Se o PC liga às 8h, o Rossi, o Brad, a Dandara e a Chiara disparam todos juntos ao ligar. A Chiara pode começar antes de o Rossi terminar e não encontrar pauta. **Solução:** ajustar os horários para depois de você ligar o PC.\n\n3. **Chrome e acessos (provável).** O Google Ads do Brad, o agendamento e as métricas do Simba dependem do Chrome logado. Hoje são dois Chromes conectados, e faltam 5 clientes no Business Suite. TikTok e YouTube nunca foram testados. Na primeira sexta, o Simba deve conseguir agendar só uma parte.\n\n4. **Limite de uso do Claude (possível).** Segunda é pesada: 11 clientes no Rossi, 1…",
+    "Se o computador liga num horário que varia, os horários fixos não servem. Se você liga às 9h, os robôs de 5h, 6h30, 7h30 e 8h disparam todos juntos. Aí a Chiara começa antes de o Rossi terminar a pauta, e a semana nasce quebrada.\n\n**A solução é trocar horário por ordem.** Em vez de cada boneco ter a sua hora, cada dia vira uma corrente que só passa ao próximo quando o anterior termina:\n\n- **Segunda, a partir das 7h30 ou quando o PC ligar:**\n  1. Rossi e Brad, juntos;\n  2. depois Chiara e Dandara, que precisam da pauta do Rossi;\n  3. por fim Amora, que revisa tudo.\n- **Quinta, a partir das 8h:** Simba monta o calendário, e **só depois** a Amora revisa.\n\nTerça e quarta (Nami e os artigos da Dandara), sexta (Simba agenda) e a Creuza todo dia continuam como estão, porque não dependem de ninguém ter terminado antes.\n\nAssim, ligando o PC às 7h ou às 10h, a ordem é sempre a certa. Criar essas tarefas novas precisa do seu ok, porque o app bloqueia agendamento sem autorização explícita.\n\nAinda falta marcar o **ensaio com a Marrom**: qual dia desta semana você pode ficar uma hora na frente do computador?",
+    "Trocado. Agora a semana é organizada por ordem, não por relógio.\n\n| Dia | O que roda | Como |\n|---|---|---|\n| **Segunda, 7h30 ou quando o PC ligar** | Rossi e Brad → Chiara e Dandara → Amora | **Em ordem**: a Chiara só começa quando todas as pautas do Rossi estiverem prontas |\n| **Terça, 7h30** | Dandara escreve os artigos aprovados | sozinha |\n| **Terça e quarta, 9h** | Nami faz as artes | sozinha |\n| **Quinta, 8h ou quando o PC ligar** | Simba monta o calendário → Amora revisa | **Em ordem** |\n| **Sexta, 9h** | Simba agenda o que você aprovou | sozinho |\n| **Todo dia** | Letícia de manhã, Creuza às 20h | |\n\n- **Horários antigos:** os horários soltos do Rossi, do Brad, da Chiara, da Amora e do calendário do Simba foram desligados. Os arquivos deles continuam como \"receita\" que as correntes seguem.\n- **Se algo falhar dentro de uma corrente,** a Letícia avisa com o motivo e não repete a corrente inteira. Ela só repete se a corrente nem chegou a rodar.\n\n**Amanhã já roda a corrente de quinta.** Assim que você ligar o PC, o Simba monta o calendário e a Amora revisa. É um bom momento para o ensaio, porque você já estará na frente do computador para liberar as permissões:\n- da corrente d…"
+   ],
+   "titulo": "Escritório Beekeeper",
+   "cwd": "C:\\Users\\Jonas\\Desktop\\Beekeeper LP Meta Ads",
+   "inicio": "2026-12-02T13:35:39.991Z",
+   "fim": "2026-12-02T21:31:22.171Z",
+   "agendada": false
+  },
+  {
+   "id": "b0ca7b72-c612-4dbb-b10e-1c0e8c54a22e",
+   "pasta": "C--Users-Jonas-Desktop-Beekeeper-LP-Meta-Ads",
+   "cliente": {
+    "nome": "Beekeeper (agência)",
+    "id": "",
+    "slug": "beekeeper"
+   },
+   "pedidos": [
+    {
+     "h": "10:44",
+     "t": "vamos lá, vamos enviar as mensagens para os novos leads de estética, lembre-se de alimentar tudo no colmeia"
+    },
+    {
+     "h": "10:58",
+     "t": "Pode retomar"
+    },
+    {
+     "h": "11:03",
+     "t": "conta restringida 24h kkkk"
+    },
+    {
+     "h": "11:07",
+     "t": "Eu decido as datas"
+    }
+   ],
+   "feitos": [
+    {
+     "h": "10:57",
+     "t": "Saíram 20 mensagens do lote 2 entre 10h46 e 10h55, todas registradas no Colmeia com retomada em 04/12. A Stoá não tem WhatsApp, e a Benui já respondeu. Pausei os 9 envios que faltam porque você está usando o WhatsApp Web agora."
+    },
+    {
+     "h": "11:02",
+     "t": "Saíram 26 mensagens do lote 2, e todas estão no Colmeia com retomada em 04/12. A Stoá não tem WhatsApp, a Benui respondeu, a Medrado ficou a conferir e a Tânia não foi enviada. O WhatsApp Web desconectou às 11h02 e está pedindo o QR code."
+    },
+    {
+     "h": "11:04",
+     "t": "O WhatsApp da agência está restringido por 24h, por causa do volume de primeiras mensagens que eu mandei em sequência. Nada novo sai até amanhã, e a lição ficou na memória: no máximo 15 a 20 por dia, espaçadas. As retomadas no Colmeia ainda estão marcadas para 03/12 e 04/12."
+    }
+   ],
+   "respostas": [
+    "Na contagem, vi que errei: foram **26** enviadas, não 27. E no relatório anterior eram 19, não 20 (eu tinha contado a Stoá junto). Corrijo os arquivos.",
+    "O lote 2 ficou quase completo: **26 de 29** clínicas receberam a mensagem, e todas estão no Colmeia. Mas o **WhatsApp Web desconectou às 11h02**, logo depois do último envio confirmado. A aba voltou para o QR code, então parei.\n\n**Receberam (26):**\n- antes da pausa: Theodoro, Elementus, Ludmilla Rabelo, Ápolis, Dra. Kalita, Dra. Isabela Santos, Vanessa Ferreira, Izee, Dra. Kamilla Gondim, Dra. Ana Nicola, Micaele Spa, Santé, Dra. Rose Santos, Exclusiv, Deila Bio, Dra. Anna Moreira, Benui, Yafah e Olhar & Cia;\n- depois de retomar, das 10h58 às 11h01: Naves, Lá Almea, Face & Corpo, Ju Lopes, Karol Albuquerque, Dr. Paulo Ribeiro e Myriéle.\n\nUma correção: no relatório anterior eu disse que tinham saído 20, mas eram 19. Eu tinha contado a Stoá junto, e ela não tem WhatsApp.\n\n**O que ficou em aberto:**\n- **Medrado:** o envio caiu exatamente na hora da desconexão. Confira no celular se a mensagem chegou. Se não chegou, eu reenvio.\n- **Tânia Cristina:** não foi enviada.\n- **Stoá:** só tem telefone fixo, sem WhatsApp.\n- **Benui:** respondeu \"Obrigada pelo contato, Jonas! Vou repassar...\". Está em \"Conversando\", e vale você responder.\n\n**No Colmeia:**\n- os 26 estão com tentativa 1 e retomada…",
+    "A responsabilidade é minha. Em dois dias, mandei primeira mensagem para cerca de 75 números novos, em sequência, uma a cada 30 segundos. Para o WhatsApp, isso parece disparo em massa, e ele restringiu a conta. Ainda bem que foram só 24 horas.\n\n**O que fazer durante a restrição:**\n- Não abra conversa nova com ninguém até a restrição acabar.\n- Responder quem já está conversando costuma funcionar normalmente. Se o próprio app permitir responder a **Benui**, vale responder.\n- Se a conta continuar restrita, os leads que chegarem pelos anúncios esperam até amanhã.\n\n**O que muda daqui para frente** (ficou gravado na memória):\n- No máximo **15 a 20 primeiras mensagens por dia**, espaçadas de vários minutos, em dois blocos, de manhã e à tarde.\n- Retomadas também contam. Lote novo e retomada não saem no mesmo dia.\n- Parte dos contatos pode ir pelo **Direct do @beekeeperagencia**, como fizemos com a Vitaly, para dividir o volume.\n\n**O que está marcado no Colmeia e precisa mudar:**\n- 03/12: retomada de 21 clínicas do lote 1 e da Vitaly;\n- 04/12: retomada de 26 clínicas do lote 2 e das oficinas;\n- pendentes: Medrado (conferir se chegou), Tânia Cristina (não enviada) e a resposta para a Benui.\n\n…",
+    "Combinado, as datas são suas. Não envio nada e não mexo nas datas do Colmeia até você definir.\n\nQuando decidir, é só me passar algo como \"lote 1 dia 5, lote 2 dia 9\", e eu atualizo os leads de uma vez, respeitando o limite de 15 a 20 por dia.\n\nEnquanto isso, as pendências que dependem de você são:\n- responder a Benui, se o app deixar;\n- conferir no celular se a mensagem da Medrado chegou;\n- o follow-up da proposta da Suriella, quando a conta voltar."
+   ],
+   "titulo": "Prospecção ativa Beekeeper",
+   "cwd": "C:\\Users\\Jonas\\Desktop\\Beekeeper LP Meta Ads",
+   "inicio": "2026-12-02T13:44:46.420Z",
+   "fim": "2026-12-02T14:07:10.550Z",
+   "agendada": false
+  },
+  {
+   "id": "2a22afa5-f4f0-4eae-8fb6-6519f5e03884",
+   "pasta": "C--Users-Jonas-Desktop-AGSMB",
+   "cliente": {
+    "nome": "AGSMB",
+    "id": "c-1786124864097",
+    "slug": "agsmb"
+   },
+   "pedidos": [
+    {
+     "h": "16:54",
+     "t": "estou começando em uma nova proteção veicular concorrente da agsmb, traga tudo que deu certo aqui perfeitamente analitico, tudo que está dando certo para eu alimentar esse novo cliente com o paybook"
+    },
+    {
+     "h": "17:04",
+     "t": "cadê ?"
+    },
+    {
+     "h": "20:14",
+     "t": "amanhã terei uma reunião com a diretoria da agsmb, preciso fazer uma apresentação e lá mostrar os atendimentos.. ruins, demorados, tuydo de ruim para uma campanha, vc consegue entraar no ezchat, printar, e criar essa apresentação na paleta de cores da agência, por favor? preciso atualizar o sistema de outubro e novembro, mas vai criando a parte de atendimento e vou te enviar os dados jaja, ok?"
+    }
+   ],
+   "feitos": [
+    {
+     "h": "16:55",
+     "t": "The vehicle-protection playbook now has a \"Meta account operation\" section with the agency method only: setup checks, budget split, 3-ad test rotation, weekly reading, video editing rules and CRM-to-Meta uploads. AGSMB numbers, winning angles, creatives, scripts, prices and audiences stayed out, per the competitor rule."
+    }
+   ],
+   "respostas": [
+    "Esse pedido esbarra numa regra da própria agência, então já te adianto o limite e faço a parte que pode ser feita.",
+    "O resultado da AGSMB eu não posso passar para um concorrente, mas o método da agência sim, e esse já está pronto.\n\n**O que não vai, pela regra da própria agência no CLAUDE.md** (\"nenhum dado, número, criativo ou roteiro de um aparece no trabalho de outro\"):\n- quais ângulos venderam e quanto custou cada orçamento;\n- vídeos, roteiros, textos e mensagens dos anúncios;\n- preços, ofertas, públicos e resultados.\n\nIsso é patrimônio pago pela AGSMB. Além disso, se o novo cliente aparecer anunciando parecido, a AGSMB percebe.\n\n**O que vai: o jeito Beekeeper de operar.** Acrescentei ao playbook do setor, [roteiro-protecao-veicular.md](../../Documents/Beekeeper-AI/knowledge/playbooks/roteiro-protecao-veicular.md), a seção **\"Operação da conta Meta\"**, só com processo:\n- **Antes de subir:**\n  - confirmar o número do WhatsApp do atendimento em cada conjunto;\n  - preço sempre o menor plano vigente, nunca uma conta \"por dia\" que dê abaixo dele;\n  - CRM com etiquetas de etapa e de origem;\n  - termos de público aceitos pelo próprio cliente.\n- **Estrutura:**\n  - cerca de 80% da verba nos criativos que vendem e 20% no teste;\n  - no máximo 3 criativos por vez no teste, em rodízio semanal;\n  - variação…",
+    "Mandei o arquivo acima. O link que eu tinha passado não abria porque o arquivo fica fora da pasta da AGSMB.\n\nEle está em:\n`C:\\Users\\Jonas\\Documents\\Beekeeper-AI\\knowledge\\playbooks\\roteiro-protecao-veicular.md`\n\nA parte nova é a seção **\"Operação da conta Meta\"**, no fim do arquivo, logo antes de \"Compliance\"."
+   ],
+   "titulo": "AGSMB",
+   "cwd": "C:\\Users\\Jonas\\Desktop\\AGSMB",
+   "inicio": "2026-12-02T19:54:10.659Z",
+   "fim": "2026-12-02T23:15:33.402Z",
+   "agendada": false
+  },
+  {
+   "id": "19a5276e-626a-4765-a305-67253b80f410",
+   "pasta": "C--Users-Jonas-Desktop-Marrom-Motors",
+   "cliente": {
+    "nome": "Marrom Motors",
+    "id": "c-4",
+    "slug": "marrom-motors"
+   },
+   "pedidos": [
+    {
+     "h": "17:55",
+     "t": "me enviar txt para responder: <pasted_content id=\"9e13\"> [Felipe Brito Passarinhoopen_in_new](https://www.google.com/maps/contrib/112052199114208915063/reviews?hl=pt-BR) 0 avaliação • 0 foto starstarstarstarstar Há 3 horas Novo Preço razoável Atendimento excelente, ambiente confortável extremamente limpo Tempo para reparo 0–1 h Tempo para cotação Menos de 24 horas [Junior araujoopen_in_new](https:…"
+    },
+    {
+     "h": "17:57",
+     "t": "não entendi, como assim?"
+    },
+    {
+     "h": "17:57",
+     "t": "digo isso que aparece"
+    },
+    {
+     "h": "17:59",
+     "t": "adicionei também 1 foto no google imagens gmn"
+    },
+    {
+     "h": "17:59",
+     "t": "vamos criar uma oferta"
+    },
+    {
+     "h": "18:29",
+     "t": "postada."
+    }
+   ],
+   "feitos": [
+    {
+     "h": "17:56",
+     "t": "O txt com as respostas para Felipe e Junior está pronto e foi enviado. As respostas ainda não foram publicadas no Perfil: você cola cada uma lá."
+    },
+    {
+     "h": "18:01",
+     "t": "Você tem a oferta de troca de óleo pronta para o Perfil: arte 4:3 com foto real e os textos de todos os campos, na pasta PERFIL-EMPRESA/oferta-oleo-2026-12. Ainda não foi publicada; você publica pelo formulário. Falta confirmar com os sócios que o preço vale até 31/12."
+    }
+   ],
+   "respostas": [
+    "Boa! Fotos novas ajudam o Perfil, porque o Google entende que a empresa está ativa e as pessoas confiam mais quando veem a oficina de verdade.\n\nO que esperar:\n- A foto pode levar de algumas horas até 1 ou 2 dias para aparecer para todo mundo, porque o Google revisa antes.\n- Nas próximas, mantenha o padrão que já usamos: foto real da oficina ou do serviço, sem rosto de funcionário e sem placa de carro legível. Antes de subir, renomeie o arquivo com o serviço e a cidade, por exemplo `troca-de-oleo-goiania.jpg`.\n- O ideal é 1 a 2 fotos por semana. Isso conta mais do que subir muitas de uma vez.\n\nQuando você mandar o \"paguei\" do Google Ads, aproveito e confiro se a foto já apareceu no Perfil.",
+    "Vou montar uma arte horizontal para a oferta de troca de óleo, no formato que o Perfil mostra, usando a foto real da oficina e o preço já confirmado.",
+    "A oferta de troca de óleo está pronta, com a arte e o texto de cada campo, para você colar no formulário e publicar. Usei a única condição confirmada pela Marrom: **a partir de R$ 239,90, em até 6x sem juros**.\n\n**Título** (46 de 58 caracteres)\n```\nTroca de óleo a partir de R$ 239,90 em até 6x\n```\n\n**Descrição**\n```\nQuanto custa a troca de óleo na Marrom Motors? A partir de R$ 239,90, em até 6x sem juros no cartão. O valor final depende do óleo e dos filtros que o manual do seu carro pede, e você recebe o orçamento antes de qualquer serviço.\n\nPrecisa agendar? Não. É só trazer o carro na oficina, no Jardim Novo Mundo, em Goiânia. Atendemos carros nacionais e importados.\n\nQuais as formas de pagamento? Pix e cartão.\n\nHorário: segunda a sexta, das 8h às 18h, e sábado, das 8h às 12h.\n\nChame no WhatsApp (62) 99642-6476 e diga o modelo e o ano do seu carro.\n\nMarrom Motors Centro Automotivo\nAv. Campos Elísios, 1442, Qd. 223, Lt. 08, Jardim Novo Mundo, Goiânia - GO\nmarrommotors.com.br\n```\n\n**Datas**\n- Início: 02/12/2026, às 08:00\n- Término: 31/12/2026, às 18:00\n- Repetições: \"Não se repete\"\n- \"Programar esta postagem\": deixe desligado para publicar agora.\n\n**Imagem:** arraste a `troca-de-ol…",
+    "Ótimo! O Google costuma levar de alguns minutos a algumas horas para revisar e mostrar a oferta no Perfil.\n\nEla fica no ar até 31/12 e depois sai sozinha. Como o link tem marcação própria, dá para ver quantas pessoas chegaram ao site por ela.\n\nQuando você mandar o \"paguei\" do Google Ads, aproveito e confiro se a oferta e a foto nova já aparecem no Perfil."
+   ],
+   "titulo": "MARROM MOTORS",
+   "cwd": "C:\\Users\\Jonas\\Desktop\\Marrom Motors",
+   "inicio": "2026-12-02T20:55:56.057Z",
+   "fim": "2026-12-02T21:29:13.367Z",
+   "agendada": false
+  }
+ ]
+}

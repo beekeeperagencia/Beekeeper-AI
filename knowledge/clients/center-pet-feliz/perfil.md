@@ -34,3 +34,16 @@
 
 ## Contatos
 - Ricardo: aparece nos vídeos [papel na empresa a validar].
+
+## Atualização 13/11/2026 (F-005 a F-008, status histórico até o Jonas confirmar)
+- **NAP no Perfil do Google:** "Av. Laurício Pedro Rasmussen, Quadra 06, Lote 15, Setor Morais, Goiânia (GO), CEP 74620-030"; fixo (62) 3229-6877; WhatsApp (62) 99639-4443; e-mail contato@centerpetfeliz.com.br; seg a sex 8h às 19h30, sáb 8h às 14h. No painel o endereço está digitado "rasmussem" em minúsculas (corrigir).
+- **Perfil do Google:** nome com palavras-chave ("Pet Shop - Center Pet Feliz | Banho e Tosa | Atendimento Veterinário em Goiânia"); 4,7 com 80 avaliações, todas respondidas, nenhuma no último mês; 653 interações em 2026; 1 "Atualização do Google" pendente. Conta administradora: petfelizcomercio@gmail.com.
+- **Site:** WordPress + Elementor na HostGator; Lighthouse celular 50 a 62; 2 páginas indexadas; 26 cliques em 16 meses. Site novo em Astro publicado em 13/11/2026 (código em `Desktop/Center Pet Feliz/site`; backup do WordPress em `/home1/petfe556/wp-backup-2026-11-13/`).
+- **Mapa (13/11, centralizado na loja):** "pet shop" 15º; "banho e tosa" 2º; "veterinário" 11º; "ração" 11º; "vacina cachorro" 1º; "pet shop setor morais" 1º.
+- **Preço histórico do banho e tosa:** arte de outubro/2026 "R$ 44,99, avaliado pelo porte e pela pelagem"; post do Facebook "a partir de R$ 44,90 com hidratação grátis". Não usar sem confirmação.
+- **Oferta de rações (Instagram 10/11/2026):** Special Dog 20 kg R$ 145,90; Special Dog Gold 20 kg R$ 192,90; Lords 25 kg R$ 119,90; Love Dog 25 kg a partir de R$ 124,90; Love Dog raças pequenas 20 kg R$ 128,90 (enquanto durarem os estoques).
+- **Registro público:** Center Pet Feliz LTDA, CNPJ 58.272.124/0001-06 (cnpj.biz), atividade principal comércio varejista de medicamentos veterinários [a validar].
+- **Loja (fotos de abril/2026 e atributos do Google):** ração e petiscos a granel, farmácia veterinária, estacionamento no local, entrada acessível, Wi-Fi, entrega e retirada, cartão e NFC.
+- **Avaliação antiga (5 anos):** "falta veterinário em tempo integral". Confirmar a agenda atual do veterinário.
+- **Entregas da agência em 13/11/2026:** `Desktop/Center Pet Feliz/AUDITORIA-E-PLANO-RANK-ORGANICO-2026-11-13.md` e `Desktop/Center Pet Feliz/PERFIL-EMPRESA/`.
+- **Aplicado no Perfil do Google em 13/11/2026:** descrição nova (aprovada), site com UTM e 3 serviços novos (em revisão), Atualização do Google resolvida e 20 posts programados até 29/01/2027. Endereço e nome não alterados (ver CP-003 e OPEN_QUESTIONS).

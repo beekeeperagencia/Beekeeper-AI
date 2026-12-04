@@ -31,3 +31,18 @@
   - "Nome sujo não bate carro" (frase de efeito das artes).
 - **Dor principal:** colisão (não roubo), pelo perfil de risco de Goiânia. Conta que convence: conserto de R$ 20 mil do bolso contra a participação.
 - **CTA:** WhatsApp do consultor com mensagem pronta por criativo (ex.: "Oi! Vi o vídeo do conserto na oficina e quero uma cotação.") e "mande a placa, a gente responde quanto fica".
+
+## Achados de 19/11/2026 (pesquisa pública, histórico até o Jonas confirmar)
+- Anúncios da própria AGSMB na Biblioteca de Anúncios (no ar desde 30/10 e 09/11): "sem adesão e com pagamento só no mês que vem"; campanha "Adesão Zero" para motorista de Uber/99; carro reserva "15 ou 30 dias, conforme o termo", sem cobrança das diárias (a locadora pode pedir caução); terceiros de R$ 100 mil a R$ 500 mil. Fonte: Biblioteca de Anúncios, busca "AGSMB".
+- Instagram da AGSMB (segundo o resumo do Google): "a partir de R$ 79,90/mês ou R$ 4,90/dia". Conflita com o "a partir de R$ 2,00 por dia" do Vídeo 1 (ver OPEN_QUESTIONS).
+- Orçamentos reais de nov/2026: de R$ 115,50 a R$ 188/mês (Ford Ka R$ 115,50; Fox 1.0 R$ 116,50; CB 300F e Fazer 250 R$ 133,95; Sentra 2.0 R$ 163,50).
+
+## Achados de 30/11/2026 (Reels da AGSMB no Instagram @associacaogoiana, histórico até o Jonas confirmar)
+- "Planos a partir de R$ 79,90", "sem adesão", "#PagueEm2027", condição "por tempo limitado" (Reels de 06/11 e 27/11/2026). Conflito com o "R$ 2,00 por dia" do Vídeo 1, registrado na OQ-30.
+- Carro reserva "por até 30 dias, conforme o seu termo de adesão" (Reel de 26/11).
+- Motorista de aplicativo: tem os mesmos benefícios do carro particular, conforme o plano, e "não paga um valor extra só por trabalhar com aplicativo" (Reel de 04/11).
+- Batida: vistoria, BO e documentos; "prazo informado para análise e início dos encaminhamentos é de até 7 dias, conforme as condições aplicáveis" (Reel de 20/11).
+- Assistência não transporta o veículo para qualquer cidade nem fornece peças (Reel de 09/11).
+- O Reel sobre alagamento (23/10) usa "#susep". Não usar em anúncio até resolver a OQ-15.
+- **Autorização (Jonas, 30/11/2026):** todo o conteúdo das redes sociais da AGSMB pode ser usado em anúncio, com textos e condições, porque já tem validação da AGSMB. Continua o conflito de preço com o Vídeo 1 (OQ-30): as redes dizem "a partir de R$ 79,90", e o Vídeo 1 diz "R$ 2,00 por dia".
+- **Decisão de preço (Jonas, 30/11/2026):** o preço a usar em anúncio é **"a partir de R$ 79,90"** (por mês, como nas redes da AGSMB). Anúncios novos usam esse valor. O Vídeo 1 ("R$ 2,00 por dia") segue na LEADS por decisão anterior do Jonas, mas está em conflito com esse preço.
