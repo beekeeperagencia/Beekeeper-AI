@@ -4,13 +4,24 @@
     "PYTHONUTF8": "1"
   },
   "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/scripts/nuvem/ao-abrir.sh\"",
+            "timeout": 600
+          }
+        ]
+      }
+    ],
     "PreToolUse": [
       {
         "matcher": "PowerShell|Bash",
         "hooks": [
           {
             "type": "command",
-            "command": "py -3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/guarda_shell.py\"",
+            "command": "if command -v py >/dev/null 2>&1; then py -3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/guarda_shell.py\"; else python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/guarda_shell.py\"; fi",
             "timeout": 20
           }
         ]
@@ -20,12 +31,20 @@
         "hooks": [
           {
             "type": "command",
-            "command": "py -3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/registro_isolamento.py\"",
+            "command": "if command -v py >/dev/null 2>&1; then py -3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/registro_isolamento.py\"; else python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/registro_isolamento.py\"; fi",
             "timeout": 10
           }
         ]
       }
     ]
+  },
+  "extraKnownMarketplaces": {
+    "remotion": {
+      "source": { "source": "github", "repo": "remotion-dev/claude-code-plugin" }
+    }
+  },
+  "enabledPlugins": {
+    "remotion@remotion": true
   },
   "permissions": {
     "allow": [

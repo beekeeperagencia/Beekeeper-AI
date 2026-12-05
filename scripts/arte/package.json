@@ -1,0 +1,9 @@
+{
+  "name": "beekeeper-arte",
+  "private": true,
+  "description": "Render de artes da Nami (render.mjs). Na nuvem o puppeteer baixa o próprio Chrome.",
+  "type": "module",
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  }
+}

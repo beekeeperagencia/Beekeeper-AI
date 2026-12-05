@@ -32,6 +32,8 @@ EXCLUSAO = re.compile(
     r"|(?<![\w-])git\s+clean(?![\w-])"
     r"|\[(system\.)?io\.(file|directory)\]::delete"
     r"|shutil\.rmtree|os\.(remove|unlink|rmdir|removedirs)\b|\.unlink\(|\.delete\("
+    # Google Drive dos clientes (estúdio na nuvem): rclone só copia; apagar/mover/espelhar passa pelo Jonas.
+    r"|(?<![\w-])rclone\s+(?:\S+\s+)*?(delete|deletefile|purge|rmdir|rmdirs|sync|move|moveto|cleanup|dedupe|bisync)(?![\w-])"
 )
 PUSH = re.compile(r"(?<![\w-])git(?![\w-]).*?(?<![\w-])push(?![\w-])", re.S)
 BASE_USUARIO = re.compile(r"\$env:userprofile|\$env:homepath|\$home\b|\$\{home\}|%userprofile%|~[\\/]")
@@ -98,14 +100,45 @@ def pendencias_codigo():
     return r.returncode != 0 or bool(r.stdout.strip())
 
 
+PUSH_OPCOES_PROIBIDAS = ("-f", "--force", "--force-with-lease", "-d", "--delete", "--mirror",
+                         "--all", "--tags", "--prune", "-o", "--push-option", "--no-verify")
+
+
+def eh_sessao_nuvem():
+    """Sessão do Claude Code na nuvem (iPad/claude.ai/code), não o notebook."""
+    return os.environ.get("CLAUDE_CODE_REMOTE", "").lower() == "true"
+
+
+def push_da_nuvem_liberado(comando):
+    """D-025: na nuvem, só `git push [-u] origin claude/<ramo>` simples. Nunca main, força ou exclusão.
+
+    O notebook continua sem push pelo Claude: quem envia lá é o mensageiro (scripts/sincronizar).
+    """
+    if not eh_sessao_nuvem():
+        return False
+    resto = sem_literais(comando).strip()
+    if not SIMPLES.fullmatch(resto):
+        return False
+    tokens = resto.split()
+    if tokens[:2] != ["git", "push"]:
+        return False
+    args = [t for t in tokens[2:] if t not in ("-u", "--set-upstream")]
+    if any(a.lower().startswith(PUSH_OPCOES_PROIBIDAS) for a in args):
+        return False
+    if len(args) != 2 or args[0] != "origin":
+        return False
+    ramo = args[1]
+    return ramo.startswith("claude/") and ":" not in ramo and ".." not in ramo and not ramo.startswith("+")
+
+
 def regra_deny(comando):
     """Regras 1 a 4 do P-01. Mensagem de commit literal não conta como código."""
     codigo = sem_literais(comando) if eh_git_commit(comando) else comando
     t = normalizar(codigo)
     if EXCLUSAO.search(t):
         return Decisao("deny", "exclusao", "exclusão de arquivo passa pelo Jonas (D-003)")
-    if PUSH.search(t):
-        return Decisao("deny", "push", "git push é proibido; repositório só local (D-003)")
+    if PUSH.search(t) and not push_da_nuvem_liberado(comando):
+        return Decisao("deny", "push", "git push é proibido aqui; na nuvem só `git push origin claude/<ramo>` (D-025)")
     if "privado" in compactar(codigo):
         return Decisao("deny", "privado", "referência ao Beekeeper-Privado (D-006)")
     base_var = BASE_USUARIO.search(t)

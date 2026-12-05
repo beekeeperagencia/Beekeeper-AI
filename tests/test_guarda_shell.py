@@ -103,6 +103,51 @@ class Push(unittest.TestCase):
                 self.assertEqual(decidir(cmd), ("deny", "push"))
 
 
+class RcloneDrive(unittest.TestCase):
+    def test_copiar_e_listar_passam(self):
+        for cmd in ["rclone copy gdrive:Clientes/marrom-motors/Brutos /tmp/brutos",
+                    "rclone lsf gdrive:Clientes", "rclone copy /tmp/pronto.mp4 gdrive:Clientes/x/Prontos",
+                    "rclone mkdir gdrive:Clientes/x/Prontos"]:
+            with self.subTest(cmd=cmd):
+                self.assertNotEqual((decidir(cmd) or ("", ""))[0], "deny")
+
+    def test_apagar_mover_espelhar_bloqueiam(self):
+        for cmd in ["rclone delete gdrive:Clientes/x", "rclone purge gdrive:Clientes", "rclone sync /tmp gdrive:x",
+                    "rclone move gdrive:a gdrive:b", "rclone -v deletefile gdrive:a.mp4", "rclone rmdirs gdrive:x",
+                    "rclone --dry-run bisync /tmp gdrive:x"]:
+            with self.subTest(cmd=cmd):
+                self.assertEqual(decidir(cmd), ("deny", "exclusao"))
+
+
+class PushNuvem(unittest.TestCase):
+    """D-025: na nuvem (CLAUDE_CODE_REMOTE=true) só sobe ramo claude/; no notebook nada muda."""
+
+    def test_notebook_continua_bloqueado(self):
+        from unittest import mock
+        with mock.patch.dict(os.environ, {"CLAUDE_CODE_REMOTE": ""}):
+            self.assertEqual(decidir("git push -u origin claude/marrom-reel"), ("deny", "push"))
+
+    def test_nuvem_libera_ramo_claude(self):
+        from unittest import mock
+        with mock.patch.dict(os.environ, {"CLAUDE_CODE_REMOTE": "true"}):
+            for cmd in ["git push -u origin claude/marrom-reel", "git push origin claude/x-1",
+                        "git push --set-upstream origin claude/essenza"]:
+                with self.subTest(cmd=cmd):
+                    self.assertIsNone(decidir(cmd))
+
+    def test_nuvem_bloqueia_o_resto(self):
+        from unittest import mock
+        with mock.patch.dict(os.environ, {"CLAUDE_CODE_REMOTE": "true"}):
+            for cmd in ["git push", "git push origin main", "git push origin HEAD",
+                        "git push -f origin claude/x", "git push --force-with-lease origin claude/x",
+                        "git push origin claude/x:main", "git push origin +claude/x",
+                        "git push --delete origin claude/x", "git push origin claude/x; git push origin main",
+                        "git push origin claude/x && rm -rf .", "git -c core.x=y push origin claude/x",
+                        "git push outro claude/x", "git push --all origin"]:
+                with self.subTest(cmd=cmd):
+                    self.assertEqual(decidir(cmd)[0], "deny")
+
+
 class Privado(unittest.TestCase):
     def test_variantes(self):
         for cmd in [
