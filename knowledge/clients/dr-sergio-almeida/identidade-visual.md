@@ -63,3 +63,7 @@ Só fotos reais, sem banco de imagem: retrato à mesa com camisa azul clara (`fo
 
 ## Versões
 - v1 (02/12/2026): aprovada pelo Jonas no painel, sem correções.
+- Em avaliação (05/12/2026), **não é versão aprovada**: a v1 continua valendo até o Jonas escolher a arte final. O Jonas achou pesado o fundo azul-petróleo escuro e pediu fundo claro com letras em azul-marinho.
+  - Candidatas: a página interativa com 6 modelos (https://claude.ai/artifact/WCWEd9QR6XnVdqyJAFbxix), as 6 artes de `lp/docs/artes/layouts-propostas/` e as 6 de `lp/docs/artes/layout-claro/`.
+  - Mais citada até agora: modelo "Foto no topo" com paleta "Areia" (fundo #EDE8E7, título #193558, texto #40435B, filete #427099, faixa do WhatsApp #BDCDE2 com texto #2D4261), feed 4:5 (1080x1350), Playfair Display 700 e Montserrat, texto curto e assinatura "Dr. Sérgio Almeida · Médico · CRM-GO 22160" no pé. Peça de teste: `Desktop/Sérgio Almeida/2026/Artes/sergio dezembro arte cafeina foto no topo.png`; molde em `lp/docs/artes/layouts-interativo/arte-foto-no-topo.html`. O Jonas disse em 05/12 que ainda não escolheu a arte final: é só uma possibilidade.
+  - Em aberto: de onde vêm as fotos de tema. A do café foi gerada por IA (reaproveitada da arte de 04/12), contra a regra "nada de imagem gerada por IA"; em 05/12 o Jonas recusou gerar imagem nova.
