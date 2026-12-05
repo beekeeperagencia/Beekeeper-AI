@@ -1,5 +1,12 @@
 # Changelog
 
+## 05/12/2026 · Estúdio de social media na nuvem, Fase 1 (iPad da Letícia)
+- `scripts/nuvem/setup.sh`: monta a máquina da nuvem (ffmpeg, faster-whisper, yt-dlp, rclone, fontes das identidades). `scripts/nuvem/ao-abrir.sh` (hook SessionStart, só na nuvem): instala o que faltar, junta a `main`, confere o Drive e mostra aviso de sincronia. `scripts/nuvem/drive-estrutura.sh`: pastas do Drive "Beekeeper Social" por cliente.
+- `docs/estudio-nuvem.md`: como o Claude trabalha no estúdio e o passo a passo do Jonas (pasta no Drive, `rclone authorize`, ambiente em claude.ai/code).
+- Hooks rodam no Windows (`py -3`) e na nuvem (`python3`). `guarda_shell`: na nuvem libera só `git push origin claude/<ramo>` (nunca main, força ou exclusão); bloqueia `rclone delete/purge/move/sync`. Testes novos em `tests/test_guarda_shell.py`.
+- `scripts/arte/render.mjs` roda nos dois lugares (`scripts/arte/package.json` com puppeteer para a nuvem). Logo oficial em `knowledge/agency/marca/`. Plugin do Remotion registrado em `.claude/settings.json`.
+- Falta (Jonas): instalar o rclone no notebook, autorizar o Drive e configurar o ambiente.
+
 ## 04/12/2026 · Mensageiro automático com o GitHub
 - `scripts/sincronizar/sincronizar.ps1`, no Agendador de Tarefas do Windows a cada 2 h (8h às 20h), sem usar o Claude: commit do notebook, junta a main e as branches da nuvem, verificação de higiene e envio. Em conflito ou problema, para sem apagar nada e grava `SINCRONIA-AVISO.txt`. Registro em `logs/sincronia.log`.
 - Imagens de `reports/` saem do GitHub (ficam só no notebook) para o repositório não crescer.
