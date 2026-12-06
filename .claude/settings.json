@@ -4,17 +4,6 @@
     "PYTHONUTF8": "1"
   },
   "hooks": {
-    "SessionStart": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "bash \"$CLAUDE_PROJECT_DIR/scripts/nuvem/ao-abrir.sh\"",
-            "timeout": 600
-          }
-        ]
-      }
-    ],
     "PreToolUse": [
       {
         "matcher": "PowerShell|Bash",
