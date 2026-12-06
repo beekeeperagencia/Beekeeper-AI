@@ -1,5 +1,7 @@
 # Estúdio de social media na nuvem (iPad da Letícia)
 
+> **DESLIGADO em 06/12/2026, por decisão do Jonas:** a Letícia usa só as conversas dos clientes (ficha e histórico). Nada é instalado ao abrir a conversa e o Drive não foi conectado. Para religar: variável `ESTUDIO=1` no ambiente, mais os passos de "Para o Jonas".
+
 > Criado em 05/12/2026. Fase 1 do plano "iPad social media": a máquina da nuvem, o Drive e a marca.
 > Vale para as conversas do Claude Code na nuvem (claude.ai/code, app do iPad) com o ambiente **Beekeeper Social**.
 > No notebook nada muda: este arquivo só descreve a nuvem.
