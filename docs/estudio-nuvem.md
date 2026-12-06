@@ -36,33 +36,44 @@
 
 ## Para o Jonas: montar o ambiente (uma vez)
 
+Tudo pelo **Safari do iPad**, sem notebook. Use sempre a **conta Google da agência**. Os códigos (ID, chave secreta, refresh token) **nunca vão no chat**: só nas variáveis do ambiente.
+
 ### 1. Pasta no Drive
-1. No Google Drive, crie a pasta **Beekeeper Social**.
-2. Abra a pasta e copie o código do fim do endereço (depois de `folders/`). Esse é o `ROOT_FOLDER_ID`.
+1. No app ou site do Google Drive, crie a pasta **Beekeeper Social**.
+2. Abra a pasta no Safari e copie o código do fim do endereço (depois de `folders/`). Esse é o `ROOT_FOLDER_ID`.
 
-### 2. Autorizar o Drive (no notebook, uma vez)
-1. Com o rclone instalado no notebook, rode no terminal (o Claude não roda, para não ver o código de acesso):
-   `rclone authorize "drive"`
-2. O navegador abre: entre na conta Google dona da pasta e autorize.
-3. O terminal mostra um texto entre `--->` e `<---End paste`. Copie só o texto que começa com `{"access_token"` e termina com `}`.
+### 2. Chave própria da Beekeeper no Google (console.cloud.google.com)
+A chave compartilhada do rclone está sendo desativada em 2026; com chave própria o acesso não depende de ninguém.
+1. Crie um projeto chamado **Beekeeper Social**.
+2. **APIs e serviços > Biblioteca**: procure **Google Drive API** e clique em **Ativar**.
+3. **Tela de consentimento OAuth** (ou "Google Auth Platform"): tipo **Externo**, nome **Beekeeper Social**, seu e-mail como suporte e contato. Em **Público-alvo**, clique em **Publicar app** (em produção). Sem publicar, o acesso vence a cada 7 dias.
+4. **Clientes > Criar cliente**: tipo **Aplicativo da Web**, nome **rclone**. Em **URIs de redirecionamento autorizados**, adicione `https://developers.google.com/oauthplayground`. Crie e guarde o **ID do cliente** e a **Chave secreta do cliente**.
 
-### 3. Criar o ambiente em claude.ai/code
+### 3. Autorizar o Drive (developers.google.com/oauthplayground)
+1. Na engrenagem do canto superior direito, marque **Use your own OAuth credentials** e cole o ID e a chave secreta do passo 2.
+2. Em **Step 1**, no campo **Input your own scopes**, escreva `https://www.googleapis.com/auth/drive` e toque em **Authorize APIs**.
+3. Entre na conta da agência. No aviso "O Google não verificou este app", toque em **Avançado > Acessar Beekeeper Social** e em **Permitir** (o app é seu).
+4. Em **Step 2**, toque em **Exchange authorization code for tokens** e copie o **Refresh token** (começa com `1//`).
+
+### 4. Configurar o ambiente em claude.ai/code
 1. Em claude.ai/code (ou no app), abra as configurações de ambiente e **edite o ambiente que as conversas dos clientes já usam** (o padrão), renomeando para **Beekeeper Social**. Assim as 14 conversas já criadas ganham o estúdio sem precisar recriar.
 2. **Acesso à rede:** Completo (precisa de Google Drive, fontes, modelo do Whisper, trilhas e referências).
-3. **Variáveis de ambiente** (formato .env), trocando os dois valores:
+3. **Variáveis de ambiente** (formato .env), trocando os quatro valores entre `< >` (sem os sinais):
    ```
    RCLONE_CONFIG_GDRIVE_TYPE=drive
    RCLONE_CONFIG_GDRIVE_SCOPE=drive
+   RCLONE_CONFIG_GDRIVE_CLIENT_ID=<ID do cliente>
+   RCLONE_CONFIG_GDRIVE_CLIENT_SECRET=<chave secreta do cliente>
    RCLONE_CONFIG_GDRIVE_ROOT_FOLDER_ID=<código da pasta Beekeeper Social>
-   RCLONE_CONFIG_GDRIVE_TOKEN='<cole aqui o texto do passo 2, entre aspas simples>'
+   RCLONE_CONFIG_GDRIVE_TOKEN='{"access_token":"","token_type":"Bearer","refresh_token":"<refresh token>","expiry":"2020-01-01T00:00:00Z"}'
    ```
 4. **Script de configuração:** cole o conteúdo inteiro de `scripts/nuvem/setup.sh`.
 5. Salve. Conversas novas de cliente: escolha o ambiente **Beekeeper Social**.
 
-### 4. Conferir
+### 5. Conferir
 Abra uma conversa nova no ambiente e mande: `Confira o estúdio: ferramentas, Drive e pastas.` O Claude roda `bash scripts/nuvem/drive-estrutura.sh` na primeira vez para criar as pastas dos clientes.
 
 ### Segurança
 - Quem usa o ambiente consegue ler as variáveis: use só na conta da agência.
 - O código de acesso dá acesso ao Drive da conta. O ideal é a pasta Beekeeper Social ficar numa conta Google só da agência.
-- Para cortar o acesso: em myaccount.google.com, Segurança, "Apps de terceiros com acesso", remova o rclone.
+- Para cortar o acesso: em myaccount.google.com, Segurança, "Apps de terceiros com acesso", remova o **Beekeeper Social**.
